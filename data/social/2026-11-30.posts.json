@@ -1,0 +1,1655 @@
+{
+  "date": "2026-11-30",
+  "window": {
+    "since": "2026-11-27T15:00:00Z",
+    "until": "2026-11-30T15:00:00Z"
+  },
+  "_instructions": "Fill 'posts' with public posts published inside the window. Every post needs platform, url, author, text and a sentiment of positive / neutral / negative with a short sentiment_reason. Run the queries below (web search; Bluesky can also use `fetch`). Skip ads, job posts and giveaways. Keep the text as posted; the scorer makes the excerpts.",
+  "_queries": [
+    {
+      "platform": "x",
+      "query": "site:x.com \"Princess Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Holland America\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Seabourn\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"MSC Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Disney Cruise\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Princess Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Carnival\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Holland America\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Seabourn\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Royal Caribbean\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Celebrity Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"MSC Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Virgin Voyages\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Disney Cruise\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Princess Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Carnival\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Holland America\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Seabourn\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Royal Caribbean\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Celebrity Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"MSC Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Virgin Voyages\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Disney Cruise\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Princess Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Holland America\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Seabourn\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"MSC Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Disney Cruise\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Princess Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Holland America\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Seabourn\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"MSC Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Disney Cruise\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "all",
+      "query": "cruise norovirus"
+    },
+    {
+      "platform": "all",
+      "query": "cruise outbreak"
+    },
+    {
+      "platform": "all",
+      "query": "cruise itinerary change"
+    },
+    {
+      "platform": "all",
+      "query": "cruise missed port"
+    },
+    {
+      "platform": "all",
+      "query": "cruise man overboard"
+    },
+    {
+      "platform": "all",
+      "query": "cruise medical evacuation"
+    }
+  ],
+  "_focus_highlights": [
+    "Norovirus & illness",
+    "Itinerary changes & weather",
+    "Safety & incidents"
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n3jwtplykk2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n3jwtplykk2p",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-11-30T14:26:50.474Z",
+      "text": "Is Carnival Cutting Karaoke? Star Princess Coast Guard Rescue & Symphony of the Seas Rainstorm. youtu.be/-cXf0Lc_kio #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "Cruise Hive news video roundup",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess",
+        "rci"
+      ],
+      "ships": [
+        "Star Princess",
+        "Symphony of the Seas"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3flkzyvcs2b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n3flkzyvcs2b",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-11-28T20:54:29.279Z",
+      "text": "Coast Guard Helicopter Evacuates 52-Year-Old Man From Star Princess. www.cruisehive.com/coast-guard-... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "news of Star Princess Coast Guard medevac",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Star Princess"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ey77cjuk2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/apeltapauls.bsky.social/post/3n3ey77cjuk2f",
+      "author": "@apeltapauls.bsky.social",
+      "posted_at": "2026-11-28T15:07:51.091Z",
+      "text": "The “men don’t cry” Princess Cruises commercial",
+      "sentiment": "neutral",
+      "sentiment_reason": "recalls a Princess Cruises TV ad",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3dyjqcbdc23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/maritimecurrent.bsky.social/post/3n3dyjqcbdc23",
+      "author": "@maritimecurrent.bsky.social",
+      "posted_at": "2026-11-28T05:41:04.712Z",
+      "text": "Princess Cruises Offers Free Luxury Sanctuary Club Access on Royal Princess\n\nWWW.MARITIMECURRENTNEWS.COM\n\nRead More\nmaritimecurrentnews.com/princess-cru...\n #SanctuaryClub #CruiseTourism #LuxuryCruises #CruiseIndustry",
+      "sentiment": "positive",
+      "sentiment_reason": "free Sanctuary Club access offer on Royal Princess",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Royal Princess"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3erraehsc2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/phatznewsroom.bsky.social/post/3n3erraehsc2w",
+      "author": "@phatznewsroom.bsky.social",
+      "posted_at": "2026-11-28T13:12:39.990Z",
+      "text": "Cause of Princess cruise ship outbreak that sickened 268 people identified by CDC \n#Infections #Britain #CDC #WHO #RFKjr #COVID19 #VirusCrisis #USA #EU #Asia #Africa #Pandemic #Testing #Mandates #Masks #Deaths #Vaccine #Variants #Hantavirus #Ebola\nwww.msn.com/en-us/health...",
+      "sentiment": "negative",
+      "sentiment_reason": "shares report of a Princess ship illness outbreak",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ifbwtfy22o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/the-cigar-girl.blacksky.app/post/3n3ifbwtfy22o",
+      "author": "@the-cigar-girl.blacksky.app",
+      "posted_at": "2026-11-29T23:40:00.729Z",
+      "text": "But why do y'all get to fighting down on the Carnival Cruise?!!\n\nWhy y'all can't just be cool?!?",
+      "sentiment": "negative",
+      "sentiment_reason": "jokes about fights breaking out on Carnival cruises",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ggmc6qr523",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n3ggmc6qr523",
+      "author": "@cambodiaexpats.bsky.social",
+      "posted_at": "2026-11-29T04:58:21.997Z",
+      "text": "Carnival Luminosa brings 1,768 cruise passengers, 1,463 of them American, to Sihanoukville for a day.\n\ncambodiaexpatsonline.com/newsworthy/c...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Carnival Luminosa call brings 1,768 guests to Sihanoukville",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Luminosa"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ewojyx2s2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/murderwizard.bsky.social/post/3n3ewojyx2s2a",
+      "author": "@murderwizard.bsky.social",
+      "posted_at": "2026-11-28T14:40:38.142Z",
+      "text": "tfw you board a carnival cruise",
+      "sentiment": "neutral",
+      "sentiment_reason": "meme about boarding a Carnival cruise",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3esziimps2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/dwaynefuhlhage.bsky.social/post/3n3esziimps2t",
+      "author": "@dwaynefuhlhage.bsky.social",
+      "posted_at": "2026-11-28T13:35:10.692Z",
+      "text": "Everything was fine until Medusa booked her first holiday Carnival cruise",
+      "sentiment": "neutral",
+      "sentiment_reason": "joke about a holiday Carnival cruise",
+      "engagement": {
+        "likes": 14,
+        "reposts": 1,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3g757xhjk25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n3g757xhjk25",
+      "author": "@0oiiiiio0.bsky.social",
+      "posted_at": "2026-11-29T02:44:40.598Z",
+      "text": "My favorite tipsy old people were on a small holland america cruise when I was 18. Choppy seas after the Panama canal, so the boat was going up and down a bit. Holland was like 80% retirees and they were just stumbling everywhere trying to get to the elevator, but no one fell!",
+      "sentiment": "positive",
+      "sentiment_reason": "fond memory of fun fellow guests on Holland America",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [
+        "Panama Canal"
+      ]
+    },
+    {
+      "id": "bluesky:3n3f6oxywgc2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/therealjessecoffey.bsky.social/post/3n3f6oxywgc2v",
+      "author": "@therealjessecoffey.bsky.social",
+      "posted_at": "2026-11-28T17:04:02.735Z",
+      "text": "And now, a float for Holland America Line featuring...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Holland America parade float",
+      "engagement": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ey2bk42s2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hollowmirth.bsky.social/post/3n3ey2bk42s2d",
+      "author": "@hollowmirth.bsky.social",
+      "posted_at": "2026-11-28T15:05:05.662Z",
+      "text": "When I think Holland America I think of Blues Traveler",
+      "sentiment": "neutral",
+      "sentiment_reason": "Blues Traveler on the Holland America float",
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3exzwbc622g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/chicargocult.bsky.social/post/3n3exzwbc622g",
+      "author": "@chicargocult.bsky.social",
+      "posted_at": "2026-11-28T15:04:53.830Z",
+      "text": "*throwing a dart at a board* sure, blues traveler can play on the \n*spins a wheel* Holland America cruise lines Alaskan-themed float",
+      "sentiment": "neutral",
+      "sentiment_reason": "jokes about the Holland America float lineup",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3exxkkvks2z",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/chugway1138.bsky.social/post/3n3exxkkvks2z",
+      "author": "@chugway1138.bsky.social",
+      "posted_at": "2026-11-28T15:03:34.464Z",
+      "text": "The Holland America Line float with Blues Traveler performing!",
+      "sentiment": "neutral",
+      "sentiment_reason": "Holland America float with Blues Traveler",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3e7cjypf22d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/scenario-studios.bsky.social/post/3n3e7cjypf22d",
+      "author": "@scenario-studios.bsky.social",
+      "posted_at": "2026-11-28T07:42:19.419Z",
+      "text": "I loved Alaska on Holland America. I want to do the Denali train in my next life.",
+      "sentiment": "positive",
+      "sentiment_reason": "loved Alaska on Holland America",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [
+        "Alaska"
+      ]
+    },
+    {
+      "id": "bluesky:3n3hhllkz622r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/acgtravelvideos.bsky.social/post/3n3hhllkz622r",
+      "author": "@acgtravelvideos.bsky.social",
+      "posted_at": "2026-11-29T14:48:32.207Z",
+      "text": "Nagasaki, Japan - Seabourn Encore\n\nVideo Link...\nyoutu.be/-RHzILWD0e4\n\n#seabournencore #seabournecruise #cruiseship #nagasaki #nagasakijapan #kyushu #japan #🇯🇵 #acgtravelvideos",
+      "sentiment": "neutral",
+      "sentiment_reason": "Seabourn Encore Nagasaki travel video",
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "seabourn"
+      ],
+      "ships": [
+        "Seabourn Encore"
+      ],
+      "destinations": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "bluesky:3n3imvtpchc2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/pupshiny.com/post/3n3imvtpchc2u",
+      "author": "@pupshiny.com",
+      "posted_at": "2026-11-30T01:56:24.727Z",
+      "text": "I know California may feel like a different country than the rest of the US, but FFS Royal Caribbean - we are still part of the same country!",
+      "sentiment": "negative",
+      "sentiment_reason": "irritated at how Royal Caribbean treats California guests",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n3hikfspd22g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n3hikfspd22g",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-11-29T15:05:46.356Z",
+      "text": "Here's everything that happened around Royal Caribbean this week! www.royalcaribbeanblog.com/2026/11/29/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Royal Caribbean Blog weekly roundup",
+      "engagement": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n3hg3wf25k2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n3hg3wf25k2u",
+      "author": "@getwanderlost.bsky.social",
+      "posted_at": "2026-11-29T14:21:52.933Z",
+      "text": "It’s embarkation day! We’re boarding the smallest ship we’ve ever sailed: Jewel of the Seas! Join us as we see if this budget-friendly cruise is worth the month and if the small ship experience is as good as the mega ships we normally sail! \n\n#jeweloftheseas #royalcaribbean\nyoutu.be/vZcrjtbg164?is",
+      "sentiment": "positive",
+      "sentiment_reason": "excited embarkation day on Jewel of the Seas",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Jewel of the Seas"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3dqzdh3s22z",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/undefeatedmatt.wifeguy.online/post/3n3dqzdh3s22z",
+      "author": "@undefeatedmatt.wifeguy.online",
+      "posted_at": "2026-11-28T03:26:38.177Z",
+      "text": "Shout out to Royal Caribbean for still calling it “Gulf of Mexico”",
+      "sentiment": "positive",
+      "sentiment_reason": "praises Royal Caribbean for its Gulf naming",
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n3cohsyeoc2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n3cohsyeoc2d",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-11-27T17:08:23.267Z",
+      "text": "This $100,000 cup unlocks unlimited drinks on Royal Caribbean cruise ships www.royalcaribbeanblog.com/2026/11/27/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "blog post on a $100,000 unlimited-drinks cup",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n3h75wt67c2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cynthiahanrahan.bsky.social/post/3n3h75wt67c2c",
+      "author": "@cynthiahanrahan.bsky.social",
+      "posted_at": "2026-11-29T12:17:44.310Z",
+      "text": "I love Celebrity cruises. I just got off the Apex.",
+      "sentiment": "positive",
+      "sentiment_reason": "loves Celebrity, just off Apex",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3i54a7vfc24",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/billgalliganauthor.bsky.social/post/3n3i54a7vfc24",
+      "author": "@billgalliganauthor.bsky.social",
+      "posted_at": "2026-11-29T21:13:39.304Z",
+      "text": "Our Norwegian Breakaway Adventure\nThe good, the bad and everything in between. A family of five, a Caribbean cruise and why we've already decided to do it all again!\n🚢 Create Memories, Not Mileage.\n\n#NCL #NorweignCruise #NCLBreakaway #cruise #cruiselife\n\nbillygalligan.substack.com/p/seven-nigh...",
+      "sentiment": "positive",
+      "sentiment_reason": "family loved Norwegian Breakaway and will cruise again",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Breakaway"
+      ],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n3dlrp3w222c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n3dlrp3w222c",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-11-28T01:52:53.248Z",
+      "text": "Norwegian Getaway Passenger Pushes Entertainer Into Pool During Sailing. www.cruisehive.com/norwegian-ge... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "Norwegian Getaway guest shoved entertainer into pool",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Getaway"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3d2im3g2c2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/kinto-m.bsky.social/post/3n3d2im3g2c2a",
+      "author": "@kinto-m.bsky.social",
+      "posted_at": "2026-11-27T20:43:34.468Z",
+      "text": "Ooh, cruise ship /Norwegian Pearl/ returning from Bermuda.",
+      "sentiment": "neutral",
+      "sentiment_reason": "spots Norwegian Pearl returning from Bermuda",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Pearl"
+      ],
+      "destinations": [
+        "Bermuda"
+      ]
+    },
+    {
+      "id": "bluesky:3n3dageyk7c2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hummer4me.bsky.social/post/3n3dageyk7c2n",
+      "author": "@hummer4me.bsky.social",
+      "posted_at": "2026-11-27T22:29:42.393Z",
+      "text": "Sun, setting off the coast of Baja California on my way to Cabo   #Mexico,  #Cabo #PuertoVallarta #Mazatlan #cruise #NCL.",
+      "sentiment": "positive",
+      "sentiment_reason": "enjoying a sunset off Baja on an NCL cruise",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [
+        "Mexican Riviera"
+      ]
+    },
+    {
+      "id": "bluesky:3n3gyxnbnmz2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/crucero.bsky.social/post/3n3gyxnbnmz2v",
+      "author": "@crucero.bsky.social",
+      "posted_at": "2026-11-29T10:26:49Z",
+      "text": "MSC World Asia in Le Havre getauft\r\nMSC Cruises hat die MSC World Asia im französischen Le Havre getauft. Taufpatin war Asya Aponte, Enkelin von MSC-Gründer Gianluigi Aponte. Das dritte Schiff der World Class startet am 4.\nhttps://www.crucero-magazin.de/msc-world-asia-in-le-havre-getauft/115474/",
+      "sentiment": "neutral",
+      "sentiment_reason": "MSC World Asia christened in Le Havre",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC World Asia"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ddoeyq522s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/whayanameis.blacksky.app/post/3n3ddoeyq522s",
+      "author": "@whayanameis.blacksky.app",
+      "posted_at": "2026-11-27T23:27:52.061Z",
+      "text": "i seen a virgin voyages one but idk, i haven’t pulled the trigger",
+      "sentiment": "neutral",
+      "sentiment_reason": "considering a Virgin Voyages sailing",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3f6jwcdj22c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/audipenny.bsky.social/post/3n3f6jwcdj22c",
+      "author": "@audipenny.bsky.social",
+      "posted_at": "2026-11-28T17:01:13.196Z",
+      "text": "well, al, it looks like the super mario balloon is descending upon the disney cruise line float and … yes it DOES indeed appear as if he is beckoning an unnatural darkness over the ship that appears to be affecting donald duck specifically",
+      "sentiment": "neutral",
+      "sentiment_reason": "jokes about the Mario balloon over the Disney float",
+      "engagement": {
+        "likes": 23,
+        "reposts": 1,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3f5cg2bhv26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/newyorkcitynews.bsky.social/post/3n3f5cg2bhv26",
+      "author": "@newyorkcitynews.bsky.social",
+      "posted_at": "2026-11-28T16:39:07.511696+00:00",
+      "text": "“Disney Cruise Line 'Magic Meets the Seas' Float Sails Through New York City During the 2026 Macy’s Thanksgiving Parade” — The Disney Cruise Line Blog\n\n#NewYorkCityNews #NewYorkCity #Disney",
+      "sentiment": "neutral",
+      "sentiment_reason": "news of the Disney Cruise Line parade float",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ewserluc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/earsdontcare.bsky.social/post/3n3ewserluc22",
+      "author": "@earsdontcare.bsky.social",
+      "posted_at": "2026-11-28T14:42:46.878Z",
+      "text": "And now a peromance by the Panthers sponsor: Disney Cruise Line \n\nDisney has to pay for this which is why we see it in full.",
+      "sentiment": "negative",
+      "sentiment_reason": "complains the Disney Cruise Line float is a paid ad",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ewrjny6s2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/xandersthoughts.bsky.social/post/3n3ewrjny6s2c",
+      "author": "@xandersthoughts.bsky.social",
+      "posted_at": "2026-11-28T14:42:18.447Z",
+      "text": "And now the annual Disney Cruise Line float.\n\nI wonder what Lindsay Ellis thinks about this.",
+      "sentiment": "neutral",
+      "sentiment_reason": "notes the annual Disney Cruise Line float",
+      "engagement": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 2
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3iwrizanc2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/vgmaps.bsky.social/post/3n3iwrizanc2e",
+      "author": "@vgmaps.bsky.social",
+      "posted_at": "2026-11-30T04:52:56.722Z",
+      "text": "On the Disney cruise I was on earlier this year, while resting in our stateroom, my dad insisted on watching Star Wars: Episode II - Attack Of The Clones, and I guess it's been a while since the only time I'd watched it, as I found myself actually cringing at the dialogue.\n\nAnd I don't cringe often!",
+      "sentiment": "neutral",
+      "sentiment_reason": "anecdote about watching Star Wars on a Disney cruise",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3iveu26222x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/russem31.bsky.social/post/3n3iveu26222x",
+      "author": "@russem31.bsky.social",
+      "posted_at": "2026-11-30T04:27:58.335Z",
+      "text": "Our new Christmas tree 🌲 in our new and first ever home including our Disney Destiny Cruise Christmas ornament we got 🏠❤️🎅🚢",
+      "sentiment": "positive",
+      "sentiment_reason": "treasured Disney Destiny ornament on first Christmas tree",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Destiny"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ilh7ddzk2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/moment-of-cerebus.bsky.social/post/3n3ilh7ddzk2t",
+      "author": "@moment-of-cerebus.bsky.social",
+      "posted_at": "2026-11-30T01:30:19.862Z",
+      "text": "I'm going on a Disney Cruise in March. If they're showing it on the boat, I'll probably see it then...\n\n(I'd rather they were reshowing Deadpool & Wolverine instead. That's always fun to watch in a theatre.)",
+      "sentiment": "neutral",
+      "sentiment_reason": "going on a Disney cruise in March",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3i6ejtkt22u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/joemag.games/post/3n3i6ejtkt22u",
+      "author": "@joemag.games",
+      "posted_at": "2026-11-29T21:36:11.568Z",
+      "text": "Back from my Disney cruise, boy it was lovely. Nice to be on vacation with a number of young families and multigenerational travelers. Nice to be surrounded by parents when your kid flips out and someone goes “yeahhh that’s 3 for ya.”",
+      "sentiment": "positive",
+      "sentiment_reason": "back from a lovely Disney cruise with families",
+      "engagement": {
+        "likes": 12,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3hp6j4tac2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rachelsl.bsky.social/post/3n3hp6j4tac2v",
+      "author": "@rachelsl.bsky.social",
+      "posted_at": "2026-11-29T17:04:23.374Z",
+      "text": "I'm not sure if it is eink (it has brightness adjustment), but it's still something I didn't have before that DOES make travel easier if I want to bring books.\n\nI brought THREE books on the Disney Cruise my friend gifted us earlier this year. This would've been lighter. 😆",
+      "sentiment": "neutral",
+      "sentiment_reason": "brought books on a Disney cruise",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3gyikjdok2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/turbozha.bsky.social/post/3n3gyikjdok2p",
+      "author": "@turbozha.bsky.social",
+      "posted_at": "2026-11-29T10:18:24.305Z",
+      "text": "But I want to go on a Disney cruise, but mom is concerned about increased sea sickness due to migraines?",
+      "sentiment": "neutral",
+      "sentiment_reason": "wants a Disney cruise but worried about seasickness",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ff3qj6y22d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/drsepinwall.bsky.social/post/3n3ff3qj6y22d",
+      "author": "@drsepinwall.bsky.social",
+      "posted_at": "2026-11-28T18:58:33.559Z",
+      "text": "The #DivineNine just gave me life in the middle of this zzz so far. But they only let them be on screen for a short time! I would have preferred a lot more of them than Mickey Mouse & the Disney cruise float 🥱.",
+      "sentiment": "negative",
+      "sentiment_reason": "wanted less Disney cruise float, more performers",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3fcr6d7vk2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/themousierge.bsky.social/post/3n3fcr6d7vk2y",
+      "author": "@themousierge.bsky.social",
+      "posted_at": "2026-11-28T18:16:51.449Z",
+      "text": "Disney Parks & Cruise News for the Week Ending November 28 2026\n\nbit.ly/WPCNNov28 \n\n🎄Festival of the Holidays Updates & Reviews!\n🎅All the Disneyland Holiday Entertainment!\n🚢DCL Replaces Gingerbread Houses with Holiday Towers!",
+      "sentiment": "neutral",
+      "sentiment_reason": "weekly Disney parks and cruise news roundup",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3f26hmck22y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/therealdoneast.bsky.social/post/3n3f26hmck22y",
+      "author": "@therealdoneast.bsky.social",
+      "posted_at": "2026-11-28T15:43:13.697Z",
+      "text": "Disney Cruise Lines comes sailing in with Mickey Mouse & friends, which apparently includes Spider-Man now.",
+      "sentiment": "neutral",
+      "sentiment_reason": "Disney Cruise Line float arrives with characters",
+      "engagement": {
+        "likes": 0,
+        "reposts": 1,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ex3auznc2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/starksscraps.bsky.social/post/3n3ex3auznc2c",
+      "author": "@starksscraps.bsky.social",
+      "posted_at": "2026-11-28T14:47:44.785Z",
+      "text": "Thinking about how I caught a peek of that balloon while the Disney cruise float was up and how I would have CRIED as a child because I wanted to see Mario so badly.",
+      "sentiment": "neutral",
+      "sentiment_reason": "saw the Mario balloon during the Disney cruise float",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ex25r4sc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/nathanplante.bsky.social/post/3n3ex25r4sc22",
+      "author": "@nathanplante.bsky.social",
+      "posted_at": "2026-11-28T14:47:07.939Z",
+      "text": "The Disney Cruise floats have always been pretty great, love that they have 2 classic couples Snow White and Cinderella in the center and back in the right with all the new blood from my generation \n#MacysThanksgivingDayParade",
+      "sentiment": "positive",
+      "sentiment_reason": "says the Disney Cruise floats are always great",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3eww2ne5k2b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jeremybent.bsky.social/post/3n3eww2ne5k2b",
+      "author": "@jeremybent.bsky.social",
+      "posted_at": "2026-11-28T14:44:50.471Z",
+      "text": "Relieved to see the Moana on the Disney Cruise float was granted a sweatshirt on a windy NYC day",
+      "sentiment": "neutral",
+      "sentiment_reason": "comments on costumes on the Disney float",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ewvecxsc26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/othemts.bsky.social/post/3n3ewvecxsc26",
+      "author": "@othemts.bsky.social",
+      "posted_at": "2026-11-28T14:44:27.062Z",
+      "text": "This Disney cruise ad getting more time than individual Broadway numbers is offensive.",
+      "sentiment": "negative",
+      "sentiment_reason": "calls the Disney cruise ad's airtime offensive",
+      "engagement": {
+        "likes": 3,
+        "reposts": 1,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ewss6u6s2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/feegrowsinbk.bsky.social/post/3n3ewss6u6s2u",
+      "author": "@feegrowsinbk.bsky.social",
+      "posted_at": "2026-11-28T14:43:00.944Z",
+      "text": "Having just watched last year’s parade, I can tell you this Disney cruise bit is exactly the same.",
+      "sentiment": "negative",
+      "sentiment_reason": "says the Disney cruise segment repeats last year",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ews7zds224",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/holarosarita.bsky.social/post/3n3ews7zds224",
+      "author": "@holarosarita.bsky.social",
+      "posted_at": "2026-11-28T14:42:41.888Z",
+      "text": "Has this Disney Cruise float always been 90% prow?",
+      "sentiment": "neutral",
+      "sentiment_reason": "jokes the float is mostly prow",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ews2yjck2o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/dialacina.com/post/3n3ews2yjck2o",
+      "author": "@dialacina.com",
+      "posted_at": "2026-11-28T14:42:36.618Z",
+      "text": "have they made kingdom hearts go on a Disney Cruise yet?\n\nThey should make a Kingdom Hearts that's just entirely on a cruise ship.",
+      "sentiment": "neutral",
+      "sentiment_reason": "wants a Kingdom Hearts Disney cruise game",
+      "engagement": {
+        "likes": 13,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ev5z3xbs23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/andi.pet/post/3n3ev5z3xbs23",
+      "author": "@andi.pet",
+      "posted_at": "2026-11-28T14:13:29.802Z",
+      "text": "I’m glad I get to partake in my tradition of watching the Thanksgiving parade while @twitchy.bsky.social is trying to sleep and perking their attention with comments like “wow, looks like Disney Cruise Lines designed their float with AI this year, looks weird” and “omg bluey!!”.",
+      "sentiment": "neutral",
+      "sentiment_reason": "parade-watching tradition mentions the Disney Cruise float",
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3dvfmxijs2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mrepcot.bsky.social/post/3n3dvfmxijs2v",
+      "author": "@mrepcot.bsky.social",
+      "posted_at": "2026-11-28T04:45:05.770Z",
+      "text": "OMG they use Spotlight on a Dream from Disney-MGM for the TCM cruise on the Disney Wonder!!!\n\nHOW DO THEY NOT CALL IT THE GREAT MOVIE CRUISE",
+      "sentiment": "positive",
+      "sentiment_reason": "delighted by music on the TCM cruise aboard Disney Wonder",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Wonder"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3i2njzlm226",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/giromide.online/post/3n3i2njzlm226",
+      "author": "@giromide.online",
+      "posted_at": "2026-11-29T20:29:38.790Z",
+      "text": "Viking Cruises plays a war horn in their on-ship presentations for port calls, implying the ship is there to sack the place.",
+      "sentiment": "neutral",
+      "sentiment_reason": "jokes about Viking's war horn in port talks",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "viking"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3hr3jxbl22s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/ukjbrown.bsky.social/post/3n3hr3jxbl22s",
+      "author": "@ukjbrown.bsky.social",
+      "posted_at": "2026-11-29T17:38:31.061Z",
+      "text": "Queen Anne cruise was fun and bumped into a Sway club archer.",
+      "sentiment": "positive",
+      "sentiment_reason": "Queen Anne cruise was fun",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Anne"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3h5akja422y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/beauchamp45.bsky.social/post/3n3h5akja422y",
+      "author": "@beauchamp45.bsky.social",
+      "posted_at": "2026-11-29T11:43:24.581Z",
+      "text": "We’re in the queue waiting to board Queen Anne in Southampton for our two week Canaries cruise! 🚢🚢",
+      "sentiment": "positive",
+      "sentiment_reason": "excited to board Queen Anne for the Canaries",
+      "engagement": {
+        "likes": 69,
+        "reposts": 0,
+        "replies": 24
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Anne"
+      ],
+      "destinations": [
+        "Northern Europe"
+      ]
+    },
+    {
+      "id": "bluesky:3n3jeytt3j325",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rainmaker1973-m.bsky.social/post/3n3jeytt3j325",
+      "author": "@rainmaker1973-m.bsky.social",
+      "posted_at": "2026-11-30T09:07:35.301Z",
+      "text": "Five times bigger than the Titanic. At 248,663 gross tonnage (GT), Icon of the Seas is the largest cruise ship in the world. The vessel has a max carrying capacity of 7,600 guests and 2,350 crew.\n\nOriginal post",
+      "sentiment": "neutral",
+      "sentiment_reason": "trivia on Icon of the Seas' size",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Icon of the Seas"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3er4ger6s2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/toughsf.bsky.social/post/3n3er4ger6s2d",
+      "author": "@toughsf.bsky.social",
+      "posted_at": "2026-11-28T13:01:01.633Z",
+      "text": "The Icon of the Seas cruise ship is longer and displaces more than the Gerald Ford aircraft carrier!",
+      "sentiment": "neutral",
+      "sentiment_reason": "Icon of the Seas compared with an aircraft carrier",
+      "engagement": {
+        "likes": 35,
+        "reposts": 6,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Icon of the Seas"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3if6o46ps22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/ericfuentes.bsky.social/post/3n3if6o46ps22",
+      "author": "@ericfuentes.bsky.social",
+      "posted_at": "2026-11-29T23:38:10.914Z",
+      "text": "We've been on Wonder of the Seas. She's a great ship!",
+      "sentiment": "positive",
+      "sentiment_reason": "Wonder of the Seas is a great ship",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Wonder of the Seas"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3cpfy4er227",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n3cpfy4er227",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-11-27T17:25:15.277Z",
+      "text": "Heavy Rainstorm Sends Water Pouring Onto Symphony of the Seas Boardwalk. www.cruisehive.com/heavy-rainst... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "rainstorm floods Symphony of the Seas Boardwalk",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Symphony of the Seas"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3d2ummyek2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/ericfuentes.bsky.social/post/3n3d2ummyek2v",
+      "author": "@ericfuentes.bsky.social",
+      "posted_at": "2026-11-27T20:50:17.710Z",
+      "text": "Celebrity Beyond is a great ship!",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity Beyond is a great ship",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Beyond"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3hnybl4c22e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mamamoose-be.bsky.social/post/3n3hnybl4c22e",
+      "author": "@mamamoose-be.bsky.social",
+      "posted_at": "2026-11-29T16:43:00.384Z",
+      "text": "Shaken, stirred and served with a little Celebrity magic! 🍸✨ The Martini Bar on Celebrity Apex is entertainment in its own right!\n\nWho needs dry land when sea days look like this? 😉\n\n🎥 Watch our latest vlog: youtu.be/jMbaFfmS6S4\n\n#CelebrityApex #CruiseLife #MartiniBar",
+      "sentiment": "positive",
+      "sentiment_reason": "loves the Martini Bar on Celebrity Apex",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Apex"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3ebd2g57c2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jeanweber.bsky.social/post/3n3ebd2g57c2m",
+      "author": "@jeanweber.bsky.social",
+      "posted_at": "2026-11-28T08:18:24.122Z",
+      "text": "Cruise is ex Sydney, up the coast to Port Douglas, with stops at Airlie Beach and Cairns, back to Sydney, on Celebrity Edge. I expect to be unenthusiastic about the ship, but perhaps I’ll be pleasantly surprised.",
+      "sentiment": "negative",
+      "sentiment_reason": "expects to be unenthusiastic about Celebrity Edge",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Edge"
+      ],
+      "destinations": [
+        "Australia & New Zealand"
+      ]
+    },
+    {
+      "id": "bluesky:3n3huefgt5k2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/kinto-m.bsky.social/post/3n3huefgt5k2t",
+      "author": "@kinto-m.bsky.social",
+      "posted_at": "2026-11-29T18:37:09.527Z",
+      "text": "/Navigator Titan/ left for Sweden, /The Whale Orca/ set a course for Mexico, /Norwegian Pearl/ is cruising to the British Virgin Islands, and I'm back home where there are no international shipping lanes at all.\nThis concludes this year's report on ship traffic in Delaware Bay.",
+      "sentiment": "neutral",
+      "sentiment_reason": "notes Norwegian Pearl heading to BVI",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Pearl"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n3hitq5nfi2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/franzneumeier.bsky.social/post/3n3hitq5nfi2n",
+      "author": "@franzneumeier.bsky.social",
+      "posted_at": "2026-11-29T15:10:58Z",
+      "text": "Das Geheimnis um die Taufpatin der MSC World Asia ist gelüftet: Es ist Asya Aponte, Enkeltochter des Unternehmensgründers Gianluigi Aponte. Wir waren zur Taufe dabei und haben Bilder und Impressionen mitgebracht.\nhttps://www.cruisetricks.de/impressionen-von-der-taufe-der-msc-world-asia-in-le-havre/",
+      "sentiment": "neutral",
+      "sentiment_reason": "MSC World Asia godmother revealed",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC World Asia"
+      ],
+      "destinations": []
+    }
+  ]
+}
