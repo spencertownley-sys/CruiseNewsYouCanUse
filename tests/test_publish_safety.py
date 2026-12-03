@@ -144,6 +144,19 @@ class RenderSafetyTests(unittest.TestCase):
             self.assertNotIn("</", block)
 
 
+class SocialUrlTests(unittest.TestCase):
+    """CRUISE-02: social post URLs must be absolute https/http links."""
+
+    def test_parse_url_rejects_non_web_schemes(self):
+        import social_listening as sl
+        for bad in ("javascript:alert(1)//x.com/a/status/1", "data:text/html,//bsky.app/profile/a/post/b",
+                    "https://evil.example/?https://x.com/a/status/1", " vbscript:x//x.com/a/status/1"):
+            self.assertEqual(sl.parse_url(bad), (None, None, None), bad)
+        self.assertEqual(sl.parse_url("https://x.com/someone/status/123"), ("x", "someone", "123"))
+        self.assertFalse(sl.is_web_url("javascript:alert(1)"))
+        self.assertTrue(sl.is_web_url("https://bsky.app/profile/a/post/b"))
+
+
 class CommittedOutputTests(unittest.TestCase):
     """The committed post pages must equal what the generator renders now, so
     template changes are always wired into the generator, not hand edits."""

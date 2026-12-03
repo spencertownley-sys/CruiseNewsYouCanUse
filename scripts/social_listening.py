@@ -552,10 +552,20 @@ URL_PATTERNS = [
 ]
 
 
+def is_web_url(url):
+    """True only for absolute http(s) URLs. Anything else (javascript:, data:,
+    vbscript:, relative paths) is never linked or accepted as a post URL."""
+    return bool(re.match(r"^https?://[^\s/]", (url or "").strip(), re.I))
+
+
 def parse_url(url):
-    """Return (platform, author, post_id) for a post URL, or (None, None, None)."""
+    """Return (platform, author, post_id) for a post URL, or (None, None, None).
+    Patterns are anchored at the start, so a non-http(s) URL never matches."""
+    url = (url or "").strip()
+    if not is_web_url(url):
+        return None, None, None
     for plat, pat in URL_PATTERNS:
-        m = pat.search(url or "")
+        m = pat.match(url)
         if m:
             if plat == "facebook":
                 return plat, None, re.sub(r"[^A-Za-z0-9]+", "-", m.group(1)).strip("-")[:80]
@@ -661,6 +671,9 @@ def hydrate(date, cfg, urls_file=None):
                 continue
             parts = [x.strip() for x in line.split("|")]
             url = parts[0]
+            if not url.lower().startswith("https://"):
+                print(f"skip (only https:// post URLs are accepted): {url}")
+                continue
             post = normalise_post({"url": url, "text": "", "sentiment": parts[1] if len(parts) > 1 else None,
                                    "sentiment_reason": parts[2] if len(parts) > 2 else None})
             if not post.get("platform"):
@@ -964,7 +977,7 @@ def sample_html(samples, platforms):
     items = []
     for p in samples:
         plat = platforms.get(p["platform"], {}).get("label", p["platform"])
-        link = f'<a href="{e(p["url"])}" rel="nofollow noopener" target="_blank">{e(plat)}</a>' if p.get("url") else e(plat)
+        link = f'<a href="{e(p["url"])}" rel="nofollow noopener" target="_blank">{e(plat)}</a>' if is_web_url(p.get("url")) else e(plat)
         reason = f'<span class="why">{e(p["sentiment_reason"])}</span>' if p.get("sentiment_reason") else ""
         items.append(
             f'<li>{sentiment_chip(p["sentiment"])} <span class="who">{e(p.get("author") or "")}</span> on {link}'
@@ -1117,7 +1130,8 @@ def render_report(report, cfg, hist, all_dates, asset_prefix):
         f'<td>{sentiment_chip(p["sentiment"])}</td>'
         f'<td>{e(", ".join(_brand_names(p["brands"], cfg)) or "—")}</td>'
         f'<td>{e(", ".join(p["ships"] + p["destinations"]) or "—")}</td>'
-        f'<td><a href="{e(p["url"])}" rel="nofollow noopener" target="_blank">{e(p.get("author") or "post")}</a>: {e(p["excerpt"])}</td></tr>'
+        + (f'<td><a href="{e(p["url"])}" rel="nofollow noopener" target="_blank">{e(p.get("author") or "post")}</a>: {e(p["excerpt"])}</td></tr>'
+           if is_web_url(p.get("url")) else f'<td>{e(p.get("author") or "post")}: {e(p["excerpt"])}</td></tr>')
         for p in report["posts"])
     posts_html = (f'<details class="all-posts"><summary>All {len(report["posts"])} rated posts</summary>'
                   f'<div class="table-wrap"><table class="pulse-table"><thead><tr><th>Platform</th><th>Sentiment</th><th>Brand</th><th>Ship / place</th><th>Post</th></tr></thead>'
