@@ -48,10 +48,12 @@ import re
 import sys
 from pathlib import Path
 from html import unescape as html_unescape
+from html.parser import HTMLParser
 from xml.sax.saxutils import escape
 
 try:
     import markdown as md
+    from markdown.treeprocessors import Treeprocessor
 except ImportError:
     sys.exit("The 'markdown' package is required: pip install markdown --break-system-packages")
 
@@ -78,8 +80,150 @@ def save_manifest(entries):
     MANIFEST.write_text(json.dumps(entries, indent=2) + "\n")
 
 
+def attr(text):
+    """Escape text for use inside a double-quoted HTML attribute."""
+    return escape(str(text), {'"': "&quot;"})
+
+
 def style_tickers(text):
     return TICKER_RE.sub(r'<span class="ticker">\1</span>', text)
+
+
+# --------------------------------------------------------------------------
+# Untrusted-content safety
+#
+# The Markdown source is written by an automated routine from news and social
+# content, so it is treated as untrusted. Raw HTML in it is escaped (shown as
+# text, never rendered), links and images may only use http(s)/mailto or
+# relative URLs, and event-handler / style attributes are dropped. A final
+# check fails the publish if anything unsafe survives.
+# --------------------------------------------------------------------------
+
+SAFE_URL_SCHEMES = {"http", "https", "mailto"}
+URL_ATTRS = {"href", "src", "cite", "action", "formaction", "poster", "background", "srcset", "xlink:href"}
+SAFE_STYLE_RE = re.compile(r"^\s*text-align:\s*(left|right|center)\s*;?\s*$", re.I)
+UNSAFE_TAGS = {"script", "style", "iframe", "frame", "frameset", "object", "embed", "applet", "form",
+               "input", "button", "textarea", "select", "option", "link", "meta", "base", "svg", "math",
+               "template", "noscript", "audio", "video", "source", "track", "portal"}
+_SCHEME_RE = re.compile(r"^([a-z][a-z0-9+.\-]*):")
+
+
+def safe_url(url):
+    """Return url unchanged if it is relative or uses an allowed scheme
+    (http, https, mailto); otherwise None. javascript:, data:, vbscript: and
+    every other scheme are rejected, including entity- or whitespace-obfuscated
+    forms such as 'java&#x09;script:'."""
+    if url is None:
+        return None
+    probe = html_unescape(str(url))
+    probe = re.sub(r"[\x00-\x20\x7f-\x9f]+", "", probe).lower()
+    m = _SCHEME_RE.match(probe)
+    if m and m.group(1) not in SAFE_URL_SCHEMES:
+        return None
+    return url
+
+
+class _SanitizeTree(Treeprocessor):
+    """Last-pass cleanup of the element tree Markdown built: drop event
+    handlers, non-alignment styles and unsafe URLs. (Raw HTML never reaches
+    the tree because the raw-HTML processors are removed in _markdown().)"""
+
+    def run(self, root):
+        for el in root.iter():
+            for attr in list(el.attrib):
+                low = attr.lower()
+                val = el.attrib[attr]
+                if low.startswith("on") or low in ("srcdoc", "formaction"):
+                    del el.attrib[attr]
+                    _note_removed(f"{el.tag}[{attr}]")
+                elif low == "style" and not SAFE_STYLE_RE.match(val):
+                    del el.attrib[attr]
+                    _note_removed(f"{el.tag}[style]")
+                elif low in URL_ATTRS and safe_url(val) is None:
+                    del el.attrib[attr]
+                    _note_removed(f"{el.tag}[{attr}={val[:40]!r}]")
+        return None
+
+
+_REMOVED = []
+
+
+def _note_removed(what):
+    _REMOVED.append(what)
+    print(f"publish_post: removed unsafe construct {what}", file=sys.stderr)
+
+
+def _markdown():
+    """A Markdown converter with raw HTML disabled: block and inline HTML in
+    the source are escaped and shown as text instead of being passed through."""
+    conv = md.Markdown(extensions=["extra"])
+    if "html_block" in conv.preprocessors:
+        conv.preprocessors.deregister("html_block")
+    if "html" in conv.inlinePatterns:
+        conv.inlinePatterns.deregister("html")
+    conv.treeprocessors.register(_SanitizeTree(conv), "untrusted_sanitize", 0.5)
+    return conv
+
+
+class UnsafeHTMLError(ValueError):
+    pass
+
+
+class _SafetyCheck(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.problems = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in UNSAFE_TAGS:
+            self.problems.append(f"<{tag}>")
+        for name, val in attrs:
+            low = name.lower()
+            if low.startswith("on") or low in ("srcdoc", "formaction"):
+                self.problems.append(f"{tag}[{name}]")
+            elif low == "style" and not SAFE_STYLE_RE.match(val or ""):
+                self.problems.append(f"{tag}[style]")
+            elif low in URL_ATTRS and safe_url(val or "") is None:
+                self.problems.append(f"{tag}[{name}]")
+
+    handle_startendtag = handle_starttag
+
+    def handle_comment(self, data):
+        self.problems.append("<!-- comment -->")
+
+    def handle_pi(self, data):
+        self.problems.append("<?pi?>")
+
+    def unknown_decl(self, data):
+        self.problems.append("<!decl>")
+
+
+def assert_safe_html(fragment):
+    """Fail closed: raise if a rendered fragment still contains script-capable
+    markup. Should never fire after sanitising; it guards the sanitiser."""
+    chk = _SafetyCheck()
+    chk.feed(fragment)
+    chk.close()
+    if chk.problems:
+        raise UnsafeHTMLError("unsafe HTML in rendered post: " + ", ".join(sorted(set(chk.problems))))
+    return fragment
+
+
+def _style_tickers_html(html):
+    """Badge `[CCL]` tickers in rendered HTML text (outside tags and code)."""
+    out = []
+    in_code = 0
+    for part in re.split(r"(<[^>]*>)", html):
+        if part.startswith("<"):
+            tag = re.match(r"</?\s*([a-zA-Z0-9]+)", part)
+            if tag and tag.group(1).lower() in ("code", "pre"):
+                in_code += -1 if part.startswith("</") else 1
+            out.append(part)
+        elif in_code > 0:
+            out.append(part)
+        else:
+            out.append(style_tickers(part))
+    return "".join(out)
 
 
 def split_sections(body_lines):
@@ -107,15 +251,15 @@ def split_sections(body_lines):
 
 
 def render_markdown_block(text):
-    text = style_tickers(text)
-    html = md.markdown(text, extensions=["extra"])
+    html = _markdown().convert(text)
+    html = _style_tickers_html(html)
     # Flag "Nothing new" one-liners for italic muted styling.
     html = re.sub(
         r"<p>(Nothing new\.?)</p>",
         r'<p class="nothing-new">\1</p>',
         html,
     )
-    return html
+    return assert_safe_html(html)
 
 
 def parse_source(md_text):
@@ -161,7 +305,7 @@ def parse_source(md_text):
         "title": title,
         "window": window,
         "top3_html": top3_html,
-        "body_html": add_heading_anchors("\n".join(body_html_parts)),
+        "body_html": assert_safe_html(add_heading_anchors("\n".join(body_html_parts))),
         "watch_next_html": watch_next_html,
     }
 
@@ -338,8 +482,8 @@ def render_post_page(entry, parsed):
 </article>"""
 
     return PAGE_TEMPLATE.format(
-        page_title=f"{parsed['title']} — {SITE_NAME}",
-        meta_description=escape(entry.get("excerpt", parsed["title"])),
+        page_title=escape(f"{parsed['title']} — {SITE_NAME}"),
+        meta_description=attr(entry.get("excerpt", parsed["title"])),
         asset_prefix="../",
         site_name=SITE_NAME,
         site_tagline=SITE_TAGLINE,
@@ -553,11 +697,34 @@ def render_index_page(entries):
     return page.replace("<main>", '<main class="home">', 1)
 
 
+def rebuild_pages():
+    """Re-render every post page and index.html from data/ after a template
+    change. Reads data/ but never writes it (the daily job owns those files)."""
+    entries = load_manifest()
+    POSTS_DIR.mkdir(exist_ok=True)
+    n = 0
+    for e in entries:
+        src = DATA_DIR / f"{e['date']}.md"
+        if not src.exists():
+            continue
+        (POSTS_DIR / f"{e['date']}.html").write_text(render_post_page(e, parse_source(src.read_text())))
+        n += 1
+    (ROOT / "index.html").write_text(render_index_page(entries))
+    print(f"Re-rendered {n} post page(s) and index.html (data/ untouched)")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--md", required=True, help="Path to the source Markdown file for this post")
+    ap.add_argument("--md", help="Path to the source Markdown file for this post")
     ap.add_argument("--date", help="ISO date (YYYY-MM-DD) for this post; inferred from title if omitted")
+    ap.add_argument("--rebuild", action="store_true",
+                    help="Re-render all existing pages from data/ without changing data/ (after a template change)")
     args = ap.parse_args()
+    if args.rebuild:
+        rebuild_pages()
+        return
+    if not args.md:
+        ap.error("--md is required (or use --rebuild)")
 
     src_path = Path(args.md)
     md_text = src_path.read_text()
