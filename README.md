@@ -27,6 +27,15 @@ already on.)
    This renders `posts/<YYYY-MM-DD>.html`, rewrites `index.html`, updates
    `data/posts.json` (the manifest the homepage is built from), and rebuilds
    `data/search.json` (the full-text search index, one record per section of every post).
+   It also rewrites `feed.xml` (Atom, latest 30 briefs), `sitemap.xml` (submit
+   `https://spencertownley-sys.github.io/CruiseNewsYouCanUse/sitemap.xml` in Search Console,
+   since a github.io project path cannot serve robots.txt) and `404.html`. Every page gets a
+   self-canonical, Open Graph/Twitter tags and, for posts, BlogPosting JSON-LD.
+
+   The Markdown is treated as untrusted: raw HTML is shown as text, and links may only be
+   http(s), mailto or relative. The publish fails rather than output script-capable markup.
+   After changing the page template, re-render every existing page without touching `data/`:
+   `python3 scripts/publish_post.py --rebuild`. Tests: `python3 -m unittest discover -s tests`.
 3. Commit and push:
    ```
    git add -A
