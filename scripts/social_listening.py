@@ -1172,7 +1172,7 @@ Sample sizes are small, so treat single-day scores as a pulse, not a poll.</p></
     content = f"""<a class="back-link" href="{asset_prefix}index.html">&larr; All briefs</a>
 <article class="pulse">
   <div class="post-header">
-    <p class="post-date">{display_date}</p>
+    <p class="post-date"><time datetime="{date}">{display_date}</time></p>
     <h1>Social Pulse</h1>
     <p class="post-window">What cruisers are saying across X, Threads, Bluesky, Instagram and Facebook &mdash; window {e(win['since'][:16].replace('T', ' '))} to {e(win['until'][:16].replace('T', ' '))} UTC</p>
   </div>

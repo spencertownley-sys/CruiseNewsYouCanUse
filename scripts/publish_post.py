@@ -522,8 +522,8 @@ PAGE_TEMPLATE = """<!doctype html>
 <header class="site-header">
   <div class="site-header-inner">
     <div class="site-brand">
-      <span class="wave">🌊</span>
-      <h1 class="site-title"><a href="{asset_prefix}index.html">{site_name}</a></h1>
+      <span class="wave" aria-hidden="true">🌊</span>
+      <p class="site-title"><a href="{asset_prefix}index.html">{site_name}</a></p>
     </div>
     <p class="site-tagline">{site_tagline}</p>
     <nav class="site-nav">
@@ -565,7 +565,7 @@ def render_post_page(entry, parsed):
     content = f"""<a class="back-link" href="../index.html">&larr; All posts</a>
 <article>
   <div class="post-header">
-    <p class="post-date">{entry['display_date']}</p>
+    <p class="post-date"><time datetime="{entry['date']}">{entry['display_date']}</time></p>
     <h1>{escape(parsed['title'])}</h1>
     {window_html}
   </div>
@@ -769,7 +769,7 @@ def render_index_page(entries):
 <div class="home-grid">
   <article class="featured-brief" data-hide-on-search>
     <div class="post-header">
-      <p class="post-date"><span class="latest-tag">Latest brief</span> {latest['display_date']}</p>
+      <p class="post-date"><span class="latest-tag">Latest brief</span> <time datetime="{latest['date']}">{latest['display_date']}</time></p>
       <h1><a href="{latest['url']}">{escape(parsed['title'])}</a></h1>
       {window_html}
     </div>
