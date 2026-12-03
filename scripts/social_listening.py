@@ -1216,6 +1216,9 @@ def render(date, cfg):
         (PAGES_DIR / f"{d}.html").write_text(render_report(rep, cfg, hist, reports, "../"))
     rep = json.loads(report_path(latest).read_text())
     (ROOT / "social.html").write_text(render_report(rep, cfg, hist, reports, ""))
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import publish_post  # noqa: E402
+    publish_post.write_sitemap()  # keep sitemap.xml in step with the social day pages
     print(f"Wrote social.html (latest: {latest}) and {len(reports)} day page(s) in social/")
 
 

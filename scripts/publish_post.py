@@ -796,6 +796,59 @@ def render_index_page(entries):
     return page.replace("<main>", '<main class="home">', 1)
 
 
+def write_feed(entries):
+    """Atom feed of the latest FEED_SIZE briefs at the site root (feed.xml)."""
+    entries = sorted(entries, key=lambda x: x["date"], reverse=True)[:FEED_SIZE]
+    updated = f"{entries[0]['date']}T00:00:00Z" if entries else "1970-01-01T00:00:00Z"
+    items = []
+    for e in entries:
+        url = post_url(e["date"])
+        items.append(f"""  <entry>
+    <title>{escape(no_em(e['title']))}</title>
+    <link rel="alternate" type="text/html" href="{escape(url)}"/>
+    <id>{escape(url)}</id>
+    <published>{e['date']}T00:00:00Z</published>
+    <updated>{e['date']}T00:00:00Z</updated>
+    <summary>{escape(no_em(html_unescape(e.get('excerpt', ''))))}</summary>
+  </entry>""")
+    feed = f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>{escape(SITE_NAME)}</title>
+  <subtitle>{escape(SITE_TAGLINE)}</subtitle>
+  <link rel="alternate" type="text/html" href="{SITE_URL}"/>
+  <link rel="self" type="application/atom+xml" href="{SITE_URL}feed.xml"/>
+  <id>{SITE_URL}feed.xml</id>
+  <updated>{updated}</updated>
+  <author><name>{escape(SITE_NAME)}</name><uri>{SITE_URL}</uri></author>
+{chr(10).join(items)}
+</feed>
+"""
+    FEED_FILE.write_text(feed)
+    return len(items)
+
+
+def write_sitemap():
+    """sitemap.xml at the site root, rebuilt from the pages on disk: the
+    homepage, every post, social.html and every social day page. A github.io
+    project site cannot serve robots.txt, so submit this URL in Search Console
+    (https://spencertownley-sys.github.io/CruiseNewsYouCanUse/sitemap.xml)."""
+    date_re = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    posts = sorted(p.stem for p in POSTS_DIR.glob("*.html") if date_re.match(p.stem))
+    social = sorted(p.stem for p in (ROOT / "social").glob("*.html") if date_re.match(p.stem))
+    urls = []
+    if posts:
+        urls.append((SITE_URL, posts[-1]))
+    if (ROOT / "social.html").exists() and social:
+        urls.append((SITE_URL + "social.html", social[-1]))
+    urls += [(post_url(d), d) for d in reversed(posts)]
+    urls += [(f"{SITE_URL}social/{d}.html", d) for d in reversed(social)]
+    body = "\n".join(f"  <url><loc>{escape(u)}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
+    SITEMAP_FILE.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                            f"{body}\n</urlset>\n")
+    return len(urls)
+
+
 def rebuild_pages():
     """Re-render every post page and index.html from data/ after a template
     change. Reads data/ but never writes it (the daily job owns those files)."""
@@ -809,7 +862,9 @@ def rebuild_pages():
         (POSTS_DIR / f"{e['date']}.html").write_text(render_post_page(e, parse_source(src.read_text())))
         n += 1
     (ROOT / "index.html").write_text(render_index_page(entries))
-    print(f"Re-rendered {n} post page(s) and index.html (data/ untouched)")
+    n_feed = write_feed(entries)
+    n_urls = write_sitemap()
+    print(f"Re-rendered {n} post page(s) and index.html, feed.xml ({n_feed}) and sitemap.xml ({n_urls}); data/ untouched")
 
 
 def main():
@@ -868,12 +923,15 @@ def main():
     PODCAST_SOURCE_PAGE.write_text(render_podcast_source_page(parsed))
 
     n_records = rebuild_search_index(entries)
+    n_feed = write_feed(entries)
+    n_urls = write_sitemap()
 
     print(f"Wrote posts/{slug}.html")
     print(f"Updated index.html ({len(entries)} post(s) total)")
     print(f"Updated data/posts.json")
     print(f"Updated podcast-source.html (paste its URL into NotebookLM for today's Audio Overview)")
     print(f"Rebuilt data/search.json ({n_records} searchable sections)")
+    print(f"Updated feed.xml ({n_feed} entries) and sitemap.xml ({n_urls} URLs)")
 
 
 if __name__ == "__main__":
