@@ -66,6 +66,12 @@ SITE_NAME = "Cruise News You Can Use"
 SITE_TAGLINE = "Daily updates on the major cruise lines and the rest of the cruise world."
 SITE_URL = "https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"
 
+OG_IMAGE = SITE_URL + "assets/og.jpg"
+OG_IMAGE_ALT = f"{SITE_NAME}: daily cruise industry news"
+FEED_FILE = ROOT / "feed.xml"
+SITEMAP_FILE = ROOT / "sitemap.xml"
+FEED_SIZE = 30
+
 TICKER_RE = re.compile(r"\[([A-Z]{2,6})\](?!\()")
 
 
@@ -78,6 +84,95 @@ def load_manifest():
 def save_manifest(entries):
     DATA_DIR.mkdir(exist_ok=True)
     MANIFEST.write_text(json.dumps(entries, indent=2) + "\n")
+
+
+def no_em(text):
+    """Site copy rule: no em dashes in meta tags, feeds or structured data."""
+    text = re.sub(r"\s*\u2014\s*", ": ", str(text), count=1)
+    return re.sub(r"\s*\u2014\s*", ", ", text)
+
+
+def json_ld(data):
+    """Serialise JSON-LD for an inline <script>, safe against </script> breakout."""
+    raw = json.dumps(data, ensure_ascii=False, indent=2)
+    raw = raw.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
+    return f'<script type="application/ld+json">\n{raw}\n</script>\n'
+
+
+def head_tags(canonical, title, description, og_type="website", published=None, ld=None, robots=None):
+    """Canonical, feed link, Open Graph, Twitter and optional JSON-LD tags for
+    the <head>. Every page the generators write goes through this."""
+    title, description = no_em(title), no_em(description)
+    lines = []
+    if robots:
+        lines.append(f'<meta name="robots" content="{attr(robots)}">')
+    if canonical:
+        lines.append(f'<link rel="canonical" href="{attr(canonical)}">')
+    lines += [
+        f'<link rel="alternate" type="application/atom+xml" title="{attr(SITE_NAME)}" href="{SITE_URL}feed.xml">',
+        f'<meta property="og:type" content="{og_type}">',
+        f'<meta property="og:site_name" content="{attr(SITE_NAME)}">',
+        f'<meta property="og:title" content="{attr(title)}">',
+        f'<meta property="og:description" content="{attr(description)}">',
+    ]
+    if canonical:
+        lines.append(f'<meta property="og:url" content="{attr(canonical)}">')
+    lines += [
+        f'<meta property="og:image" content="{OG_IMAGE}">',
+        '<meta property="og:image:width" content="1200">',
+        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image:alt" content="{attr(OG_IMAGE_ALT)}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{attr(title)}">',
+        f'<meta name="twitter:description" content="{attr(description)}">',
+        f'<meta name="twitter:image" content="{OG_IMAGE}">',
+    ]
+    if published:
+        lines.append(f'<meta property="article:published_time" content="{attr(published)}">')
+    out = "\n".join(lines) + "\n"
+    if ld:
+        out += json_ld(ld)
+    return out
+
+
+def post_url(date_iso):
+    return f"{SITE_URL}posts/{date_iso}.html"
+
+
+def blog_posting_ld(entry, parsed):
+    url = post_url(entry["date"])
+    org = {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL}
+    return {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": no_em(parsed["title"])[:110],
+        "description": no_em(entry.get("excerpt", parsed["title"])),
+        "datePublished": entry["date"],
+        "dateModified": entry["date"],
+        "url": url,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "image": [OG_IMAGE],
+        "inLanguage": "en",
+        "author": org,
+        "publisher": org,
+        "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE_URL},
+    }
+
+
+def website_ld():
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": SITE_NAME,
+        "url": SITE_URL,
+        "description": SITE_TAGLINE,
+        "inLanguage": "en",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {"@type": "EntryPoint", "urlTemplate": SITE_URL + "index.html?q={search_term_string}"},
+            "query-input": "required name=search_term_string",
+        },
+    }
 
 
 def attr(text):
@@ -420,7 +515,7 @@ PAGE_TEMPLATE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{page_title}</title>
 <meta name="description" content="{meta_description}">
-<link rel="stylesheet" href="{asset_prefix}assets/style.css">
+{head_extra}<link rel="stylesheet" href="{asset_prefix}assets/style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
 </head>
 <body>
@@ -484,6 +579,8 @@ def render_post_page(entry, parsed):
     return PAGE_TEMPLATE.format(
         page_title=escape(f"{parsed['title']} — {SITE_NAME}"),
         meta_description=attr(entry.get("excerpt", parsed["title"])),
+        head_extra=head_tags(post_url(entry["date"]), parsed["title"], entry.get("excerpt", parsed["title"]),
+                             og_type="article", published=entry["date"], ld=blog_posting_ld(entry, parsed)),
         asset_prefix="../",
         site_name=SITE_NAME,
         site_tagline=SITE_TAGLINE,
@@ -636,6 +733,7 @@ def render_index_page(entries):
     if not entries:
         content = '<p class="empty-state">No posts yet — check back after the next weekday brief.</p>'
         return PAGE_TEMPLATE.format(page_title=SITE_NAME, meta_description=SITE_TAGLINE,
+                                    head_extra=head_tags(SITE_URL, SITE_NAME, SITE_TAGLINE, ld=website_ld()),
                                     asset_prefix="", site_name=SITE_NAME,
                                     site_tagline=SITE_TAGLINE, content=content)
 
@@ -689,6 +787,7 @@ def render_index_page(entries):
     page = PAGE_TEMPLATE.format(
         page_title=SITE_NAME,
         meta_description=SITE_TAGLINE,
+        head_extra=head_tags(SITE_URL, SITE_NAME, SITE_TAGLINE, ld=website_ld()),
         asset_prefix="",
         site_name=SITE_NAME,
         site_tagline=SITE_TAGLINE,

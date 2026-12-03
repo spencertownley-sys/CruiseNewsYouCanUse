@@ -927,6 +927,18 @@ def _page_template():
     return publish_post.PAGE_TEMPLATE, publish_post.SITE_NAME, publish_post.SITE_TAGLINE
 
 
+def _head_tags(*args, **kwargs):
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import publish_post  # noqa: E402
+    return publish_post.head_tags(*args, **kwargs)
+
+
+def _site_url():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import publish_post  # noqa: E402
+    return publish_post.SITE_URL
+
+
 def e(s):
     return html.escape(str(s if s is not None else ""))
 
@@ -1176,6 +1188,10 @@ Sample sizes are small, so treat single-day scores as a pulse, not a poll.</p></
     return tmpl.format(
         page_title=f"Social Pulse — {display_date} — {site_name}",
         meta_description=f"Social sentiment on the major cruise lines for {display_date}: {t['posts']} posts, net {fmt_score(t['net_score'])}.",
+        head_extra=_head_tags(
+            _site_url() + ("social.html" if not asset_prefix else f"social/{date}.html"),
+            f"Social Pulse: {display_date}",
+            f"Social sentiment on the major cruise lines for {display_date}: {t['posts']} posts, net {fmt_score(t['net_score'])}."),
         asset_prefix=asset_prefix,
         site_name=site_name,
         site_tagline=site_tagline,
