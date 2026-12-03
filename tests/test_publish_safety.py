@@ -176,5 +176,31 @@ class CommittedOutputTests(unittest.TestCase):
                 self.assertEqual(rendered, page.read_text(), f"posts/{e['date']}.html is out of date")
 
 
+class PageStructureTests(unittest.TestCase):
+    """Every public page parses, has one <h1>, a canonical and valid JSON-LD."""
+
+    def test_pages(self):
+        pages = [ROOT / "index.html", ROOT / "social.html"] + sorted((ROOT / "posts").glob("*.html")) \
+            + sorted((ROOT / "social").glob("*.html"))
+        for page in pages:
+            if not page.exists():
+                continue
+            with self.subTest(page=page.name):
+                html = page.read_text()
+                HTMLParser().feed(html)
+                self.assertEqual(len(re.findall(r"<h1[\s>]", html)), 1, "exactly one <h1>")
+                self.assertRegex(html, r'<link rel="canonical" href="https://[^"]+">')
+                self.assertRegex(html, r'<meta property="og:image" content="https://[^"]+">')
+                for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                    json.loads(block)
+
+    def test_feed_and_sitemap_parse(self):
+        import xml.dom.minidom
+        for name in ("feed.xml", "sitemap.xml"):
+            path = ROOT / name
+            if path.exists():
+                xml.dom.minidom.parse(str(path))
+
+
 if __name__ == "__main__":
     unittest.main()

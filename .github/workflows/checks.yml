@@ -1,0 +1,38 @@
+name: Site checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekdays 18:17 UTC: fails (and emails the repo owner) if the daily brief went stale.
+    - cron: "17 18 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Safety and output tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Freshness (scheduled runs only)
+        if: github.event_name == 'schedule'
+        run: |
+          python3 - <<'PY'
+          import datetime, json, sys
+          latest = max(e["date"] for e in json.load(open("data/posts.json")))
+          d, today, gap = datetime.date.fromisoformat(latest), datetime.date.today(), 0
+          while d < today:
+              d += datetime.timedelta(days=1)
+              gap += d.weekday() < 5
+          print(f"latest brief {latest}, {gap} weekday(s) behind")
+          sys.exit(1 if gap > 2 else 0)
+          PY
