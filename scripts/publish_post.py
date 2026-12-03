@@ -516,7 +516,11 @@ PAGE_TEMPLATE = """<!doctype html>
 <title>{page_title}</title>
 <meta name="description" content="{meta_description}">
 {head_extra}<link rel="stylesheet" href="{asset_prefix}assets/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
+<link rel="icon" href="{asset_prefix}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{asset_prefix}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{asset_prefix}assets/apple-touch-icon.png">
+<link rel="manifest" href="{asset_prefix}assets/site.webmanifest">
+<meta name="theme-color" content="#0b2a3f">
 </head>
 <body>
 <header class="site-header">
