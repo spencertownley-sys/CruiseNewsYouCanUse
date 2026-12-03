@@ -800,6 +800,32 @@ def render_index_page(entries):
     return page.replace("<main>", '<main class="home">', 1)
 
 
+NOT_FOUND_PAGE = ROOT / "404.html"
+
+
+def render_404_page():
+    """Branded 404 for the GitHub Pages project site. It can be served at any
+    path, so every link and asset uses the absolute SITE_URL."""
+    content = f"""<article>
+  <div class="post-header">
+    <h1>Page not found</h1>
+    <p class="post-window">That page isn't here. It may have moved, or the link may be mistyped.</p>
+  </div>
+  <div class="post-body">
+    <p><a href="{SITE_URL}">Read the latest brief</a>, <a href="{SITE_URL}index.html#search">search every brief</a>, or see the <a href="{SITE_URL}social.html">Social Pulse</a>.</p>
+  </div>
+</article>"""
+    return PAGE_TEMPLATE.format(
+        page_title=escape(f"Page not found | {SITE_NAME}"),
+        meta_description=attr(SITE_TAGLINE),
+        head_extra=head_tags(None, f"Page not found, {SITE_NAME}", SITE_TAGLINE, robots="noindex"),
+        asset_prefix=SITE_URL,
+        site_name=SITE_NAME,
+        site_tagline=SITE_TAGLINE,
+        content=content,
+    )
+
+
 def write_feed(entries):
     """Atom feed of the latest FEED_SIZE briefs at the site root (feed.xml)."""
     entries = sorted(entries, key=lambda x: x["date"], reverse=True)[:FEED_SIZE]
@@ -866,6 +892,7 @@ def rebuild_pages():
         (POSTS_DIR / f"{e['date']}.html").write_text(render_post_page(e, parse_source(src.read_text())))
         n += 1
     (ROOT / "index.html").write_text(render_index_page(entries))
+    NOT_FOUND_PAGE.write_text(render_404_page())
     n_feed = write_feed(entries)
     n_urls = write_sitemap()
     print(f"Re-rendered {n} post page(s) and index.html, feed.xml ({n_feed}) and sitemap.xml ({n_urls}); data/ untouched")
@@ -927,6 +954,7 @@ def main():
     PODCAST_SOURCE_PAGE.write_text(render_podcast_source_page(parsed))
 
     n_records = rebuild_search_index(entries)
+    NOT_FOUND_PAGE.write_text(render_404_page())
     n_feed = write_feed(entries)
     n_urls = write_sitemap()
 
