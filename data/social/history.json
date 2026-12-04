@@ -236,5 +236,55 @@
         "net_score": 67
       }
     }
+  },
+  "2026-12-04": {
+    "posts": 29,
+    "net_score": 17,
+    "brands": {
+      "carnival_corp": {
+        "posts": 2,
+        "net_score": -100
+      },
+      "carnival": {
+        "posts": 2,
+        "net_score": 50
+      },
+      "hal": {
+        "posts": 2,
+        "net_score": 0
+      },
+      "seabourn": {
+        "posts": 1,
+        "net_score": 100
+      },
+      "cunard": {
+        "posts": 1,
+        "net_score": 100
+      },
+      "rci": {
+        "posts": 8,
+        "net_score": -38
+      },
+      "celebrity": {
+        "posts": 1,
+        "net_score": 100
+      },
+      "msc": {
+        "posts": 3,
+        "net_score": 67
+      },
+      "virgin": {
+        "posts": 2,
+        "net_score": 0
+      },
+      "disney": {
+        "posts": 8,
+        "net_score": 62
+      },
+      "viking": {
+        "posts": 1,
+        "net_score": -100
+      }
+    }
   }
 }

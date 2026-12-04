@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"/>
   <link rel="self" type="application/atom+xml" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml"/>
   <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>Cruise News You Can Use</name><uri>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/</uri></author>
+  <entry>
+    <title>Cruise brief: Fri Dec 4, 2026</title>
+    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-04.html"/>
+    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-04.html</id>
+    <published>2026-12-04T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Carnival started dynamic pricing for drink packages and Wi-Fi on Dec 1. Readers say CHEERS now costs about $73.99 a day on 3- to 6-night sailings, up from $69.95, and Wi-Fi startin…</summary>
+  </entry>
   <entry>
     <title>Cruise brief: Thu Dec 3, 2026</title>
     <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-03.html"/>
@@ -238,13 +246,5 @@
     <published>2026-10-26T00:00:00Z</published>
     <updated>2026-10-26T00:00:00Z</updated>
     <summary>RCL Going into Tuesday's Q3 report, consensus is about $6.38 EPS (up about 11%) on $5.61B revenue, and FY2026 EPS of about $17.83. A preview pegged shares at $276.51, about 16x 202…</summary>
-  </entry>
-  <entry>
-    <title>Cruise brief: Fri Oct 23, 2026</title>
-    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-10-23.html"/>
-    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-10-23.html</id>
-    <published>2026-10-23T00:00:00Z</published>
-    <updated>2026-10-23T00:00:00Z</updated>
-    <summary>CCL Princess is expanding its Sanctuary Collection premium tier, which includes the Princess Premier package and a private club, pool and restaurant, to five Royal-class ships. Roy…</summary>
   </entry>
 </feed>
