@@ -1114,7 +1114,7 @@ def render_report(report, cfg, hist, all_dates, asset_prefix):
             f'<td class="num"><span class="score {score_class(r["net_score"])}">{fmt_score(r["net_score"])}</span></td>'
             f'<td>{sample_html(r["samples"][:1], platforms)}</td></tr>'
             for r in rows)
-        return (f'<div class="table-wrap"><table class="pulse-table"><thead><tr><th>{kind.title()}</th><th>Posts</th><th>Pos</th><th>Neg</th><th>Net</th><th>Example</th></tr></thead>'
+        return (f'<div class="table-wrap" tabindex="0" role="region" aria-label="Standout {e(kind)}"><table class="pulse-table"><thead><tr><th>{kind.title()}</th><th>Posts</th><th>Pos</th><th>Neg</th><th>Net</th><th>Example</th></tr></thead>'
                 f'<tbody>{trs}</tbody></table></div>')
 
     standouts_html = f"""<section><h2 class="sec">Standouts</h2>
@@ -1133,7 +1133,7 @@ def render_report(report, cfg, hist, all_dates, asset_prefix):
             f'<td class="num"><span class="score {score_class(x["net_score"])}">{fmt_score(x["net_score"])}</span></td>'
             f'<td>{e(", ".join(_brand_names(x["brands"], cfg)))}</td></tr>'
             for x in topics)
-        topics_html = (f'<section><h2 class="sec">Focus topics</h2><div class="table-wrap"><table class="pulse-table"><thead><tr><th>Topic</th><th>Posts</th><th>Pos</th><th>Neg</th><th>Net</th><th>Brands</th></tr></thead>'
+        topics_html = (f'<section><h2 class="sec">Focus topics</h2><div class="table-wrap" tabindex="0" role="region" aria-label="Focus topics"><table class="pulse-table"><thead><tr><th>Topic</th><th>Posts</th><th>Pos</th><th>Neg</th><th>Net</th><th>Brands</th></tr></thead>'
                        f'<tbody>{trs}</tbody></table></div></section>')
 
     # ---- all posts table (the accessible table view)
@@ -1146,7 +1146,7 @@ def render_report(report, cfg, hist, all_dates, asset_prefix):
            if is_web_url(p.get("url")) else f'<td>{e(p.get("author") or "post")}: {e(p["excerpt"])}</td></tr>')
         for p in report["posts"])
     posts_html = (f'<details class="all-posts"><summary>All {len(report["posts"])} rated posts</summary>'
-                  f'<div class="table-wrap"><table class="pulse-table"><thead><tr><th>Platform</th><th>Sentiment</th><th>Brand</th><th>Ship / place</th><th>Post</th></tr></thead>'
+                  f'<div class="table-wrap" tabindex="0" role="region" aria-label="All rated posts"><table class="pulse-table"><thead><tr><th>Platform</th><th>Sentiment</th><th>Brand</th><th>Ship / place</th><th>Post</th></tr></thead>'
                   f'<tbody>{rows}</tbody></table></div></details>') if report["posts"] else ""
 
     # ---- archive
