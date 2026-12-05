@@ -523,6 +523,7 @@ PAGE_TEMPLATE = """<!doctype html>
 <meta name="theme-color" content="#0b2a3f">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="site-header-inner">
     <div class="site-brand">
@@ -530,7 +531,7 @@ PAGE_TEMPLATE = """<!doctype html>
       <p class="site-title"><a href="{asset_prefix}index.html">{site_name}</a></p>
     </div>
     <p class="site-tagline">{site_tagline}</p>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="Main">
       <a href="{asset_prefix}index.html">Home</a>
       <a href="{asset_prefix}index.html#search">Search</a>
       <a href="{asset_prefix}social.html">Social Pulse</a>
@@ -538,7 +539,7 @@ PAGE_TEMPLATE = """<!doctype html>
     </nav>
   </div>
 </header>
-<main>
+<main id="main">
 {content}
 </main>
 <footer class="site-footer">
@@ -603,6 +604,7 @@ PODCAST_SOURCE_TEMPLATE = """<!doctype html>
 <meta name="robots" content="noindex">
 </head>
 <body>
+<main>
 <p><em>Paste this page's URL into NotebookLM as a source, then generate an Audio Overview. This
 page always holds the latest weekday brief — re-add it each morning to get today's content.</em></p>
 <h1>{title}</h1>
@@ -610,6 +612,7 @@ page always holds the latest weekday brief — re-add it each morning to get tod
 {top3_html}
 {body_html}
 {watch_next_html}
+</main>
 </body>
 </html>
 """
@@ -767,6 +770,7 @@ def render_index_page(entries):
       <button type="button" id="search-clear" class="search-clear" hidden>Clear</button>
     </div>
     <p class="search-hint">{archive_note}</p>
+    <p id="search-status" class="visually-hidden" role="status" aria-live="polite"></p>
   </form>
   <div id="search-results" class="search-results" hidden></div>
 </section>
@@ -797,7 +801,7 @@ def render_index_page(entries):
         site_tagline=SITE_TAGLINE,
         content=content,
     )
-    return page.replace("<main>", '<main class="home">', 1)
+    return page.replace('<main id="main">', '<main id="main" class="home">', 1)
 
 
 NOT_FOUND_PAGE = ROOT / "404.html"
@@ -892,10 +896,14 @@ def rebuild_pages():
         (POSTS_DIR / f"{e['date']}.html").write_text(render_post_page(e, parse_source(src.read_text())))
         n += 1
     (ROOT / "index.html").write_text(render_index_page(entries))
+    # podcast-source.html always holds the newest brief, so re-render it from that one.
+    newest = max((e for e in entries if (DATA_DIR / f"{e['date']}.md").exists()), key=lambda e: e["date"], default=None)
+    if newest:
+        PODCAST_SOURCE_PAGE.write_text(render_podcast_source_page(parse_source((DATA_DIR / f"{newest['date']}.md").read_text())))
     NOT_FOUND_PAGE.write_text(render_404_page())
     n_feed = write_feed(entries)
     n_urls = write_sitemap()
-    print(f"Re-rendered {n} post page(s) and index.html, feed.xml ({n_feed}) and sitemap.xml ({n_urls}); data/ untouched")
+    print(f"Re-rendered {n} post page(s), index.html, podcast-source.html, feed.xml ({n_feed}) and sitemap.xml ({n_urls}); data/ untouched")
 
 
 def main():

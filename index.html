@@ -46,6 +46,7 @@
 <meta name="theme-color" content="#0b2a3f">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="site-header-inner">
     <div class="site-brand">
@@ -53,7 +54,7 @@
       <p class="site-title"><a href="index.html">Cruise News You Can Use</a></p>
     </div>
     <p class="site-tagline">Daily updates on the major cruise lines and the rest of the cruise world.</p>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="index.html#search">Search</a>
       <a href="social.html">Social Pulse</a>
@@ -61,7 +62,7 @@
     </nav>
   </div>
 </header>
-<main class="home">
+<main id="main" class="home">
 <section class="search" id="search">
   <form class="search-form" role="search" onsubmit="return false">
     <label class="search-label" for="search-input">Search every brief</label>
@@ -70,6 +71,7 @@
       <button type="button" id="search-clear" class="search-clear" hidden>Clear</button>
     </div>
     <p class="search-hint">48 daily briefs on file since Wednesday, September 30, 2026, all searchable.</p>
+    <p id="search-status" class="visually-hidden" role="status" aria-live="polite"></p>
   </form>
   <div id="search-results" class="search-results" hidden></div>
 </section>

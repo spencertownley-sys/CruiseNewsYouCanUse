@@ -4,6 +4,7 @@
   var input = document.getElementById("search-input");
   var results = document.getElementById("search-results");
   var clearBtn = document.getElementById("search-clear");
+  var status = document.getElementById("search-status");
   var archive = document.querySelector("[data-hide-on-search]");
   var archiveHeading = null;
   if (!input || !results) return;
@@ -67,6 +68,7 @@
   function render(q) {
     var ts = terms(q);
     if (!ts.length) {
+      if (status) status.textContent = "";
       results.hidden = true;
       results.innerHTML = "";
       if (archive) archive.hidden = false;
@@ -85,11 +87,12 @@
       hits.forEach(function (h) { days[h.rec.date] = true; });
       var nDays = Object.keys(days).length;
 
-      var html = '<p class="search-summary">' +
-        (hits.length
-          ? hits.length + " match" + (hits.length === 1 ? "" : "es") + " across " + nDays + " brief" + (nDays === 1 ? "" : "s")
-          : "No matches for “" + escapeHtml(q) + "”") +
-        "</p>";
+      var summary = hits.length
+        ? hits.length + " match" + (hits.length === 1 ? "" : "es") + " across " + nDays + " brief" + (nDays === 1 ? "" : "s")
+        : "No matches for “" + q + "”";
+      var html = '<p class="search-summary">' + escapeHtml(summary) + "</p>";
+      // Announce the result count to screen readers without reading out every hit.
+      if (status) status.textContent = summary;
 
       var lastDate = null;
       hits.slice(0, 100).forEach(function (h) {
