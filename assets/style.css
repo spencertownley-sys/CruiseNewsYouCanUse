@@ -38,6 +38,37 @@ h1, h2, h3, h4 {
 a { color: var(--teal); text-decoration: none; }
 a:hover { color: var(--coral); text-decoration: underline; }
 
+/* Links inside running text are underlined so they don't rely on colour alone (WCAG 1.4.1). */
+.post-body a, .top-stories a, .watch-next a, .samples a, .pulse-table a, .site-footer a,
+.archive a, .method a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  background: #fff;
+  color: var(--navy-deep);
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-weight: 700;
+}
+.skip-link:focus { left: 0.5rem; }
+
 /* ---------- Site header ---------- */
 
 .site-header {
@@ -221,7 +252,7 @@ main {
   font-size: 0.82rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--good);
+  color: #17704c; /* darker than --good: 5.5:1 on the pale green box */
   margin: 0 0 0.75rem;
 }
 
@@ -286,7 +317,7 @@ main {
   font-size: 0.82rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--coral);
+  color: #b84a26; /* deeper coral: 4.7:1 on the sand box */
   margin: 0 0 0.4rem;
   border: none;
   padding: 0;
@@ -830,7 +861,7 @@ main.home { max-width: 1160px; }
 
 .latest-tag {
   display: inline-block;
-  background: var(--coral);
+  background: #b84a26; /* deeper coral so the white label reaches 5.2:1 */
   color: #fff;
   border-radius: 3px;
   padding: 0.05rem 0.45rem;
@@ -893,7 +924,7 @@ main.home { max-width: 1160px; }
   color: var(--navy-deep);
   margin-bottom: 0.15rem;
 }
-.side-list li.current .side-day { color: var(--coral); }
+.side-list li.current .side-day { color: #b84a26; }
 
 .side-excerpt {
   display: -webkit-box;
@@ -939,4 +970,9 @@ main.home { max-width: 1160px; }
 @media (max-width: 900px) {
   .home-grid { grid-template-columns: 1fr; gap: 2rem; }
   .home-sidebar { grid-column: auto; grid-row: auto; position: static; max-height: none; overflow: visible; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
 }
