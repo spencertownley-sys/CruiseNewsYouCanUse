@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:54:51Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:54:36Z",
   "window": {
-    "since": "2026-12-08T15:00:00Z",
-    "until": "2026-12-09T15:00:00Z"
+    "since": "2026-12-09T15:00:00Z",
+    "until": "2026-12-10T15:00:00Z"
   },
   "config_version": 1,
   "totals": {
-    "posts": 24,
+    "posts": 21,
     "positive": 11,
-    "neutral": 9,
-    "negative": 4,
+    "neutral": 5,
+    "negative": 5,
     "net_score": 29,
     "weighted_score": 29
   },
@@ -21,7 +21,7 @@
     "duplicate": 0
   },
   "rated_by": {
-    "model": 24,
+    "model": 21,
     "lexicon": 0
   },
   "platforms": {
@@ -44,10 +44,10 @@
       "label": "Threads"
     },
     "bluesky": {
-      "posts": 24,
+      "posts": 21,
       "positive": 11,
-      "neutral": 9,
-      "negative": 4,
+      "neutral": 5,
+      "negative": 5,
       "net_score": 29,
       "weighted_score": 29,
       "label": "Bluesky"
@@ -73,24 +73,125 @@
   },
   "brands": [
     {
-      "posts": 3,
+      "posts": 2,
       "positive": 1,
-      "neutral": 2,
+      "neutral": 1,
       "negative": 0,
       "platforms": {
         "bluesky": {
-          "posts": 3,
+          "posts": 2,
           "positive": 1,
-          "neutral": 2,
+          "neutral": 1,
           "negative": 0,
-          "net_score": 33,
-          "weighted_score": 33
+          "net_score": 50,
+          "weighted_score": 50
         }
       },
-      "net_score": 33,
-      "weighted_score": 33,
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "carnival_corp",
+      "name": "Carnival Corporation (corporate & stock)",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4b5gpfc5wxj",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/robinflow.io/post/3n4b5gpfc5wxj",
+          "author": "@robinflow.io",
+          "posted_at": "2026-12-09T19:56:02.983Z",
+          "excerpt": "$1.8M into $CCL Jun 2027 $26 calls, swept at the ask. The biggest CCL call print so far today. That's 9.3x an average day of call flow in one print. robinflow.…",
+          "sentiment": "positive",
+          "sentiment_reason": "large bullish CCL options trade",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4byyvtric2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n4byyvtric2m",
+          "author": "@merlintrader.bsky.social",
+          "posted_at": "2026-12-10T04:09:25.998Z",
+          "excerpt": "Latest company news on $CCL, Dec 9: Carnival Corporation Ltd. will hold a conference call on Friday, December 18, 2026, to discuss fourth quarter financial res…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Carnival sets Q4 earnings call for Dec 18",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
       "key": "carnival",
       "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4d3sgn22c2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jettblue.bsky.social/post/3n4d3sgn22c2m",
+          "author": "@jettblue.bsky.social",
+          "posted_at": "2026-12-10T14:32:09.685Z",
+          "excerpt": "Good morning Andrew, dear comma this ship certainly has healthy food! You’d be eating double cheese McWhoppers on Carnival Cruise.👍💋",
+          "sentiment": "neutral",
+          "sentiment_reason": "joke about Carnival food",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "hal",
+      "name": "Holland America Line",
       "group": "Carnival Corporation",
       "ships": [
         {
@@ -100,114 +201,39 @@
           "negative": 0,
           "net_score": 100,
           "weighted_score": 100,
-          "name": "Carnival Elation",
-          "brand": "carnival",
+          "name": "Oosterdam",
+          "brand": "hal",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n467dnasgs23",
+              "id": "bluesky:3n4bv5bpreh2m",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n467dnasgs23",
-              "author": "@jnshaumeyer.bsky.social",
-              "posted_at": "2026-12-08T15:52:09.581Z",
-              "excerpt": "The white piano, at the bottom of the atrium of the cruise ship Carnival Elation, dressed for the #Holidays on a winter trip in the Caribbean. 27 Dec 2011 #Arc…",
+              "url": "https://bsky.app/profile/mediterraneanfood.bsky.social/post/3n4bv5bpreh2m",
+              "author": "@mediterraneanfood.bsky.social",
+              "posted_at": "2026-12-10T03:00:14+00:00",
+              "excerpt": "Holland America Line Reveals ‘Azul,’ a New Mediterranean Restaurant and Culinary Experience for Oosterdam https://www.diningandcooking.com/2919745/holland-amer…",
               "sentiment": "positive",
-              "sentiment_reason": "Carnival Elation's holiday piano décor",
+              "sentiment_reason": "HAL reveals Azul restaurant for Oosterdam",
               "rated_by": "model",
               "brands": [
-                "carnival"
+                "hal"
               ],
               "ships": [
-                "Carnival Elation"
+                "Oosterdam"
               ],
               "destinations": [
-                "Caribbean"
+                "Mediterranean"
               ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Carnival Luminosa",
-          "brand": "carnival",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4afrcdsqc2k",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-              "author": "@atlantatravelassoc.bsky.social",
-              "posted_at": "2026-12-09T12:52:29.837Z",
-              "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-              "sentiment": "neutral",
-              "sentiment_reason": "weekly cruise news recap",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "msc"
-              ],
-              "ships": [
-                "Carnival Luminosa",
-                "MSC World Asia"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Carnival Spirit",
-          "brand": "carnival",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n467vp4js227",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n467vp4js227",
-              "author": "@0oiiiiio0.bsky.social",
-              "posted_at": "2026-12-08T16:02:15.520Z",
-              "excerpt": "Was a Carnival Spirit Mexican Riviera cruise.",
-              "sentiment": "neutral",
-              "sentiment_reason": "recalls a Carnival Spirit cruise",
-              "rated_by": "model",
-              "brands": [
-                "carnival"
-              ],
-              "ships": [
-                "Carnival Spirit"
-              ],
-              "destinations": [
-                "Mexican Riviera"
-              ],
-              "topics": []
+              "topics": [
+                "Food & dining"
+              ]
             }
           ]
         }
       ],
       "destinations": [
         {
-          "name": "Mexican Riviera",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Caribbean",
+          "name": "Mediterranean",
           "posts": 1,
           "positive": 1,
           "neutral": 0,
@@ -218,181 +244,71 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n467dnasgs23",
+          "id": "bluesky:3n4bv5bpreh2m",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n467dnasgs23",
-          "author": "@jnshaumeyer.bsky.social",
-          "posted_at": "2026-12-08T15:52:09.581Z",
-          "excerpt": "The white piano, at the bottom of the atrium of the cruise ship Carnival Elation, dressed for the #Holidays on a winter trip in the Caribbean. 27 Dec 2011 #Arc…",
+          "url": "https://bsky.app/profile/mediterraneanfood.bsky.social/post/3n4bv5bpreh2m",
+          "author": "@mediterraneanfood.bsky.social",
+          "posted_at": "2026-12-10T03:00:14+00:00",
+          "excerpt": "Holland America Line Reveals ‘Azul,’ a New Mediterranean Restaurant and Culinary Experience for Oosterdam https://www.diningandcooking.com/2919745/holland-amer…",
           "sentiment": "positive",
-          "sentiment_reason": "Carnival Elation's holiday piano décor",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Elation"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n467vp4js227",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n467vp4js227",
-          "author": "@0oiiiiio0.bsky.social",
-          "posted_at": "2026-12-08T16:02:15.520Z",
-          "excerpt": "Was a Carnival Spirit Mexican Riviera cruise.",
-          "sentiment": "neutral",
-          "sentiment_reason": "recalls a Carnival Spirit cruise",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Spirit"
-          ],
-          "destinations": [
-            "Mexican Riviera"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 1,
-      "platforms": {
-        "bluesky": {
-          "posts": 2,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 1,
-          "net_score": -50,
-          "weighted_score": -50
-        }
-      },
-      "net_score": -50,
-      "weighted_score": -50,
-      "key": "hal",
-      "name": "Holland America Line",
-      "group": "Carnival Corporation",
-      "ships": [],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n46wxkf5ak2c",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n46wxkf5ak2c",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-08T22:54:53.729Z",
-          "excerpt": "Holland America Cruise Ship Cancels Three Amazon Ports After Sandbar Grounding. www.cruisehive.com/holland-amer... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "HAL cancels three Amazon ports after grounding",
+          "sentiment_reason": "HAL reveals Azul restaurant for Oosterdam",
           "rated_by": "model",
           "brands": [
             "hal"
           ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n46v23zbi42l",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/silkharbortravel.com/post/3n46v23zbi42l",
-          "author": "@silkharbortravel.com",
-          "posted_at": "2026-12-08T22:20:30.013Z",
-          "excerpt": "Which Holland America Neptune Suite Perks Fit a Short Cruise? Laundry items are returned within 24 hours. Full guide: silkharbortravel.com #Luxury #Travel",
-          "sentiment": "neutral",
-          "sentiment_reason": "HAL Neptune Suite perks guide",
-          "rated_by": "model",
-          "brands": [
-            "hal"
+          "ships": [
+            "Oosterdam"
           ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
+          "destinations": [
+            "Mediterranean"
+          ],
+          "topics": [
+            "Food & dining"
+          ]
         }
       ]
     },
     {
-      "posts": 4,
+      "posts": 1,
       "positive": 1,
-      "neutral": 3,
+      "neutral": 0,
       "negative": 0,
       "platforms": {
         "bluesky": {
-          "posts": 4,
+          "posts": 1,
           "positive": 1,
-          "neutral": 3,
+          "neutral": 0,
           "negative": 0,
-          "net_score": 25,
-          "weighted_score": 25
+          "net_score": 100,
+          "weighted_score": 100
         }
       },
-      "net_score": 25,
-      "weighted_score": 25,
+      "net_score": 100,
+      "weighted_score": 100,
       "key": "cunard",
       "name": "Cunard",
       "group": "Carnival Corporation",
       "ships": [
         {
-          "posts": 2,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Queen Elizabeth",
-          "brand": "cunard",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n46nwlkbl227",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/jarvob.bsky.social/post/3n46nwlkbl227",
-              "author": "@jarvob.bsky.social",
-              "posted_at": "2026-12-08T20:13:17.714Z",
-              "excerpt": "Queen Elizabeth in the port 🚢 #askwxm 🫡",
-              "sentiment": "neutral",
-              "sentiment_reason": "Queen Elizabeth in port",
-              "rated_by": "model",
-              "brands": [
-                "cunard"
-              ],
-              "ships": [
-                "Queen Elizabeth"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        },
-        {
           "posts": 1,
-          "positive": 0,
-          "neutral": 1,
+          "positive": 1,
+          "neutral": 0,
           "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
+          "net_score": 100,
+          "weighted_score": 100,
           "name": "Queen Anne",
           "brand": "cunard",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n4a3f3yn7227",
+              "id": "bluesky:3n4b27e6eak2m",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/geoffbrock.bsky.social/post/3n4a3f3yn7227",
-              "author": "@geoffbrock.bsky.social",
-              "posted_at": "2026-12-09T09:46:43.106Z",
-              "excerpt": "The Queen Anne in port with another Aida ship .",
-              "sentiment": "neutral",
-              "sentiment_reason": "Queen Anne in port with an AIDA ship",
+              "url": "https://bsky.app/profile/marinepaintings.bsky.social/post/3n4b27e6eak2m",
+              "author": "@marinepaintings.bsky.social",
+              "posted_at": "2026-12-09T18:58:16.354Z",
+              "excerpt": "Delivered this week to a buyer in the USA, this painting shows Queen Anne's Maiden Voyage from Southampton in 2024. The artwork page is still available to view…",
+              "sentiment": "positive",
+              "sentiment_reason": "painting of Queen Anne's maiden voyage",
               "rated_by": "model",
               "brands": [
                 "cunard"
@@ -400,215 +316,123 @@
               "ships": [
                 "Queen Anne"
               ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n46nk4u2usk6",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/ianrobo.bsky.social/post/3n46nk4u2usk6",
-          "author": "@ianrobo.bsky.social",
-          "posted_at": "2026-12-08T20:06:19.655Z",
-          "excerpt": "I have a great idea for my 25th wedding anniversary in 29 ... so has anyone done the QM2 Cunard ? is it worth it ??",
-          "sentiment": "positive",
-          "sentiment_reason": "considering QM2 for an anniversary",
-          "rated_by": "model",
-          "brands": [
-            "cunard"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Pricing, fees & value"
-          ]
-        },
-        {
-          "id": "bluesky:3n46nwlkbl227",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/jarvob.bsky.social/post/3n46nwlkbl227",
-          "author": "@jarvob.bsky.social",
-          "posted_at": "2026-12-08T20:13:17.714Z",
-          "excerpt": "Queen Elizabeth in the port 🚢 #askwxm 🫡",
-          "sentiment": "neutral",
-          "sentiment_reason": "Queen Elizabeth in port",
-          "rated_by": "model",
-          "brands": [
-            "cunard"
-          ],
-          "ships": [
-            "Queen Elizabeth"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 7,
-      "positive": 3,
-      "neutral": 3,
-      "negative": 1,
-      "platforms": {
-        "bluesky": {
-          "posts": 7,
-          "positive": 3,
-          "neutral": 3,
-          "negative": 1,
-          "net_score": 29,
-          "weighted_score": 29
-        }
-      },
-      "net_score": 29,
-      "weighted_score": 29,
-      "key": "rci",
-      "name": "Royal Caribbean",
-      "group": "Royal Caribbean Group",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Icon of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4agbpj2gy26",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/skylordholidays.bsky.social/post/3n4agbpj2gy26",
-              "author": "@skylordholidays.bsky.social",
-              "posted_at": "2026-12-09T13:01:40.479390+00:00",
-              "excerpt": "2 nights in Miami, then 7 on Icon of the Seas to St Thomas, St Maarten and Coco Cay 🌴🛳️ From £1,999 pp, May 2027. Call 01923 883100. https://www.skylordcruisea…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Icon of the Seas package deal",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Icon of the Seas"
-              ],
               "destinations": [
-                "Caribbean"
+                "Northern Europe"
               ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Navigator of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4amhazno22s",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/kurosu.bsky.social/post/3n4amhazno22s",
-              "author": "@kurosu.bsky.social",
-              "posted_at": "2026-12-09T14:52:09.102Z",
-              "excerpt": "i made my very first client booking in my new travel agency business :) i love that it's for the very first cruise ship i ever sailed on, Navigator of the Seas…",
-              "sentiment": "positive",
-              "sentiment_reason": "first client booking for a cruise",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Navigator of the Seas"
-              ],
-              "destinations": [
-                "Mexican Riviera",
-                "Asia"
-              ],
-              "topics": []
+              "topics": [
+                "New ships & launches"
+              ]
             }
           ]
         }
       ],
       "destinations": [
         {
-          "name": "Caribbean",
-          "posts": 5,
-          "positive": 1,
-          "neutral": 3,
-          "negative": 1,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Mexican Riviera",
+          "name": "Northern Europe",
           "posts": 1,
           "positive": 1,
           "neutral": 0,
           "negative": 0,
           "net_score": 100,
           "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4b27e6eak2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/marinepaintings.bsky.social/post/3n4b27e6eak2m",
+          "author": "@marinepaintings.bsky.social",
+          "posted_at": "2026-12-09T18:58:16.354Z",
+          "excerpt": "Delivered this week to a buyer in the USA, this painting shows Queen Anne's Maiden Voyage from Southampton in 2024. The artwork page is still available to view…",
+          "sentiment": "positive",
+          "sentiment_reason": "painting of Queen Anne's maiden voyage",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Anne"
+          ],
+          "destinations": [
+            "Northern Europe"
+          ],
+          "topics": [
+            "New ships & launches"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 4,
+      "positive": 1,
+      "neutral": 1,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 2,
+          "net_score": -25,
+          "weighted_score": -25
+        }
+      },
+      "net_score": -25,
+      "weighted_score": -25,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 3,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
         },
         {
-          "name": "Bahamas",
+          "name": "Mediterranean",
           "posts": 1,
           "positive": 0,
           "neutral": 0,
           "negative": 1,
           "net_score": -100,
           "weighted_score": -100
-        },
-        {
-          "name": "Asia",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
         }
       ],
       "samples": [
         {
-          "id": "bluesky:3n4aghqq2he2x",
+          "id": "bluesky:3n4brinm2p22b",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/newsroom98.bsky.social/post/3n4aghqq2he2x",
-          "author": "@newsroom98.bsky.social",
-          "posted_at": "2026-12-09T13:05:03.014041+00:00",
-          "excerpt": "Wife of missing firefighter demands full video and timeline after he fell from his cabin balcony on a Royal Caribbean cruise near the Bahamas. https://continen…",
+          "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4brinm2p22b",
+          "author": "@cruiselaw.bsky.social",
+          "posted_at": "2026-12-10T01:55:04.292Z",
+          "excerpt": "It seems clear to me that the firefighter was feeling ill and his going over the railing from his balcony was probably connected to his sickness, rather than r…",
           "sentiment": "negative",
-          "sentiment_reason": "overboard firefighter's wife demands video",
+          "sentiment_reason": "lawyer questions Royal Caribbean overboard case",
           "rated_by": "model",
           "brands": [
             "rci"
           ],
           "ships": [],
-          "destinations": [
-            "Caribbean",
-            "Bahamas"
-          ],
+          "destinations": [],
           "topics": [
             "Cabins & ship condition"
           ]
         },
         {
-          "id": "bluesky:3n4a4tl55a22a",
+          "id": "bluesky:3n4c63bexxc22",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4a4tl55a22a",
-          "author": "@cruise-news.bsky.social",
-          "posted_at": "2026-12-09T10:12:42.419Z",
-          "excerpt": "@royalcaribbeanintl.bsky.social Cuts First Piece Of Steel For Sixth Icon Class Ship, Marking Start Of Construction At Meyer Turku Shipyard 👇👇 cruise-news.net/r…",
+          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n4c63bexxc22",
+          "author": "@merlintrader.bsky.social",
+          "posted_at": "2026-12-10T05:40:13.912Z",
+          "excerpt": "Latest company news on $RCL, Dec 9: Royal Caribbean Group's Board declared a quarterly dividend of $1.50 per common share, payable on January 14, 2027. Chart s…",
           "sentiment": "positive",
-          "sentiment_reason": "Royal Caribbean cuts steel for sixth Icon",
+          "sentiment_reason": "RCL declares quarterly dividend",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -620,14 +444,14 @@
           "topics": []
         },
         {
-          "id": "bluesky:3n4aiottcuc2p",
+          "id": "bluesky:3n4d2kp56dc2r",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4aiottcuc2p",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4d2kp56dc2r",
           "author": "@royalcaribbeanblog.bsky.social",
-          "posted_at": "2026-12-09T13:44:48.734Z",
-          "excerpt": "People worry too much about some things on a Royal Caribbean cruise www.royalcaribbeanblog.com/2026/12/09/t...",
+          "posted_at": "2026-12-10T14:09:56.425Z",
+          "excerpt": "Which Royal Caribbean ships are best for eating without spending extra? www.royalcaribbeanblog.com/2026/12/10/r...",
           "sentiment": "neutral",
-          "sentiment_reason": "Royal Caribbean Blog on cruise worries",
+          "sentiment_reason": "Royal Caribbean dining guide",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -636,125 +460,6 @@
           "destinations": [
             "Caribbean"
           ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 3,
-      "positive": 2,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 3,
-          "positive": 2,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 67,
-          "weighted_score": 67
-        }
-      },
-      "net_score": 67,
-      "weighted_score": 67,
-      "key": "msc",
-      "name": "MSC Cruises",
-      "group": "Other",
-      "ships": [
-        {
-          "posts": 3,
-          "positive": 2,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 67,
-          "weighted_score": 67,
-          "name": "MSC World Asia",
-          "brand": "msc",
-          "standout": true,
-          "samples": [
-            {
-              "id": "bluesky:3n47z3sxid42n",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/itercatus.fr/post/3n47z3sxid42n",
-              "author": "@itercatus.fr",
-              "posted_at": "2026-12-09T09:05:43.596447793Z",
-              "excerpt": "✨ ITERCATUS à bord | La World Galleria, au cœur du MSC World Asia. Step inside the spectacular World Galleria. #ITERCATUS #MSCWorldAsia #Croisiere #Cruise",
-              "sentiment": "positive",
-              "sentiment_reason": "MSC World Asia World Galleria",
-              "rated_by": "model",
-              "brands": [
-                "msc"
-              ],
-              "ships": [
-                "MSC World Asia"
-              ],
-              "destinations": [],
-              "topics": []
-            },
-            {
-              "id": "bluesky:3n4afrcdsqc2k",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-              "author": "@atlantatravelassoc.bsky.social",
-              "posted_at": "2026-12-09T12:52:29.837Z",
-              "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-              "sentiment": "neutral",
-              "sentiment_reason": "weekly cruise news recap",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "msc"
-              ],
-              "ships": [
-                "Carnival Luminosa",
-                "MSC World Asia"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n47z3sxid42n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/itercatus.fr/post/3n47z3sxid42n",
-          "author": "@itercatus.fr",
-          "posted_at": "2026-12-09T09:05:43.596447793Z",
-          "excerpt": "✨ ITERCATUS à bord | La World Galleria, au cœur du MSC World Asia. Step inside the spectacular World Galleria. #ITERCATUS #MSCWorldAsia #Croisiere #Cruise",
-          "sentiment": "positive",
-          "sentiment_reason": "MSC World Asia World Galleria",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC World Asia"
-          ],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4afrcdsqc2k",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-          "author": "@atlantatravelassoc.bsky.social",
-          "posted_at": "2026-12-09T12:52:29.837Z",
-          "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-          "sentiment": "neutral",
-          "sentiment_reason": "weekly cruise news recap",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "msc"
-          ],
-          "ships": [
-            "Carnival Luminosa",
-            "MSC World Asia"
-          ],
-          "destinations": [],
           "topics": []
         }
       ]
@@ -776,72 +481,260 @@
       },
       "net_score": 0,
       "weighted_score": 0,
-      "key": "virgin",
-      "name": "Virgin Voyages",
-      "group": "Other",
-      "ships": [],
-      "destinations": [
+      "key": "celebrity",
+      "name": "Celebrity Cruises",
+      "group": "Royal Caribbean Group",
+      "ships": [
         {
-          "name": "Hawaii",
           "posts": 1,
-          "positive": 1,
+          "positive": 0,
           "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100,
+          "name": "Celebrity Eclipse",
+          "brand": "celebrity",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4au6dlqvs2d",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4au6dlqvs2d",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-09T17:10:19.739Z",
+              "excerpt": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour. www.cruisehive.com/police-inves... #cruise #cruises #cruisenews #travelnews",
+              "sentiment": "negative",
+              "sentiment_reason": "Celebrity Eclipse guest died after tubing tour",
+              "rated_by": "model",
+              "brands": [
+                "celebrity"
+              ],
+              "ships": [
+                "Celebrity Eclipse"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
         }
       ],
+      "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n473t4jrec2o",
+          "id": "bluesky:3n4au6dlqvs2d",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n473t4jrec2o",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4au6dlqvs2d",
           "author": "@cruisehive.com",
-          "posted_at": "2026-12-09T00:21:53.693Z",
-          "excerpt": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico. www.cruisehive.com/coast-guard-... #cruise #cruises #cruisenews #travelnews",
+          "posted_at": "2026-12-09T17:10:19.739Z",
+          "excerpt": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour. www.cruisehive.com/police-inves... #cruise #cruises #cruisenews #travelnews",
           "sentiment": "negative",
-          "sentiment_reason": "woman airlifted from Virgin ship",
+          "sentiment_reason": "Celebrity Eclipse guest died after tubing tour",
           "rated_by": "model",
           "brands": [
-            "virgin"
+            "celebrity"
+          ],
+          "ships": [
+            "Celebrity Eclipse"
+          ],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4cwtb7ko22s",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/santoshram873.bsky.social/post/3n4cwtb7ko22s",
+          "author": "@santoshram873.bsky.social",
+          "posted_at": "2026-12-10T13:03:08.757Z",
+          "excerpt": "Celebrity Cruises just showed off the dining and shows coming to its first river ships. Here is what guests can expect on board.",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity reveals river ship dining and shows",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
           ],
           "ships": [],
           "destinations": [],
           "topics": [
-            "Safety & incidents"
+            "Food & dining"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [],
+      "destinations": [],
+      "samples": [
         {
-          "id": "bluesky:3n467aawsdc2k",
+          "id": "bluesky:3n4cwx2jwcs2k",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n467aawsdc2k",
-          "author": "@cruise-news.bsky.social",
-          "posted_at": "2026-12-08T15:50:16.001Z",
-          "excerpt": "Virgin Voyages Wraps November With Record-Breaking Results + Hawaii Sells Out Within Minutes 👇👇 cruise-news.net/virgin-voyag... Images: ©2026 Virgin Cruises In…",
-          "sentiment": "positive",
-          "sentiment_reason": "Virgin posts record November and sells out Hawaii",
+          "url": "https://bsky.app/profile/vintageaprn.bsky.social/post/3n4cwx2jwcs2k",
+          "author": "@vintageaprn.bsky.social",
+          "posted_at": "2026-12-10T13:05:16.064Z",
+          "excerpt": "Been boycotting them for years now! Only time we had to patronize them was on an NCL cruise. No other coffee choices for a latte!!",
+          "sentiment": "negative",
+          "sentiment_reason": "had to use NCL's coffee brand",
           "rated_by": "model",
           "brands": [
-            "virgin"
+            "ncl"
           ],
           "ships": [],
-          "destinations": [
-            "Hawaii"
-          ],
+          "destinations": [],
           "topics": []
         }
       ]
     },
     {
-      "posts": 4,
-      "positive": 3,
+      "posts": 2,
+      "positive": 2,
       "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4cu3honh72u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/crucero.bsky.social/post/3n4cu3honh72u",
+          "author": "@crucero.bsky.social",
+          "posted_at": "2026-12-10T12:14:02Z",
+          "excerpt": "MSC Cruises baut ihr Karibik-Angebot weiter aus Mit neun Schiffen und mehr als 200 Kreuzfahrten geht MSC Cruises in die Karibik-Wintersaison 2028/29. https://w…",
+          "sentiment": "positive",
+          "sentiment_reason": "MSC expands Caribbean program",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "virgin",
+      "name": "Virgin Voyages",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Resilient Lady",
+          "brand": "virgin",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4d3l7nuhs2r",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-10T14:28:07.491Z",
+              "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Cruise Hive news video roundup",
+              "rated_by": "model",
+              "brands": [
+                "virgin",
+                "disney"
+              ],
+              "ships": [
+                "Resilient Lady",
+                "Disney Fantasy"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4d3l7nuhs2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-10T14:28:07.491Z",
+          "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "virgin",
+            "disney"
+          ],
+          "ships": [
+            "Resilient Lady",
+            "Disney Fantasy"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 4,
+      "neutral": 1,
       "negative": 1,
       "platforms": {
         "bluesky": {
-          "posts": 4,
-          "positive": 3,
-          "neutral": 0,
+          "posts": 6,
+          "positive": 4,
+          "neutral": 1,
           "negative": 1,
           "net_score": 50,
           "weighted_score": 50
@@ -856,69 +749,223 @@
         {
           "posts": 1,
           "positive": 0,
-          "neutral": 0,
-          "negative": 1,
-          "net_score": -100,
-          "weighted_score": -100,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
           "name": "Disney Fantasy",
           "brand": "disney",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n47cf4arkc25",
+              "id": "bluesky:3n4d3l7nuhs2r",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n47cf4arkc25",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
               "author": "@cruisehive.com",
-              "posted_at": "2026-12-09T02:19:19.829Z",
-              "excerpt": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour. www.cruisehive.com/disney-fanta... #cruise #cruises #cruisenews #travelnews",
-              "sentiment": "negative",
-              "sentiment_reason": "Disney Fantasy delays sailing after medical detours",
+              "posted_at": "2026-12-10T14:28:07.491Z",
+              "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Cruise Hive news video roundup",
               "rated_by": "model",
               "brands": [
+                "virgin",
                 "disney"
               ],
               "ships": [
+                "Resilient Lady",
                 "Disney Fantasy"
               ],
               "destinations": [],
               "topics": []
             }
           ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Magic",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4arad2xg225",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4arad2xg225",
+              "author": "@thedclblog.bsky.social",
+              "posted_at": "2026-12-09T16:17:45.071Z",
+              "excerpt": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026 disneycruiselineblog.com/2026/12/trip...",
+              "sentiment": "positive",
+              "sentiment_reason": "Disney Magic Panama Canal trip log",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Magic"
+              ],
+              "destinations": [
+                "Panama Canal"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Wonder",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4atus6vhk2y",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4atus6vhk2y",
+              "author": "@intenitineraries.bsky.social",
+              "posted_at": "2026-12-09T17:04:59.500Z",
+              "excerpt": "Alaska Cruise Day 12: we disembarked the Disney Wonder and had an extra day in Vancouver to explore Granville Island at our own pace and relax before heading h…",
+              "sentiment": "positive",
+              "sentiment_reason": "enjoyed a Disney Wonder Alaska trip",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Wonder"
+              ],
+              "destinations": [
+                "Alaska"
+              ],
+              "topics": []
+            }
+          ]
         }
       ],
-      "destinations": [],
+      "destinations": [
+        {
+          "name": "Panama Canal",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Alaska",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
       "samples": [
         {
-          "id": "bluesky:3n47cf4arkc25",
+          "id": "bluesky:3n4anw3nmic2r",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n47cf4arkc25",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-09T02:19:19.829Z",
-          "excerpt": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour. www.cruisehive.com/disney-fanta... #cruise #cruises #cruisenews #travelnews",
+          "url": "https://bsky.app/profile/pucksherburn.bsky.social/post/3n4anw3nmic2r",
+          "author": "@pucksherburn.bsky.social",
+          "posted_at": "2026-12-09T15:18:20.524Z",
+          "excerpt": "Would you like 3 days at Disney then a 3 day Disney Cruise for free? I'd rather self-immolate. 4 days at a Cancun all inclusive? You got a shotgun barrel I can…",
           "sentiment": "negative",
-          "sentiment_reason": "Disney Fantasy delays sailing after medical detours",
+          "sentiment_reason": "would rather do anything than a Disney cruise",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4atus6vhk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4atus6vhk2y",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-09T17:04:59.500Z",
+          "excerpt": "Alaska Cruise Day 12: we disembarked the Disney Wonder and had an extra day in Vancouver to explore Granville Island at our own pace and relax before heading h…",
+          "sentiment": "positive",
+          "sentiment_reason": "enjoyed a Disney Wonder Alaska trip",
           "rated_by": "model",
           "brands": [
             "disney"
           ],
           "ships": [
+            "Disney Wonder"
+          ],
+          "destinations": [
+            "Alaska"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4d3l7nuhs2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-10T14:28:07.491Z",
+          "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "virgin",
+            "disney"
+          ],
+          "ships": [
+            "Resilient Lady",
             "Disney Fantasy"
           ],
           "destinations": [],
           "topics": []
-        },
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "viking",
+      "name": "Viking",
+      "group": "Other",
+      "ships": [],
+      "destinations": [],
+      "samples": [
         {
-          "id": "bluesky:3n4afccswm227",
+          "id": "bluesky:3n4b3gepvw22e",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/blogmickey.com/post/3n4afccswm227",
-          "author": "@blogmickey.com",
-          "posted_at": "2026-12-09T12:44:07.013Z",
-          "excerpt": "Disney Cruise Line has begun casting for the first-ever Disney Encanto stage show, coming to the Disney Believe in 2027 🔗 blogmickey.com/2026/12/disn...",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney casting Encanto show for Disney Believe",
+          "url": "https://bsky.app/profile/kerthulhu75.bsky.social/post/3n4b3gepvw22e",
+          "author": "@kerthulhu75.bsky.social",
+          "posted_at": "2026-12-09T19:20:05.553Z",
+          "excerpt": "Very cool. I've looked at Viking river cruises along there but I never saw anything about how much extra it would cost to dock the boat for an hour or two whil…",
+          "sentiment": "neutral",
+          "sentiment_reason": "asks about Viking river cruise costs",
           "rated_by": "model",
           "brands": [
-            "disney"
+            "viking"
           ],
           "ships": [],
           "destinations": [],
@@ -936,251 +983,10 @@
     "weighted_score": 0
   },
   "standouts": {
-    "ships": [
-      {
-        "posts": 3,
-        "positive": 2,
-        "neutral": 1,
-        "negative": 0,
-        "net_score": 67,
-        "weighted_score": 67,
-        "name": "MSC World Asia",
-        "brand": "msc",
-        "standout": true,
-        "samples": [
-          {
-            "id": "bluesky:3n47z3sxid42n",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/itercatus.fr/post/3n47z3sxid42n",
-            "author": "@itercatus.fr",
-            "posted_at": "2026-12-09T09:05:43.596447793Z",
-            "excerpt": "✨ ITERCATUS à bord | La World Galleria, au cœur du MSC World Asia. Step inside the spectacular World Galleria. #ITERCATUS #MSCWorldAsia #Croisiere #Cruise",
-            "sentiment": "positive",
-            "sentiment_reason": "MSC World Asia World Galleria",
-            "rated_by": "model",
-            "brands": [
-              "msc"
-            ],
-            "ships": [
-              "MSC World Asia"
-            ],
-            "destinations": [],
-            "topics": []
-          },
-          {
-            "id": "bluesky:3n4afrcdsqc2k",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-            "author": "@atlantatravelassoc.bsky.social",
-            "posted_at": "2026-12-09T12:52:29.837Z",
-            "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-            "sentiment": "neutral",
-            "sentiment_reason": "weekly cruise news recap",
-            "rated_by": "model",
-            "brands": [
-              "carnival",
-              "msc"
-            ],
-            "ships": [
-              "Carnival Luminosa",
-              "MSC World Asia"
-            ],
-            "destinations": [],
-            "topics": []
-          }
-        ]
-      }
-    ],
+    "ships": [],
     "destinations": []
   },
   "ships": [
-    {
-      "posts": 3,
-      "positive": 2,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 67,
-      "weighted_score": 67,
-      "name": "MSC World Asia",
-      "brand": "msc",
-      "standout": true,
-      "samples": [
-        {
-          "id": "bluesky:3n47z3sxid42n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/itercatus.fr/post/3n47z3sxid42n",
-          "author": "@itercatus.fr",
-          "posted_at": "2026-12-09T09:05:43.596447793Z",
-          "excerpt": "✨ ITERCATUS à bord | La World Galleria, au cœur du MSC World Asia. Step inside the spectacular World Galleria. #ITERCATUS #MSCWorldAsia #Croisiere #Cruise",
-          "sentiment": "positive",
-          "sentiment_reason": "MSC World Asia World Galleria",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC World Asia"
-          ],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4afrcdsqc2k",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-          "author": "@atlantatravelassoc.bsky.social",
-          "posted_at": "2026-12-09T12:52:29.837Z",
-          "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-          "sentiment": "neutral",
-          "sentiment_reason": "weekly cruise news recap",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "msc"
-          ],
-          "ships": [
-            "Carnival Luminosa",
-            "MSC World Asia"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 0,
-      "neutral": 2,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Queen Elizabeth",
-      "brand": "cunard",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n46nwlkbl227",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/jarvob.bsky.social/post/3n46nwlkbl227",
-          "author": "@jarvob.bsky.social",
-          "posted_at": "2026-12-08T20:13:17.714Z",
-          "excerpt": "Queen Elizabeth in the port 🚢 #askwxm 🫡",
-          "sentiment": "neutral",
-          "sentiment_reason": "Queen Elizabeth in port",
-          "rated_by": "model",
-          "brands": [
-            "cunard"
-          ],
-          "ships": [
-            "Queen Elizabeth"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Carnival Elation",
-      "brand": "carnival",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n467dnasgs23",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n467dnasgs23",
-          "author": "@jnshaumeyer.bsky.social",
-          "posted_at": "2026-12-08T15:52:09.581Z",
-          "excerpt": "The white piano, at the bottom of the atrium of the cruise ship Carnival Elation, dressed for the #Holidays on a winter trip in the Caribbean. 27 Dec 2011 #Arc…",
-          "sentiment": "positive",
-          "sentiment_reason": "Carnival Elation's holiday piano décor",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Elation"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Carnival Luminosa",
-      "brand": "carnival",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4afrcdsqc2k",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-          "author": "@atlantatravelassoc.bsky.social",
-          "posted_at": "2026-12-09T12:52:29.837Z",
-          "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-          "sentiment": "neutral",
-          "sentiment_reason": "weekly cruise news recap",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "msc"
-          ],
-          "ships": [
-            "Carnival Luminosa",
-            "MSC World Asia"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Carnival Spirit",
-      "brand": "carnival",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n467vp4js227",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n467vp4js227",
-          "author": "@0oiiiiio0.bsky.social",
-          "posted_at": "2026-12-08T16:02:15.520Z",
-          "excerpt": "Was a Carnival Spirit Mexican Riviera cruise.",
-          "sentiment": "neutral",
-          "sentiment_reason": "recalls a Carnival Spirit cruise",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Spirit"
-          ],
-          "destinations": [
-            "Mexican Riviera"
-          ],
-          "topics": []
-        }
-      ]
-    },
     {
       "posts": 1,
       "positive": 0,
@@ -1188,24 +994,58 @@
       "negative": 1,
       "net_score": -100,
       "weighted_score": -100,
+      "name": "Celebrity Eclipse",
+      "brand": "celebrity",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4au6dlqvs2d",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4au6dlqvs2d",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-09T17:10:19.739Z",
+          "excerpt": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour. www.cruisehive.com/police-inves... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "negative",
+          "sentiment_reason": "Celebrity Eclipse guest died after tubing tour",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [
+            "Celebrity Eclipse"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
       "name": "Disney Fantasy",
       "brand": "disney",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n47cf4arkc25",
+          "id": "bluesky:3n4d3l7nuhs2r",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n47cf4arkc25",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
           "author": "@cruisehive.com",
-          "posted_at": "2026-12-09T02:19:19.829Z",
-          "excerpt": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour. www.cruisehive.com/disney-fanta... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "Disney Fantasy delays sailing after medical detours",
+          "posted_at": "2026-12-10T14:28:07.491Z",
+          "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
           "rated_by": "model",
           "brands": [
+            "virgin",
             "disney"
           ],
           "ships": [
+            "Resilient Lady",
             "Disney Fantasy"
           ],
           "destinations": [],
@@ -1215,33 +1055,33 @@
     },
     {
       "posts": 1,
-      "positive": 0,
-      "neutral": 1,
+      "positive": 1,
+      "neutral": 0,
       "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Icon of the Seas",
-      "brand": "rci",
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Magic",
+      "brand": "disney",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4agbpj2gy26",
+          "id": "bluesky:3n4arad2xg225",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/skylordholidays.bsky.social/post/3n4agbpj2gy26",
-          "author": "@skylordholidays.bsky.social",
-          "posted_at": "2026-12-09T13:01:40.479390+00:00",
-          "excerpt": "2 nights in Miami, then 7 on Icon of the Seas to St Thomas, St Maarten and Coco Cay 🌴🛳️ From £1,999 pp, May 2027. Call 01923 883100. https://www.skylordcruisea…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Icon of the Seas package deal",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4arad2xg225",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-09T16:17:45.071Z",
+          "excerpt": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026 disneycruiselineblog.com/2026/12/trip...",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney Magic Panama Canal trip log",
           "rated_by": "model",
           "brands": [
-            "rci"
+            "disney"
           ],
           "ships": [
-            "Icon of the Seas"
+            "Disney Magic"
           ],
           "destinations": [
-            "Caribbean"
+            "Panama Canal"
           ],
           "topics": []
         }
@@ -1254,31 +1094,102 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Navigator of the Seas",
-      "brand": "rci",
+      "name": "Disney Wonder",
+      "brand": "disney",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4amhazno22s",
+          "id": "bluesky:3n4atus6vhk2y",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/kurosu.bsky.social/post/3n4amhazno22s",
-          "author": "@kurosu.bsky.social",
-          "posted_at": "2026-12-09T14:52:09.102Z",
-          "excerpt": "i made my very first client booking in my new travel agency business :) i love that it's for the very first cruise ship i ever sailed on, Navigator of the Seas…",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4atus6vhk2y",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-09T17:04:59.500Z",
+          "excerpt": "Alaska Cruise Day 12: we disembarked the Disney Wonder and had an extra day in Vancouver to explore Granville Island at our own pace and relax before heading h…",
           "sentiment": "positive",
-          "sentiment_reason": "first client booking for a cruise",
+          "sentiment_reason": "enjoyed a Disney Wonder Alaska trip",
           "rated_by": "model",
           "brands": [
-            "rci"
+            "disney"
           ],
           "ships": [
-            "Navigator of the Seas"
+            "Disney Wonder"
           ],
           "destinations": [
-            "Mexican Riviera",
-            "Asia"
+            "Alaska"
           ],
           "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Oosterdam",
+      "brand": "hal",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4bv5bpreh2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/mediterraneanfood.bsky.social/post/3n4bv5bpreh2m",
+          "author": "@mediterraneanfood.bsky.social",
+          "posted_at": "2026-12-10T03:00:14+00:00",
+          "excerpt": "Holland America Line Reveals ‘Azul,’ a New Mediterranean Restaurant and Culinary Experience for Oosterdam https://www.diningandcooking.com/2919745/holland-amer…",
+          "sentiment": "positive",
+          "sentiment_reason": "HAL reveals Azul restaurant for Oosterdam",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [
+            "Oosterdam"
+          ],
+          "destinations": [
+            "Mediterranean"
+          ],
+          "topics": [
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Queen Anne",
+      "brand": "cunard",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4b27e6eak2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/marinepaintings.bsky.social/post/3n4b27e6eak2m",
+          "author": "@marinepaintings.bsky.social",
+          "posted_at": "2026-12-09T18:58:16.354Z",
+          "excerpt": "Delivered this week to a buyer in the USA, this painting shows Queen Anne's Maiden Voyage from Southampton in 2024. The artwork page is still available to view…",
+          "sentiment": "positive",
+          "sentiment_reason": "painting of Queen Anne's maiden voyage",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Anne"
+          ],
+          "destinations": [
+            "Northern Europe"
+          ],
+          "topics": [
+            "New ships & launches"
+          ]
         }
       ]
     },
@@ -1289,25 +1200,27 @@
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "Queen Anne",
-      "brand": "cunard",
+      "name": "Resilient Lady",
+      "brand": "virgin",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4a3f3yn7227",
+          "id": "bluesky:3n4d3l7nuhs2r",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/geoffbrock.bsky.social/post/3n4a3f3yn7227",
-          "author": "@geoffbrock.bsky.social",
-          "posted_at": "2026-12-09T09:46:43.106Z",
-          "excerpt": "The Queen Anne in port with another Aida ship .",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-10T14:28:07.491Z",
+          "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
           "sentiment": "neutral",
-          "sentiment_reason": "Queen Anne in port with an AIDA ship",
+          "sentiment_reason": "Cruise Hive news video roundup",
           "rated_by": "model",
           "brands": [
-            "cunard"
+            "virgin",
+            "disney"
           ],
           "ships": [
-            "Queen Anne"
+            "Resilient Lady",
+            "Disney Fantasy"
           ],
           "destinations": [],
           "topics": []
@@ -1317,24 +1230,24 @@
   ],
   "destinations": [
     {
-      "posts": 6,
-      "positive": 2,
-      "neutral": 3,
+      "posts": 3,
+      "positive": 1,
+      "neutral": 1,
       "negative": 1,
-      "net_score": 17,
-      "weighted_score": 17,
+      "net_score": 0,
+      "weighted_score": 0,
       "name": "Caribbean",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4aghqq2he2x",
+          "id": "bluesky:3n4anaabamc2j",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/newsroom98.bsky.social/post/3n4aghqq2he2x",
-          "author": "@newsroom98.bsky.social",
-          "posted_at": "2026-12-09T13:05:03.014041+00:00",
-          "excerpt": "Wife of missing firefighter demands full video and timeline after he fell from his cabin balcony on a Royal Caribbean cruise near the Bahamas. https://continen…",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4anaabamc2j",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-09T15:06:07.166Z",
+          "excerpt": "Royal Caribbean's $650 million plan to transform cruising from Rome is facing resistance www.royalcaribbeanblog.com/2026/12/09/r...",
           "sentiment": "negative",
-          "sentiment_reason": "overboard firefighter's wife demands video",
+          "sentiment_reason": "Royal Caribbean Rome plan faces resistance",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -1342,28 +1255,24 @@
           "ships": [],
           "destinations": [
             "Caribbean",
-            "Bahamas"
+            "Mediterranean"
           ],
-          "topics": [
-            "Cabins & ship condition"
-          ]
+          "topics": []
         },
         {
-          "id": "bluesky:3n467dnasgs23",
+          "id": "bluesky:3n4c63bexxc22",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n467dnasgs23",
-          "author": "@jnshaumeyer.bsky.social",
-          "posted_at": "2026-12-08T15:52:09.581Z",
-          "excerpt": "The white piano, at the bottom of the atrium of the cruise ship Carnival Elation, dressed for the #Holidays on a winter trip in the Caribbean. 27 Dec 2011 #Arc…",
+          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n4c63bexxc22",
+          "author": "@merlintrader.bsky.social",
+          "posted_at": "2026-12-10T05:40:13.912Z",
+          "excerpt": "Latest company news on $RCL, Dec 9: Royal Caribbean Group's Board declared a quarterly dividend of $1.50 per common share, payable on January 14, 2027. Chart s…",
           "sentiment": "positive",
-          "sentiment_reason": "Carnival Elation's holiday piano décor",
+          "sentiment_reason": "RCL declares quarterly dividend",
           "rated_by": "model",
           "brands": [
-            "carnival"
+            "rci"
           ],
-          "ships": [
-            "Carnival Elation"
-          ],
+          "ships": [],
           "destinations": [
             "Caribbean"
           ],
@@ -1374,111 +1283,22 @@
     {
       "posts": 2,
       "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 50,
-      "weighted_score": 50,
-      "name": "Mexican Riviera",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4amhazno22s",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/kurosu.bsky.social/post/3n4amhazno22s",
-          "author": "@kurosu.bsky.social",
-          "posted_at": "2026-12-09T14:52:09.102Z",
-          "excerpt": "i made my very first client booking in my new travel agency business :) i love that it's for the very first cruise ship i ever sailed on, Navigator of the Seas…",
-          "sentiment": "positive",
-          "sentiment_reason": "first client booking for a cruise",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Navigator of the Seas"
-          ],
-          "destinations": [
-            "Mexican Riviera",
-            "Asia"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n467vp4js227",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n467vp4js227",
-          "author": "@0oiiiiio0.bsky.social",
-          "posted_at": "2026-12-08T16:02:15.520Z",
-          "excerpt": "Was a Carnival Spirit Mexican Riviera cruise.",
-          "sentiment": "neutral",
-          "sentiment_reason": "recalls a Carnival Spirit cruise",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Spirit"
-          ],
-          "destinations": [
-            "Mexican Riviera"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Asia",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4amhazno22s",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/kurosu.bsky.social/post/3n4amhazno22s",
-          "author": "@kurosu.bsky.social",
-          "posted_at": "2026-12-09T14:52:09.102Z",
-          "excerpt": "i made my very first client booking in my new travel agency business :) i love that it's for the very first cruise ship i ever sailed on, Navigator of the Seas…",
-          "sentiment": "positive",
-          "sentiment_reason": "first client booking for a cruise",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Navigator of the Seas"
-          ],
-          "destinations": [
-            "Mexican Riviera",
-            "Asia"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
       "neutral": 0,
       "negative": 1,
-      "net_score": -100,
-      "weighted_score": -100,
-      "name": "Bahamas",
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Mediterranean",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4aghqq2he2x",
+          "id": "bluesky:3n4anaabamc2j",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/newsroom98.bsky.social/post/3n4aghqq2he2x",
-          "author": "@newsroom98.bsky.social",
-          "posted_at": "2026-12-09T13:05:03.014041+00:00",
-          "excerpt": "Wife of missing firefighter demands full video and timeline after he fell from his cabin balcony on a Royal Caribbean cruise near the Bahamas. https://continen…",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4anaabamc2j",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-09T15:06:07.166Z",
+          "excerpt": "Royal Caribbean's $650 million plan to transform cruising from Rome is facing resistance www.royalcaribbeanblog.com/2026/12/09/r...",
           "sentiment": "negative",
-          "sentiment_reason": "overboard firefighter's wife demands video",
+          "sentiment_reason": "Royal Caribbean Rome plan faces resistance",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -1486,10 +1306,31 @@
           "ships": [],
           "destinations": [
             "Caribbean",
-            "Bahamas"
+            "Mediterranean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4bv5bpreh2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/mediterraneanfood.bsky.social/post/3n4bv5bpreh2m",
+          "author": "@mediterraneanfood.bsky.social",
+          "posted_at": "2026-12-10T03:00:14+00:00",
+          "excerpt": "Holland America Line Reveals ‘Azul,’ a New Mediterranean Restaurant and Culinary Experience for Oosterdam https://www.diningandcooking.com/2919745/holland-amer…",
+          "sentiment": "positive",
+          "sentiment_reason": "HAL reveals Azul restaurant for Oosterdam",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [
+            "Oosterdam"
+          ],
+          "destinations": [
+            "Mediterranean"
           ],
           "topics": [
-            "Cabins & ship condition"
+            "Food & dining"
           ]
         }
       ]
@@ -1501,25 +1342,95 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Hawaii",
+      "name": "Alaska",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n467aawsdc2k",
+          "id": "bluesky:3n4atus6vhk2y",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n467aawsdc2k",
-          "author": "@cruise-news.bsky.social",
-          "posted_at": "2026-12-08T15:50:16.001Z",
-          "excerpt": "Virgin Voyages Wraps November With Record-Breaking Results + Hawaii Sells Out Within Minutes 👇👇 cruise-news.net/virgin-voyag... Images: ©2026 Virgin Cruises In…",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4atus6vhk2y",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-09T17:04:59.500Z",
+          "excerpt": "Alaska Cruise Day 12: we disembarked the Disney Wonder and had an extra day in Vancouver to explore Granville Island at our own pace and relax before heading h…",
           "sentiment": "positive",
-          "sentiment_reason": "Virgin posts record November and sells out Hawaii",
+          "sentiment_reason": "enjoyed a Disney Wonder Alaska trip",
           "rated_by": "model",
           "brands": [
-            "virgin"
+            "disney"
           ],
-          "ships": [],
+          "ships": [
+            "Disney Wonder"
+          ],
           "destinations": [
-            "Hawaii"
+            "Alaska"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Northern Europe",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4b27e6eak2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/marinepaintings.bsky.social/post/3n4b27e6eak2m",
+          "author": "@marinepaintings.bsky.social",
+          "posted_at": "2026-12-09T18:58:16.354Z",
+          "excerpt": "Delivered this week to a buyer in the USA, this painting shows Queen Anne's Maiden Voyage from Southampton in 2024. The artwork page is still available to view…",
+          "sentiment": "positive",
+          "sentiment_reason": "painting of Queen Anne's maiden voyage",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Anne"
+          ],
+          "destinations": [
+            "Northern Europe"
+          ],
+          "topics": [
+            "New ships & launches"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Panama Canal",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4arad2xg225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4arad2xg225",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-09T16:17:45.071Z",
+          "excerpt": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026 disneycruiselineblog.com/2026/12/trip...",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney Magic Panama Canal trip log",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Magic"
+          ],
+          "destinations": [
+            "Panama Canal"
           ],
           "topics": []
         }
@@ -1528,73 +1439,42 @@
   ],
   "topics": [
     {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 0,
-      "negative": 1,
-      "net_score": -100,
-      "weighted_score": -100,
-      "label": "Safety & incidents",
-      "highlight": true,
-      "boost": 1.5,
-      "rank": 1.5,
-      "brands": [
-        "virgin"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n473t4jrec2o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n473t4jrec2o",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-09T00:21:53.693Z",
-          "excerpt": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico. www.cruisehive.com/coast-guard-... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "woman airlifted from Virgin ship",
-          "rated_by": "model",
-          "brands": [
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Safety & incidents"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
+      "posts": 2,
+      "positive": 2,
       "neutral": 0,
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "label": "Pricing, fees & value",
+      "label": "Food & dining",
       "highlight": false,
-      "boost": 1.2,
-      "rank": 1.2,
+      "boost": 1.0,
+      "rank": 2.0,
       "brands": [
-        "cunard"
+        "celebrity",
+        "hal"
       ],
       "samples": [
         {
-          "id": "bluesky:3n46nk4u2usk6",
+          "id": "bluesky:3n4bv5bpreh2m",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/ianrobo.bsky.social/post/3n46nk4u2usk6",
-          "author": "@ianrobo.bsky.social",
-          "posted_at": "2026-12-08T20:06:19.655Z",
-          "excerpt": "I have a great idea for my 25th wedding anniversary in 29 ... so has anyone done the QM2 Cunard ? is it worth it ??",
+          "url": "https://bsky.app/profile/mediterraneanfood.bsky.social/post/3n4bv5bpreh2m",
+          "author": "@mediterraneanfood.bsky.social",
+          "posted_at": "2026-12-10T03:00:14+00:00",
+          "excerpt": "Holland America Line Reveals ‘Azul,’ a New Mediterranean Restaurant and Culinary Experience for Oosterdam https://www.diningandcooking.com/2919745/holland-amer…",
           "sentiment": "positive",
-          "sentiment_reason": "considering QM2 for an anniversary",
+          "sentiment_reason": "HAL reveals Azul restaurant for Oosterdam",
           "rated_by": "model",
           "brands": [
-            "cunard"
+            "hal"
           ],
-          "ships": [],
-          "destinations": [],
+          "ships": [
+            "Oosterdam"
+          ],
+          "destinations": [
+            "Mediterranean"
+          ],
           "topics": [
-            "Pricing, fees & value"
+            "Food & dining"
           ]
         }
       ]
@@ -1615,23 +1495,20 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n4aghqq2he2x",
+          "id": "bluesky:3n4brinm2p22b",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/newsroom98.bsky.social/post/3n4aghqq2he2x",
-          "author": "@newsroom98.bsky.social",
-          "posted_at": "2026-12-09T13:05:03.014041+00:00",
-          "excerpt": "Wife of missing firefighter demands full video and timeline after he fell from his cabin balcony on a Royal Caribbean cruise near the Bahamas. https://continen…",
+          "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4brinm2p22b",
+          "author": "@cruiselaw.bsky.social",
+          "posted_at": "2026-12-10T01:55:04.292Z",
+          "excerpt": "It seems clear to me that the firefighter was feeling ill and his going over the railing from his balcony was probably connected to his sickness, rather than r…",
           "sentiment": "negative",
-          "sentiment_reason": "overboard firefighter's wife demands video",
+          "sentiment_reason": "lawyer questions Royal Caribbean overboard case",
           "rated_by": "model",
           "brands": [
             "rci"
           ],
           "ships": [],
-          "destinations": [
-            "Caribbean",
-            "Bahamas"
-          ],
+          "destinations": [],
           "topics": [
             "Cabins & ship condition"
           ]
@@ -1640,12 +1517,12 @@
     },
     {
       "posts": 1,
-      "positive": 0,
-      "neutral": 1,
+      "positive": 1,
+      "neutral": 0,
       "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "label": "Service & crew",
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "New ships & launches",
       "highlight": false,
       "boost": 1.0,
       "rank": 1.0,
@@ -1654,24 +1531,26 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n4ala4ng7k2d",
+          "id": "bluesky:3n4b27e6eak2m",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4ala4ng7k2d",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-09T14:30:15.886Z",
-          "excerpt": "Norway Approves New Cruise Passenger Tax, Queen Elizabeth Crew Airlift & Celebrity River Ship Plans. youtu.be/6sHlbNnbTLQ #cruise #cruises #cruisenews #traveln…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cruise Hive news video roundup",
+          "url": "https://bsky.app/profile/marinepaintings.bsky.social/post/3n4b27e6eak2m",
+          "author": "@marinepaintings.bsky.social",
+          "posted_at": "2026-12-09T18:58:16.354Z",
+          "excerpt": "Delivered this week to a buyer in the USA, this painting shows Queen Anne's Maiden Voyage from Southampton in 2024. The artwork page is still available to view…",
+          "sentiment": "positive",
+          "sentiment_reason": "painting of Queen Anne's maiden voyage",
           "rated_by": "model",
           "brands": [
             "cunard"
           ],
           "ships": [
-            "Queen Elizabeth"
+            "Queen Anne"
           ],
-          "destinations": [],
+          "destinations": [
+            "Northern Europe"
+          ],
           "topics": [
-            "Service & crew"
+            "New ships & launches"
           ]
         }
       ]
@@ -1679,390 +1558,14 @@
   ],
   "posts": [
     {
-      "id": "bluesky:3n466kemhhs22",
+      "id": "bluesky:3n4anaabamc2j",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n466kemhhs22",
-      "author": "@thedclblog.bsky.social",
-      "posted_at": "2026-12-08T15:38:01.667Z",
-      "excerpt": "Cruise Critic Announces 2026 Best in Cruise Awards - Disney Cruise Line Named Best Cabins & Best for Families disneycruiselineblog.com/2026/12/crui...",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney wins Cruise Critic Best Cabins and Families",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n467aawsdc2k",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n467aawsdc2k",
-      "author": "@cruise-news.bsky.social",
-      "posted_at": "2026-12-08T15:50:16.001Z",
-      "excerpt": "Virgin Voyages Wraps November With Record-Breaking Results + Hawaii Sells Out Within Minutes 👇👇 cruise-news.net/virgin-voyag... Images: ©2026 Virgin Cruises In…",
-      "sentiment": "positive",
-      "sentiment_reason": "Virgin posts record November and sells out Hawaii",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [
-        "Hawaii"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n467dnasgs23",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n467dnasgs23",
-      "author": "@jnshaumeyer.bsky.social",
-      "posted_at": "2026-12-08T15:52:09.581Z",
-      "excerpt": "The white piano, at the bottom of the atrium of the cruise ship Carnival Elation, dressed for the #Holidays on a winter trip in the Caribbean. 27 Dec 2011 #Arc…",
-      "sentiment": "positive",
-      "sentiment_reason": "Carnival Elation's holiday piano décor",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Elation"
-      ],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n467vp4js227",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n467vp4js227",
-      "author": "@0oiiiiio0.bsky.social",
-      "posted_at": "2026-12-08T16:02:15.520Z",
-      "excerpt": "Was a Carnival Spirit Mexican Riviera cruise.",
-      "sentiment": "neutral",
-      "sentiment_reason": "recalls a Carnival Spirit cruise",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Spirit"
-      ],
-      "destinations": [
-        "Mexican Riviera"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46dh4kzjf2d",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/itercatus.fr/post/3n46dh4kzjf2d",
-      "author": "@itercatus.fr",
-      "posted_at": "2026-12-08T17:05:40.711317903Z",
-      "excerpt": "🍱 ITERCATUS à bord | Au Teppanyaki, le spectacle est aussi à table ! Dinner meets live cooking on MSC World Asia. #ITERCATUS #MSCWorldAsia #Teppanyaki #Cruise…",
-      "sentiment": "positive",
-      "sentiment_reason": "MSC World Asia teppanyaki",
-      "rated_by": "model",
-      "brands": [
-        "msc"
-      ],
-      "ships": [
-        "MSC World Asia"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46jhbdu222j",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/bearactor.bsky.social/post/3n46jhbdu222j",
-      "author": "@bearactor.bsky.social",
-      "posted_at": "2026-12-08T18:53:08.732Z",
-      "excerpt": "Wonderful first show on my very first cruise with @royalcaribbean. #hairspraymusical. Incredible stage and stage presence from all the actors and actresses. tv…",
-      "sentiment": "positive",
-      "sentiment_reason": "loved first show on first Royal Caribbean cruise",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46kjocmsk2l",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n46kjocmsk2l",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4anaabamc2j",
       "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-08T19:12:23.178Z",
-      "excerpt": "Royal Caribbean gives away \"free\" cruises through its casino www.royalcaribbeanblog.com/2026/12/08/t...",
-      "sentiment": "neutral",
-      "sentiment_reason": "Royal Caribbean casino 'free' cruise offers",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46nk4u2usk6",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/ianrobo.bsky.social/post/3n46nk4u2usk6",
-      "author": "@ianrobo.bsky.social",
-      "posted_at": "2026-12-08T20:06:19.655Z",
-      "excerpt": "I have a great idea for my 25th wedding anniversary in 29 ... so has anyone done the QM2 Cunard ? is it worth it ??",
-      "sentiment": "positive",
-      "sentiment_reason": "considering QM2 for an anniversary",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Pricing, fees & value"
-      ]
-    },
-    {
-      "id": "bluesky:3n46nwlkbl227",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/jarvob.bsky.social/post/3n46nwlkbl227",
-      "author": "@jarvob.bsky.social",
-      "posted_at": "2026-12-08T20:13:17.714Z",
-      "excerpt": "Queen Elizabeth in the port 🚢 #askwxm 🫡",
-      "sentiment": "neutral",
-      "sentiment_reason": "Queen Elizabeth in port",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [
-        "Queen Elizabeth"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46qde5bdc2h",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n46qde5bdc2h",
-      "author": "@thedclblog.bsky.social",
-      "posted_at": "2026-12-08T20:56:13.641Z",
-      "excerpt": "Disney Cruise Line Extends Holiday Cheer Throughout Port Communities disneycruiselineblog.com/2026/12/disn...",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney spreads holiday cheer in port communities",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46v23zbi42l",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/silkharbortravel.com/post/3n46v23zbi42l",
-      "author": "@silkharbortravel.com",
-      "posted_at": "2026-12-08T22:20:30.013Z",
-      "excerpt": "Which Holland America Neptune Suite Perks Fit a Short Cruise? Laundry items are returned within 24 hours. Full guide: silkharbortravel.com #Luxury #Travel",
-      "sentiment": "neutral",
-      "sentiment_reason": "HAL Neptune Suite perks guide",
-      "rated_by": "model",
-      "brands": [
-        "hal"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n46wxkf5ak2c",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n46wxkf5ak2c",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-08T22:54:53.729Z",
-      "excerpt": "Holland America Cruise Ship Cancels Three Amazon Ports After Sandbar Grounding. www.cruisehive.com/holland-amer... #cruise #cruises #cruisenews #travelnews",
+      "posted_at": "2026-12-09T15:06:07.166Z",
+      "excerpt": "Royal Caribbean's $650 million plan to transform cruising from Rome is facing resistance www.royalcaribbeanblog.com/2026/12/09/r...",
       "sentiment": "negative",
-      "sentiment_reason": "HAL cancels three Amazon ports after grounding",
-      "rated_by": "model",
-      "brands": [
-        "hal"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n473t4jrec2o",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n473t4jrec2o",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-09T00:21:53.693Z",
-      "excerpt": "Coast Guard Hoists Woman From Virgin Voyages Ship Off Puerto Rico. www.cruisehive.com/coast-guard-... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "negative",
-      "sentiment_reason": "woman airlifted from Virgin ship",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Safety & incidents"
-      ]
-    },
-    {
-      "id": "bluesky:3n47cf4arkc25",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n47cf4arkc25",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-09T02:19:19.829Z",
-      "excerpt": "Disney Fantasy Delays Next Sailing After Medical Emergency Detour. www.cruisehive.com/disney-fanta... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "negative",
-      "sentiment_reason": "Disney Fantasy delays sailing after medical detours",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [
-        "Disney Fantasy"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n47z3sxid42n",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/itercatus.fr/post/3n47z3sxid42n",
-      "author": "@itercatus.fr",
-      "posted_at": "2026-12-09T09:05:43.596447793Z",
-      "excerpt": "✨ ITERCATUS à bord | La World Galleria, au cœur du MSC World Asia. Step inside the spectacular World Galleria. #ITERCATUS #MSCWorldAsia #Croisiere #Cruise",
-      "sentiment": "positive",
-      "sentiment_reason": "MSC World Asia World Galleria",
-      "rated_by": "model",
-      "brands": [
-        "msc"
-      ],
-      "ships": [
-        "MSC World Asia"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4a3f3yn7227",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/geoffbrock.bsky.social/post/3n4a3f3yn7227",
-      "author": "@geoffbrock.bsky.social",
-      "posted_at": "2026-12-09T09:46:43.106Z",
-      "excerpt": "The Queen Anne in port with another Aida ship .",
-      "sentiment": "neutral",
-      "sentiment_reason": "Queen Anne in port with an AIDA ship",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [
-        "Queen Anne"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4a4tl55a22a",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4a4tl55a22a",
-      "author": "@cruise-news.bsky.social",
-      "posted_at": "2026-12-09T10:12:42.419Z",
-      "excerpt": "@royalcaribbeanintl.bsky.social Cuts First Piece Of Steel For Sixth Icon Class Ship, Marking Start Of Construction At Meyer Turku Shipyard 👇👇 cruise-news.net/r…",
-      "sentiment": "positive",
-      "sentiment_reason": "Royal Caribbean cuts steel for sixth Icon",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4afccswm227",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/blogmickey.com/post/3n4afccswm227",
-      "author": "@blogmickey.com",
-      "posted_at": "2026-12-09T12:44:07.013Z",
-      "excerpt": "Disney Cruise Line has begun casting for the first-ever Disney Encanto stage show, coming to the Disney Believe in 2027 🔗 blogmickey.com/2026/12/disn...",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney casting Encanto show for Disney Believe",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4afrcdsqc2k",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n4afrcdsqc2k",
-      "author": "@atlantatravelassoc.bsky.social",
-      "posted_at": "2026-12-09T12:52:29.837Z",
-      "excerpt": "🚢 Missing cruiser in St. Kitts. ⚡ Carnival Luminosa loses power. 🏆 MSC World Asia breaks a record. 🎤 And the Jonas Brothers are going cruising! Plus: why knowi…",
-      "sentiment": "neutral",
-      "sentiment_reason": "weekly cruise news recap",
-      "rated_by": "model",
-      "brands": [
-        "carnival",
-        "msc"
-      ],
-      "ships": [
-        "Carnival Luminosa",
-        "MSC World Asia"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4agbpj2gy26",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/skylordholidays.bsky.social/post/3n4agbpj2gy26",
-      "author": "@skylordholidays.bsky.social",
-      "posted_at": "2026-12-09T13:01:40.479390+00:00",
-      "excerpt": "2 nights in Miami, then 7 on Icon of the Seas to St Thomas, St Maarten and Coco Cay 🌴🛳️ From £1,999 pp, May 2027. Call 01923 883100. https://www.skylordcruisea…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Icon of the Seas package deal",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [
-        "Icon of the Seas"
-      ],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4aghqq2he2x",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/newsroom98.bsky.social/post/3n4aghqq2he2x",
-      "author": "@newsroom98.bsky.social",
-      "posted_at": "2026-12-09T13:05:03.014041+00:00",
-      "excerpt": "Wife of missing firefighter demands full video and timeline after he fell from his cabin balcony on a Royal Caribbean cruise near the Bahamas. https://continen…",
-      "sentiment": "negative",
-      "sentiment_reason": "overboard firefighter's wife demands video",
+      "sentiment_reason": "Royal Caribbean Rome plan faces resistance",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -2070,21 +1573,264 @@
       "ships": [],
       "destinations": [
         "Caribbean",
-        "Bahamas"
+        "Mediterranean"
       ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4anw3nmic2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/pucksherburn.bsky.social/post/3n4anw3nmic2r",
+      "author": "@pucksherburn.bsky.social",
+      "posted_at": "2026-12-09T15:18:20.524Z",
+      "excerpt": "Would you like 3 days at Disney then a 3 day Disney Cruise for free? I'd rather self-immolate. 4 days at a Cancun all inclusive? You got a shotgun barrel I can…",
+      "sentiment": "negative",
+      "sentiment_reason": "would rather do anything than a Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4arad2xg225",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4arad2xg225",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-09T16:17:45.071Z",
+      "excerpt": "Trip Log Day 0: 14-Night Panama Canal Cruise on Disney Magic – Orlando to San Diego, California – November 5, 2026 disneycruiselineblog.com/2026/12/trip...",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney Magic Panama Canal trip log",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Magic"
+      ],
+      "destinations": [
+        "Panama Canal"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4atus6vhk2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4atus6vhk2y",
+      "author": "@intenitineraries.bsky.social",
+      "posted_at": "2026-12-09T17:04:59.500Z",
+      "excerpt": "Alaska Cruise Day 12: we disembarked the Disney Wonder and had an extra day in Vancouver to explore Granville Island at our own pace and relax before heading h…",
+      "sentiment": "positive",
+      "sentiment_reason": "enjoyed a Disney Wonder Alaska trip",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Wonder"
+      ],
+      "destinations": [
+        "Alaska"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4au6dlqvs2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4au6dlqvs2d",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-09T17:10:19.739Z",
+      "excerpt": "Police Investigating Death of Celebrity Eclipse Passenger on Dominica Tubing Tour. www.cruisehive.com/police-inves... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "Celebrity Eclipse guest died after tubing tour",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Eclipse"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4b27e6eak2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/marinepaintings.bsky.social/post/3n4b27e6eak2m",
+      "author": "@marinepaintings.bsky.social",
+      "posted_at": "2026-12-09T18:58:16.354Z",
+      "excerpt": "Delivered this week to a buyer in the USA, this painting shows Queen Anne's Maiden Voyage from Southampton in 2024. The artwork page is still available to view…",
+      "sentiment": "positive",
+      "sentiment_reason": "painting of Queen Anne's maiden voyage",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Anne"
+      ],
+      "destinations": [
+        "Northern Europe"
+      ],
+      "topics": [
+        "New ships & launches"
+      ]
+    },
+    {
+      "id": "bluesky:3n4b3gepvw22e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/kerthulhu75.bsky.social/post/3n4b3gepvw22e",
+      "author": "@kerthulhu75.bsky.social",
+      "posted_at": "2026-12-09T19:20:05.553Z",
+      "excerpt": "Very cool. I've looked at Viking river cruises along there but I never saw anything about how much extra it would cost to dock the boat for an hour or two whil…",
+      "sentiment": "neutral",
+      "sentiment_reason": "asks about Viking river cruise costs",
+      "rated_by": "model",
+      "brands": [
+        "viking"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4b4mvwe4keq",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/vacationtravels.bsky.social/post/3n4b4mvwe4keq",
+      "author": "@vacationtravels.bsky.social",
+      "posted_at": "2026-12-09T19:41:42.711Z",
+      "excerpt": "Less than a month left: select Disney Cruise Line Florida sailings, Apr to Sep 2027, include Walt Disney World park tickets for guests 3+. Book by Jan 6, 2027.…",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney offer includes park tickets",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4b5gpfc5wxj",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/robinflow.io/post/3n4b5gpfc5wxj",
+      "author": "@robinflow.io",
+      "posted_at": "2026-12-09T19:56:02.983Z",
+      "excerpt": "$1.8M into $CCL Jun 2027 $26 calls, swept at the ask. The biggest CCL call print so far today. That's 9.3x an average day of call flow in one print. robinflow.…",
+      "sentiment": "positive",
+      "sentiment_reason": "large bullish CCL options trade",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4baieyegs2i",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4baieyegs2i",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-09T20:50:41.648Z",
+      "excerpt": "MSC Cruises Shares First Renderings of Grand Bahama Beach Club and Entertainment Village. www.cruisehive.com/msc-cruises-... #cruise #cruises #cruisenews #trav…",
+      "sentiment": "positive",
+      "sentiment_reason": "MSC Grand Bahama beach club renderings",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4brinm2p22b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4brinm2p22b",
+      "author": "@cruiselaw.bsky.social",
+      "posted_at": "2026-12-10T01:55:04.292Z",
+      "excerpt": "It seems clear to me that the firefighter was feeling ill and his going over the railing from his balcony was probably connected to his sickness, rather than r…",
+      "sentiment": "negative",
+      "sentiment_reason": "lawyer questions Royal Caribbean overboard case",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [],
       "topics": [
         "Cabins & ship condition"
       ]
     },
     {
-      "id": "bluesky:3n4aiottcuc2p",
+      "id": "bluesky:3n4bv5bpreh2m",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4aiottcuc2p",
-      "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-09T13:44:48.734Z",
-      "excerpt": "People worry too much about some things on a Royal Caribbean cruise www.royalcaribbeanblog.com/2026/12/09/t...",
+      "url": "https://bsky.app/profile/mediterraneanfood.bsky.social/post/3n4bv5bpreh2m",
+      "author": "@mediterraneanfood.bsky.social",
+      "posted_at": "2026-12-10T03:00:14+00:00",
+      "excerpt": "Holland America Line Reveals ‘Azul,’ a New Mediterranean Restaurant and Culinary Experience for Oosterdam https://www.diningandcooking.com/2919745/holland-amer…",
+      "sentiment": "positive",
+      "sentiment_reason": "HAL reveals Azul restaurant for Oosterdam",
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [
+        "Oosterdam"
+      ],
+      "destinations": [
+        "Mediterranean"
+      ],
+      "topics": [
+        "Food & dining"
+      ]
+    },
+    {
+      "id": "bluesky:3n4byyvtric2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n4byyvtric2m",
+      "author": "@merlintrader.bsky.social",
+      "posted_at": "2026-12-10T04:09:25.998Z",
+      "excerpt": "Latest company news on $CCL, Dec 9: Carnival Corporation Ltd. will hold a conference call on Friday, December 18, 2026, to discuss fourth quarter financial res…",
       "sentiment": "neutral",
-      "sentiment_reason": "Royal Caribbean Blog on cruise worries",
+      "sentiment_reason": "Carnival sets Q4 earnings call for Dec 18",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4c2ns737k2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mrproctober.bsky.social/post/3n4c2ns737k2s",
+      "author": "@mrproctober.bsky.social",
+      "posted_at": "2026-12-10T04:39:00.559Z",
+      "excerpt": "So I think we're gonna take the kids on a Disney cruise because fuck it why not",
+      "sentiment": "positive",
+      "sentiment_reason": "deciding to take the kids on a Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4c63bexxc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n4c63bexxc22",
+      "author": "@merlintrader.bsky.social",
+      "posted_at": "2026-12-10T05:40:13.912Z",
+      "excerpt": "Latest company news on $RCL, Dec 9: Royal Caribbean Group's Board declared a quarterly dividend of $1.50 per common share, payable on January 14, 2027. Chart s…",
+      "sentiment": "positive",
+      "sentiment_reason": "RCL declares quarterly dividend",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -2096,46 +1842,113 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n4ala4ng7k2d",
+      "id": "bluesky:3n4cu3honh72u",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n4ala4ng7k2d",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-09T14:30:15.886Z",
-      "excerpt": "Norway Approves New Cruise Passenger Tax, Queen Elizabeth Crew Airlift & Celebrity River Ship Plans. youtu.be/6sHlbNnbTLQ #cruise #cruises #cruisenews #traveln…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Cruise Hive news video roundup",
+      "url": "https://bsky.app/profile/crucero.bsky.social/post/3n4cu3honh72u",
+      "author": "@crucero.bsky.social",
+      "posted_at": "2026-12-10T12:14:02Z",
+      "excerpt": "MSC Cruises baut ihr Karibik-Angebot weiter aus Mit neun Schiffen und mehr als 200 Kreuzfahrten geht MSC Cruises in die Karibik-Wintersaison 2028/29. https://w…",
+      "sentiment": "positive",
+      "sentiment_reason": "MSC expands Caribbean program",
       "rated_by": "model",
       "brands": [
-        "cunard"
+        "msc"
       ],
-      "ships": [
-        "Queen Elizabeth"
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4cwtb7ko22s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/santoshram873.bsky.social/post/3n4cwtb7ko22s",
+      "author": "@santoshram873.bsky.social",
+      "posted_at": "2026-12-10T13:03:08.757Z",
+      "excerpt": "Celebrity Cruises just showed off the dining and shows coming to its first river ships. Here is what guests can expect on board.",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity reveals river ship dining and shows",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
       ],
+      "ships": [],
       "destinations": [],
       "topics": [
-        "Service & crew"
+        "Food & dining"
       ]
     },
     {
-      "id": "bluesky:3n4amhazno22s",
+      "id": "bluesky:3n4cwx2jwcs2k",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/kurosu.bsky.social/post/3n4amhazno22s",
-      "author": "@kurosu.bsky.social",
-      "posted_at": "2026-12-09T14:52:09.102Z",
-      "excerpt": "i made my very first client booking in my new travel agency business :) i love that it's for the very first cruise ship i ever sailed on, Navigator of the Seas…",
-      "sentiment": "positive",
-      "sentiment_reason": "first client booking for a cruise",
+      "url": "https://bsky.app/profile/vintageaprn.bsky.social/post/3n4cwx2jwcs2k",
+      "author": "@vintageaprn.bsky.social",
+      "posted_at": "2026-12-10T13:05:16.064Z",
+      "excerpt": "Been boycotting them for years now! Only time we had to patronize them was on an NCL cruise. No other coffee choices for a latte!!",
+      "sentiment": "negative",
+      "sentiment_reason": "had to use NCL's coffee brand",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4d2kp56dc2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4d2kp56dc2r",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-10T14:09:56.425Z",
+      "excerpt": "Which Royal Caribbean ships are best for eating without spending extra? www.royalcaribbeanblog.com/2026/12/10/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Royal Caribbean dining guide",
       "rated_by": "model",
       "brands": [
         "rci"
       ],
-      "ships": [
-        "Navigator of the Seas"
-      ],
+      "ships": [],
       "destinations": [
-        "Mexican Riviera",
-        "Asia"
+        "Caribbean"
       ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4d3l7nuhs2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4d3l7nuhs2r",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-10T14:28:07.491Z",
+      "excerpt": "Celebrity Cruise Passenger Dies After River Tubing, Disney Fantasy Delayed & Resilient Lady Airlift. youtu.be/d-M_hNb0DRs #cruise #cruises #cruisenews #traveln…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Cruise Hive news video roundup",
+      "rated_by": "model",
+      "brands": [
+        "virgin",
+        "disney"
+      ],
+      "ships": [
+        "Resilient Lady",
+        "Disney Fantasy"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4d3sgn22c2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jettblue.bsky.social/post/3n4d3sgn22c2m",
+      "author": "@jettblue.bsky.social",
+      "posted_at": "2026-12-10T14:32:09.685Z",
+      "excerpt": "Good morning Andrew, dear comma this ship certainly has healthy food! You’d be eating double cheese McWhoppers on Carnival Cruise.👍💋",
+      "sentiment": "neutral",
+      "sentiment_reason": "joke about Carnival food",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
       "topics": []
     }
   ]
