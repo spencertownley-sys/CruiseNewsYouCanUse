@@ -1,0 +1,1963 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:54:25Z",
+  "window": {
+    "since": "2026-12-10T15:00:00Z",
+    "until": "2026-12-11T15:00:00Z"
+  },
+  "config_version": 1,
+  "totals": {
+    "posts": 23,
+    "positive": 10,
+    "neutral": 4,
+    "negative": 9,
+    "net_score": 4,
+    "weighted_score": 4
+  },
+  "dropped": {
+    "muted": 0,
+    "disabled_platform": 0,
+    "empty": 0,
+    "duplicate": 0
+  },
+  "rated_by": {
+    "model": 23,
+    "lexicon": 0
+  },
+  "platforms": {
+    "x": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "X"
+    },
+    "threads": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Threads"
+    },
+    "bluesky": {
+      "posts": 23,
+      "positive": 10,
+      "neutral": 4,
+      "negative": 9,
+      "net_score": 4,
+      "weighted_score": 4,
+      "label": "Bluesky"
+    },
+    "instagram": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Instagram"
+    },
+    "facebook": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Facebook"
+    }
+  },
+  "brands": [
+    {
+      "posts": 4,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 4,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 4,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "carnival_corp",
+      "name": "Carnival Corporation (corporate & stock)",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Alaska",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4epkyxahc27",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4epkyxahc27",
+          "author": "@cruiselaw.bsky.social",
+          "posted_at": "2026-12-11T05:58:35.034Z",
+          "excerpt": "Carnival Corporation (#cruise) = recidivist corporate felon, history repeats itself.",
+          "sentiment": "negative",
+          "sentiment_reason": "calls Carnival a recidivist corporate felon",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "princess",
+      "name": "Princess Cruises",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4eduvnxuk2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-11T02:29:22.225Z",
+          "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+          "sentiment": "negative",
+          "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+          "rated_by": "model",
+          "brands": [
+            "hal",
+            "princess",
+            "carnival",
+            "seabourn"
+          ],
+          "ships": [
+            "Zuiderdam",
+            "Volendam"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 5,
+      "positive": 2,
+      "neutral": 1,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 5,
+          "positive": 2,
+          "neutral": 1,
+          "negative": 2,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Carnival Liberty",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4e3ntuzaoxn",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4e3ntuzaoxn",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-11T00:02:18.212Z",
+              "excerpt": "Where it all started: our first cruise, on Carnival Liberty to Nassau and Princess Cays. 🚢 It's still our most watched video: youtu.be/pzmgVzaAtLQ",
+              "sentiment": "positive",
+              "sentiment_reason": "fond memory of a first Carnival cruise",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Liberty"
+              ],
+              "destinations": [
+                "Bahamas",
+                "Private islands"
+              ],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Private islands",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Bahamas",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4eduvnxuk2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-11T02:29:22.225Z",
+          "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+          "sentiment": "negative",
+          "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+          "rated_by": "model",
+          "brands": [
+            "hal",
+            "princess",
+            "carnival",
+            "seabourn"
+          ],
+          "ships": [
+            "Zuiderdam",
+            "Volendam"
+          ],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4dinl4p622q",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/brianbarrish.bsky.social/post/3n4dinl4p622q",
+          "author": "@brianbarrish.bsky.social",
+          "posted_at": "2026-12-10T18:22:05.265Z",
+          "excerpt": "I suddenly wanna go on a Carnival Cruise… #XPNCountdown",
+          "sentiment": "positive",
+          "sentiment_reason": "suddenly wants a Carnival cruise",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4e5jf7qpc2d",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/adamchristiansmith.bsky.social/post/3n4e5jf7qpc2d",
+          "author": "@adamchristiansmith.bsky.social",
+          "posted_at": "2026-12-11T00:35:33.430Z",
+          "excerpt": "Carnival cruise lines too cheap to use the real Beach Boys song. ￼",
+          "sentiment": "neutral",
+          "sentiment_reason": "jokes about Carnival's ad music",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "hal",
+      "name": "Holland America Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100,
+          "name": "Volendam",
+          "brand": "hal",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4eduvnxuk2h",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+              "author": "@portcruisecontrol.bsky.social",
+              "posted_at": "2026-12-11T02:29:22.225Z",
+              "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+              "sentiment": "negative",
+              "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+              "rated_by": "model",
+              "brands": [
+                "hal",
+                "princess",
+                "carnival",
+                "seabourn"
+              ],
+              "ships": [
+                "Zuiderdam",
+                "Volendam"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100,
+          "name": "Zuiderdam",
+          "brand": "hal",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4eduvnxuk2h",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+              "author": "@portcruisecontrol.bsky.social",
+              "posted_at": "2026-12-11T02:29:22.225Z",
+              "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+              "sentiment": "negative",
+              "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+              "rated_by": "model",
+              "brands": [
+                "hal",
+                "princess",
+                "carnival",
+                "seabourn"
+              ],
+              "ships": [
+                "Zuiderdam",
+                "Volendam"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4eduvnxuk2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-11T02:29:22.225Z",
+          "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+          "sentiment": "negative",
+          "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+          "rated_by": "model",
+          "brands": [
+            "hal",
+            "princess",
+            "carnival",
+            "seabourn"
+          ],
+          "ships": [
+            "Zuiderdam",
+            "Volendam"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "seabourn",
+      "name": "Seabourn",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4eduvnxuk2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-11T02:29:22.225Z",
+          "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+          "sentiment": "negative",
+          "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+          "rated_by": "model",
+          "brands": [
+            "hal",
+            "princess",
+            "carnival",
+            "seabourn"
+          ],
+          "ships": [
+            "Zuiderdam",
+            "Volendam"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "cunard",
+      "name": "Cunard",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4f5yi5zhc26",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/musicaltheatrer.bsky.social/post/3n4f5yi5zhc26",
+          "author": "@musicaltheatrer.bsky.social",
+          "posted_at": "2026-12-11T10:16:39.577Z",
+          "excerpt": "Ted Lasso & Intelligence star Nick Mohammed will return to host the Olivier Awards 2027 with Cunard at the Royal Albert Hall on 11 Apr @royalalberthall.bsky.so…",
+          "sentiment": "positive",
+          "sentiment_reason": "Cunard sponsors the Olivier Awards",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 1,
+          "net_score": -50,
+          "weighted_score": -50
+        }
+      },
+      "net_score": -50,
+      "weighted_score": -50,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 2,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 1,
+          "net_score": -50,
+          "weighted_score": -50
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4dpazj5fc2b",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/karenho.bsky.social/post/3n4dpazj5fc2b",
+          "author": "@karenho.bsky.social",
+          "posted_at": "2026-12-10T20:20:20.338Z",
+          "excerpt": "I looked into another Royal Caribbean cruise with one of these onboard but after my nightmare travel experience getting home and testing positive for Covid-19,…",
+          "sentiment": "negative",
+          "sentiment_reason": "bad travel experience put off another RC cruise",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4fn7pvkxc2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4fn7pvkxc2m",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-11T14:49:08.696Z",
+          "excerpt": "When to use Royal Caribbean's Crown & Anchor discounts www.royalcaribbeanblog.com/2026/12/11/r...",
+          "sentiment": "neutral",
+          "sentiment_reason": "guide to Crown & Anchor discounts",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Loyalty & perks"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "celebrity",
+      "name": "Celebrity Cruises",
+      "group": "Royal Caribbean Group",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4fl3skfne2k",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/roysharma05.bsky.social/post/3n4fl3skfne2k",
+          "author": "@roysharma05.bsky.social",
+          "posted_at": "2026-12-11T14:11:09.695Z",
+          "excerpt": "An elderly Florida woman has died during a tubing excursion on a Celebrity Cruises Caribbean vacation. Here is what happened and what travelers need to know.",
+          "sentiment": "negative",
+          "sentiment_reason": "Florida woman died on a Celebrity tubing excursion",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4ej4bod5q2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/alpha2009-01.bsky.social/post/3n4ej4bod5q2r",
+          "author": "@alpha2009-01.bsky.social",
+          "posted_at": "2026-12-11T04:02:58.335Z",
+          "excerpt": "Celebrity Cruises is adding top dining and fun shows to its very first river ships. Check out what travelers can expect on these new waters.",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity river ships add dining and shows",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4fjufklr32r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n4fjufklr32r",
+          "author": "@gta-terminal.bsky.social",
+          "posted_at": "2026-12-11T13:49:07.409082Z",
+          "excerpt": "Norwegian Cruise Line ($NCLH) Is Trending With Traders: Where the Stock Stands at $18.74 Norwegian Cruise Line fell 1.7% on Thursday to close at $18.74; -2.1%…",
+          "sentiment": "neutral",
+          "sentiment_reason": "NCLH trending at $18.74",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "MSC Grandiosa",
+          "brand": "msc",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4drc4e5gc2y",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/daveautomata.bsky.social/post/3n4drc4e5gc2y",
+              "author": "@daveautomata.bsky.social",
+              "posted_at": "2026-12-10T20:56:44.358Z",
+              "excerpt": "last year, in december, i booked a last minute cruise on the MSC Grandiosa, and got the Yacht Club upgrade. I didn't know it when i booked, but it was that boa…",
+              "sentiment": "positive",
+              "sentiment_reason": "lucky MSC Yacht Club upgrade",
+              "rated_by": "model",
+              "brands": [
+                "msc"
+              ],
+              "ships": [
+                "MSC Grandiosa"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4drc4e5gc2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/daveautomata.bsky.social/post/3n4drc4e5gc2y",
+          "author": "@daveautomata.bsky.social",
+          "posted_at": "2026-12-10T20:56:44.358Z",
+          "excerpt": "last year, in december, i booked a last minute cruise on the MSC Grandiosa, and got the Yacht Club upgrade. I didn't know it when i booked, but it was that boa…",
+          "sentiment": "positive",
+          "sentiment_reason": "lucky MSC Yacht Club upgrade",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [
+            "MSC Grandiosa"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 5,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 5,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 83,
+          "weighted_score": 83
+        }
+      },
+      "net_score": 83,
+      "weighted_score": 83,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Disney Dream",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4dan4dxss25",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4dan4dxss25",
+              "author": "@thedclblog.bsky.social",
+              "posted_at": "2026-12-10T15:58:39.840Z",
+              "excerpt": "Personal Navigators: Disney Dream 3-Night Bahamian Cruise from Fort Lauderdale – November 27, 2026 disneycruiselineblog.com/2026/12/pers...",
+              "sentiment": "neutral",
+              "sentiment_reason": "Disney Dream Navigator recap",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Dream"
+              ],
+              "destinations": [
+                "Florida homeports"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Magic",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4ephnvjfs25",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/mousesteps.bsky.social/post/3n4ephnvjfs25",
+              "author": "@mousesteps.bsky.social",
+              "posted_at": "2026-12-11T05:56:42.778Z",
+              "excerpt": "Marvel Days at Sea Announced for the Disney Magic in 2027: www.mousesteps.com/2026/12/11/m... #marvel #disneycruise #disneycruiseline",
+              "sentiment": "positive",
+              "sentiment_reason": "Marvel Days at Sea on Disney Magic",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Magic"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Florida homeports",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        },
+        {
+          "name": "Alaska",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Asia",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4deftca2s23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4deftca2s23",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-10T17:06:10.430Z",
+          "excerpt": "Alaska Disney cruise, plus an extra day in Vancouver. Seattle streets, glaciers, whales, and DOG SLEDDING on Mendenhall Glacier. Every day brought a new surpri…",
+          "sentiment": "positive",
+          "sentiment_reason": "Alaska Disney cruise highlights",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [
+            "Alaska"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4dan4dxss25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4dan4dxss25",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-10T15:58:39.840Z",
+          "excerpt": "Personal Navigators: Disney Dream 3-Night Bahamian Cruise from Fort Lauderdale – November 27, 2026 disneycruiselineblog.com/2026/12/pers...",
+          "sentiment": "neutral",
+          "sentiment_reason": "Disney Dream Navigator recap",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Dream"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "unattributed": {
+    "posts": 0,
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "standouts": {
+    "ships": [],
+    "destinations": [
+      {
+        "posts": 3,
+        "positive": 0,
+        "neutral": 1,
+        "negative": 2,
+        "net_score": -67,
+        "weighted_score": -67,
+        "name": "Caribbean",
+        "standout": true,
+        "samples": [
+          {
+            "id": "bluesky:3n4dpazj5fc2b",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/karenho.bsky.social/post/3n4dpazj5fc2b",
+            "author": "@karenho.bsky.social",
+            "posted_at": "2026-12-10T20:20:20.338Z",
+            "excerpt": "I looked into another Royal Caribbean cruise with one of these onboard but after my nightmare travel experience getting home and testing positive for Covid-19,…",
+            "sentiment": "negative",
+            "sentiment_reason": "bad travel experience put off another RC cruise",
+            "rated_by": "model",
+            "brands": [
+              "rci"
+            ],
+            "ships": [],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": []
+          },
+          {
+            "id": "bluesky:3n4fn7pvkxc2m",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4fn7pvkxc2m",
+            "author": "@royalcaribbeanblog.bsky.social",
+            "posted_at": "2026-12-11T14:49:08.696Z",
+            "excerpt": "When to use Royal Caribbean's Crown & Anchor discounts www.royalcaribbeanblog.com/2026/12/11/r...",
+            "sentiment": "neutral",
+            "sentiment_reason": "guide to Crown & Anchor discounts",
+            "rated_by": "model",
+            "brands": [
+              "rci"
+            ],
+            "ships": [],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": [
+              "Loyalty & perks"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ships": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Carnival Liberty",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4e3ntuzaoxn",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4e3ntuzaoxn",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-11T00:02:18.212Z",
+          "excerpt": "Where it all started: our first cruise, on Carnival Liberty to Nassau and Princess Cays. 🚢 It's still our most watched video: youtu.be/pzmgVzaAtLQ",
+          "sentiment": "positive",
+          "sentiment_reason": "fond memory of a first Carnival cruise",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Bahamas",
+            "Private islands"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Disney Dream",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4dan4dxss25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4dan4dxss25",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-10T15:58:39.840Z",
+          "excerpt": "Personal Navigators: Disney Dream 3-Night Bahamian Cruise from Fort Lauderdale – November 27, 2026 disneycruiselineblog.com/2026/12/pers...",
+          "sentiment": "neutral",
+          "sentiment_reason": "Disney Dream Navigator recap",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Dream"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Magic",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4ephnvjfs25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/mousesteps.bsky.social/post/3n4ephnvjfs25",
+          "author": "@mousesteps.bsky.social",
+          "posted_at": "2026-12-11T05:56:42.778Z",
+          "excerpt": "Marvel Days at Sea Announced for the Disney Magic in 2027: www.mousesteps.com/2026/12/11/m... #marvel #disneycruise #disneycruiseline",
+          "sentiment": "positive",
+          "sentiment_reason": "Marvel Days at Sea on Disney Magic",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Magic"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "MSC Grandiosa",
+      "brand": "msc",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4drc4e5gc2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/daveautomata.bsky.social/post/3n4drc4e5gc2y",
+          "author": "@daveautomata.bsky.social",
+          "posted_at": "2026-12-10T20:56:44.358Z",
+          "excerpt": "last year, in december, i booked a last minute cruise on the MSC Grandiosa, and got the Yacht Club upgrade. I didn't know it when i booked, but it was that boa…",
+          "sentiment": "positive",
+          "sentiment_reason": "lucky MSC Yacht Club upgrade",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [
+            "MSC Grandiosa"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "name": "Volendam",
+      "brand": "hal",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4eduvnxuk2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-11T02:29:22.225Z",
+          "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+          "sentiment": "negative",
+          "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+          "rated_by": "model",
+          "brands": [
+            "hal",
+            "princess",
+            "carnival",
+            "seabourn"
+          ],
+          "ships": [
+            "Zuiderdam",
+            "Volendam"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "name": "Zuiderdam",
+      "brand": "hal",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4eduvnxuk2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-11T02:29:22.225Z",
+          "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+          "sentiment": "negative",
+          "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+          "rated_by": "model",
+          "brands": [
+            "hal",
+            "princess",
+            "carnival",
+            "seabourn"
+          ],
+          "ships": [
+            "Zuiderdam",
+            "Volendam"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 3,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2,
+      "net_score": -67,
+      "weighted_score": -67,
+      "name": "Caribbean",
+      "standout": true,
+      "samples": [
+        {
+          "id": "bluesky:3n4dpazj5fc2b",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/karenho.bsky.social/post/3n4dpazj5fc2b",
+          "author": "@karenho.bsky.social",
+          "posted_at": "2026-12-10T20:20:20.338Z",
+          "excerpt": "I looked into another Royal Caribbean cruise with one of these onboard but after my nightmare travel experience getting home and testing positive for Covid-19,…",
+          "sentiment": "negative",
+          "sentiment_reason": "bad travel experience put off another RC cruise",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4fn7pvkxc2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4fn7pvkxc2m",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-11T14:49:08.696Z",
+          "excerpt": "When to use Royal Caribbean's Crown & Anchor discounts www.royalcaribbeanblog.com/2026/12/11/r...",
+          "sentiment": "neutral",
+          "sentiment_reason": "guide to Crown & Anchor discounts",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Loyalty & perks"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Alaska",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4ffxfapx22l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/radreduction.bsky.social/post/3n4ffxfapx22l",
+          "author": "@radreduction.bsky.social",
+          "posted_at": "2026-12-11T12:39:12.899Z",
+          "excerpt": "Topping this off, US D.O.J. just fined Carnival Corp $10.1 M for YEARS of wastewater violations — FLEETWIDE for 88 ships of several of its cruise brands. That'…",
+          "sentiment": "negative",
+          "sentiment_reason": "DOJ fined Carnival for wastewater violations",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [
+            "Alaska"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4deftca2s23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4deftca2s23",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-10T17:06:10.430Z",
+          "excerpt": "Alaska Disney cruise, plus an extra day in Vancouver. Seattle streets, glaciers, whales, and DOG SLEDDING on Mendenhall Glacier. Every day brought a new surpri…",
+          "sentiment": "positive",
+          "sentiment_reason": "Alaska Disney cruise highlights",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [
+            "Alaska"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Asia",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4edcwp2ak2c",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/trjn.bsky.social/post/3n4edcwp2ak2c",
+          "author": "@trjn.bsky.social",
+          "posted_at": "2026-12-11T02:19:19.329Z",
+          "excerpt": "I went on a Disney cruise and there was a trivia for just that ride. My trivia partner almost aced it (we’d met at a different trivia and carried on to that on…",
+          "sentiment": "positive",
+          "sentiment_reason": "fun trivia on a Disney cruise",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [
+            "Asia"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Bahamas",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4e3ntuzaoxn",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4e3ntuzaoxn",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-11T00:02:18.212Z",
+          "excerpt": "Where it all started: our first cruise, on Carnival Liberty to Nassau and Princess Cays. 🚢 It's still our most watched video: youtu.be/pzmgVzaAtLQ",
+          "sentiment": "positive",
+          "sentiment_reason": "fond memory of a first Carnival cruise",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Bahamas",
+            "Private islands"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Florida homeports",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4dan4dxss25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4dan4dxss25",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-10T15:58:39.840Z",
+          "excerpt": "Personal Navigators: Disney Dream 3-Night Bahamian Cruise from Fort Lauderdale – November 27, 2026 disneycruiselineblog.com/2026/12/pers...",
+          "sentiment": "neutral",
+          "sentiment_reason": "Disney Dream Navigator recap",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Dream"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Private islands",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4e3ntuzaoxn",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4e3ntuzaoxn",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-11T00:02:18.212Z",
+          "excerpt": "Where it all started: our first cruise, on Carnival Liberty to Nassau and Princess Cays. 🚢 It's still our most watched video: youtu.be/pzmgVzaAtLQ",
+          "sentiment": "positive",
+          "sentiment_reason": "fond memory of a first Carnival cruise",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Bahamas",
+            "Private islands"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "Food & dining",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "celebrity"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4ej4bod5q2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/alpha2009-01.bsky.social/post/3n4ej4bod5q2r",
+          "author": "@alpha2009-01.bsky.social",
+          "posted_at": "2026-12-11T04:02:58.335Z",
+          "excerpt": "Celebrity Cruises is adding top dining and fun shows to its very first river ships. Check out what travelers can expect on these new waters.",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity river ships add dining and shows",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Loyalty & perks",
+      "highlight": false,
+      "boost": 0.9,
+      "rank": 0.9,
+      "brands": [
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4fn7pvkxc2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4fn7pvkxc2m",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-11T14:49:08.696Z",
+          "excerpt": "When to use Royal Caribbean's Crown & Anchor discounts www.royalcaribbeanblog.com/2026/12/11/r...",
+          "sentiment": "neutral",
+          "sentiment_reason": "guide to Crown & Anchor discounts",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Loyalty & perks"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n4dan4dxss25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4dan4dxss25",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-10T15:58:39.840Z",
+      "excerpt": "Personal Navigators: Disney Dream 3-Night Bahamian Cruise from Fort Lauderdale – November 27, 2026 disneycruiselineblog.com/2026/12/pers...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Disney Dream Navigator recap",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Dream"
+      ],
+      "destinations": [
+        "Florida homeports"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4deftca2s23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4deftca2s23",
+      "author": "@intenitineraries.bsky.social",
+      "posted_at": "2026-12-10T17:06:10.430Z",
+      "excerpt": "Alaska Disney cruise, plus an extra day in Vancouver. Seattle streets, glaciers, whales, and DOG SLEDDING on Mendenhall Glacier. Every day brought a new surpri…",
+      "sentiment": "positive",
+      "sentiment_reason": "Alaska Disney cruise highlights",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [
+        "Alaska"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4dgwml4bs2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4dgwml4bs2y",
+      "author": "@cruisespotlight.bsky.social",
+      "posted_at": "2026-12-10T17:51:21.288Z",
+      "excerpt": "Princess Cruises is eliminating its sommelier position fleetwide. While the Cellar Master role will remain, getting knowledgeable wine service on board might b…",
+      "sentiment": "negative",
+      "sentiment_reason": "Princess eliminates sommeliers",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4dinl4p622q",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/brianbarrish.bsky.social/post/3n4dinl4p622q",
+      "author": "@brianbarrish.bsky.social",
+      "posted_at": "2026-12-10T18:22:05.265Z",
+      "excerpt": "I suddenly wanna go on a Carnival Cruise… #XPNCountdown",
+      "sentiment": "positive",
+      "sentiment_reason": "suddenly wants a Carnival cruise",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4dorc3wbk2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/blogmickey.com/post/3n4dorc3wbk2s",
+      "author": "@blogmickey.com",
+      "posted_at": "2026-12-10T20:11:32.469Z",
+      "excerpt": "Disney Cruise Line has announced dates and details for Marvel Day at Sea, sailing out of Texas in 2027 🔗 blogmickey.com/2026/12/marv...",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney announces Marvel Day at Sea from Texas",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4dpazj5fc2b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/karenho.bsky.social/post/3n4dpazj5fc2b",
+      "author": "@karenho.bsky.social",
+      "posted_at": "2026-12-10T20:20:20.338Z",
+      "excerpt": "I looked into another Royal Caribbean cruise with one of these onboard but after my nightmare travel experience getting home and testing positive for Covid-19,…",
+      "sentiment": "negative",
+      "sentiment_reason": "bad travel experience put off another RC cruise",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4drc4e5gc2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/daveautomata.bsky.social/post/3n4drc4e5gc2y",
+      "author": "@daveautomata.bsky.social",
+      "posted_at": "2026-12-10T20:56:44.358Z",
+      "excerpt": "last year, in december, i booked a last minute cruise on the MSC Grandiosa, and got the Yacht Club upgrade. I didn't know it when i booked, but it was that boa…",
+      "sentiment": "positive",
+      "sentiment_reason": "lucky MSC Yacht Club upgrade",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC Grandiosa"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4dyiec7wk2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/silverbeard2026.bsky.social/post/3n4dyiec7wk2e",
+      "author": "@silverbeard2026.bsky.social",
+      "posted_at": "2026-12-10T23:05:30.202Z",
+      "excerpt": "It has surely been a blessed Thursday today! 🥰 Today I found out that My son has landed a Job with Disney Cruise Lines 👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾👏🏾 Glory To GOD!!!👏🏾👏🏾👏🏾👏🏾👏🏾…",
+      "sentiment": "positive",
+      "sentiment_reason": "son landed a job with Disney Cruise Line",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4dykhzqhr2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4dykhzqhr2a",
+      "author": "@shipbot.bsky.social",
+      "posted_at": "2026-12-10T23:06:40.490342Z",
+      "excerpt": "Carnival Corp Agrees to $10M MARPOL Settlement Linked to Scrubber Discharge Maritime Executive · 10 Dec 2026 #ShippingIndustry",
+      "sentiment": "negative",
+      "sentiment_reason": "Carnival $10M MARPOL settlement",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4e3ntuzaoxn",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4e3ntuzaoxn",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-11T00:02:18.212Z",
+      "excerpt": "Where it all started: our first cruise, on Carnival Liberty to Nassau and Princess Cays. 🚢 It's still our most watched video: youtu.be/pzmgVzaAtLQ",
+      "sentiment": "positive",
+      "sentiment_reason": "fond memory of a first Carnival cruise",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Liberty"
+      ],
+      "destinations": [
+        "Bahamas",
+        "Private islands"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4e5jf7qpc2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/adamchristiansmith.bsky.social/post/3n4e5jf7qpc2d",
+      "author": "@adamchristiansmith.bsky.social",
+      "posted_at": "2026-12-11T00:35:33.430Z",
+      "excerpt": "Carnival cruise lines too cheap to use the real Beach Boys song. ￼",
+      "sentiment": "neutral",
+      "sentiment_reason": "jokes about Carnival's ad music",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4e7ccb5q22j",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/tomi-mcc.bsky.social/post/3n4e7ccb5q22j",
+      "author": "@tomi-mcc.bsky.social",
+      "posted_at": "2026-12-11T01:07:22.936Z",
+      "excerpt": "Carnival Cruise Settles with U.S. Justice Department \"Company Agrees to Pay $10.1M Civil Penalty and Implement Fleet-Wide Corrective Procedures to Protect Mari…",
+      "sentiment": "negative",
+      "sentiment_reason": "Carnival settles with DOJ for $10.1M",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4edcwp2ak2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/trjn.bsky.social/post/3n4edcwp2ak2c",
+      "author": "@trjn.bsky.social",
+      "posted_at": "2026-12-11T02:19:19.329Z",
+      "excerpt": "I went on a Disney cruise and there was a trivia for just that ride. My trivia partner almost aced it (we’d met at a different trivia and carried on to that on…",
+      "sentiment": "positive",
+      "sentiment_reason": "fun trivia on a Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [
+        "Asia"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4eduvnxuk2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4eduvnxuk2h",
+      "author": "@portcruisecontrol.bsky.social",
+      "posted_at": "2026-12-11T02:29:22.225Z",
+      "excerpt": "13 ships that call on Portland appear in Attachment A of the DOJ complaint’s 88-vessel list: • AIDA Cruises • Carnival Cruise Line • Holland America Line: Vole…",
+      "sentiment": "negative",
+      "sentiment_reason": "13 Portland-calling ships named in DOJ complaint",
+      "rated_by": "model",
+      "brands": [
+        "hal",
+        "princess",
+        "carnival",
+        "seabourn"
+      ],
+      "ships": [
+        "Zuiderdam",
+        "Volendam"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4edybbp3k2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4edybbp3k2h",
+      "author": "@portcruisecontrol.bsky.social",
+      "posted_at": "2026-12-11T02:31:15.070Z",
+      "excerpt": "This fine represents 0.0003759 of Carnival Corp Annual Revenue • FY 2025: $26.622 billion",
+      "sentiment": "negative",
+      "sentiment_reason": "fine is tiny next to Carnival revenue",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ej4bod5q2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/alpha2009-01.bsky.social/post/3n4ej4bod5q2r",
+      "author": "@alpha2009-01.bsky.social",
+      "posted_at": "2026-12-11T04:02:58.335Z",
+      "excerpt": "Celebrity Cruises is adding top dining and fun shows to its very first river ships. Check out what travelers can expect on these new waters.",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity river ships add dining and shows",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Food & dining"
+      ]
+    },
+    {
+      "id": "bluesky:3n4ephnvjfs25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mousesteps.bsky.social/post/3n4ephnvjfs25",
+      "author": "@mousesteps.bsky.social",
+      "posted_at": "2026-12-11T05:56:42.778Z",
+      "excerpt": "Marvel Days at Sea Announced for the Disney Magic in 2027: www.mousesteps.com/2026/12/11/m... #marvel #disneycruise #disneycruiseline",
+      "sentiment": "positive",
+      "sentiment_reason": "Marvel Days at Sea on Disney Magic",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Magic"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4epkyxahc27",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4epkyxahc27",
+      "author": "@cruiselaw.bsky.social",
+      "posted_at": "2026-12-11T05:58:35.034Z",
+      "excerpt": "Carnival Corporation (#cruise) = recidivist corporate felon, history repeats itself.",
+      "sentiment": "negative",
+      "sentiment_reason": "calls Carnival a recidivist corporate felon",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4f5yi5zhc26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/musicaltheatrer.bsky.social/post/3n4f5yi5zhc26",
+      "author": "@musicaltheatrer.bsky.social",
+      "posted_at": "2026-12-11T10:16:39.577Z",
+      "excerpt": "Ted Lasso & Intelligence star Nick Mohammed will return to host the Olivier Awards 2027 with Cunard at the Royal Albert Hall on 11 Apr @royalalberthall.bsky.so…",
+      "sentiment": "positive",
+      "sentiment_reason": "Cunard sponsors the Olivier Awards",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ffxfapx22l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/radreduction.bsky.social/post/3n4ffxfapx22l",
+      "author": "@radreduction.bsky.social",
+      "posted_at": "2026-12-11T12:39:12.899Z",
+      "excerpt": "Topping this off, US D.O.J. just fined Carnival Corp $10.1 M for YEARS of wastewater violations — FLEETWIDE for 88 ships of several of its cruise brands. That'…",
+      "sentiment": "negative",
+      "sentiment_reason": "DOJ fined Carnival for wastewater violations",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [
+        "Alaska"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4fjufklr32r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n4fjufklr32r",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-11T13:49:07.409082Z",
+      "excerpt": "Norwegian Cruise Line ($NCLH) Is Trending With Traders: Where the Stock Stands at $18.74 Norwegian Cruise Line fell 1.7% on Thursday to close at $18.74; -2.1%…",
+      "sentiment": "neutral",
+      "sentiment_reason": "NCLH trending at $18.74",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4fl3skfne2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/roysharma05.bsky.social/post/3n4fl3skfne2k",
+      "author": "@roysharma05.bsky.social",
+      "posted_at": "2026-12-11T14:11:09.695Z",
+      "excerpt": "An elderly Florida woman has died during a tubing excursion on a Celebrity Cruises Caribbean vacation. Here is what happened and what travelers need to know.",
+      "sentiment": "negative",
+      "sentiment_reason": "Florida woman died on a Celebrity tubing excursion",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4fn7pvkxc2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4fn7pvkxc2m",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-11T14:49:08.696Z",
+      "excerpt": "When to use Royal Caribbean's Crown & Anchor discounts www.royalcaribbeanblog.com/2026/12/11/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "guide to Crown & Anchor discounts",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Loyalty & perks"
+      ]
+    }
+  ]
+}
