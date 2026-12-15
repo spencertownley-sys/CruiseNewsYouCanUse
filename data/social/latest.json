@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:54:53Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T14:54:39Z",
   "window": {
-    "since": "2026-12-11T15:00:00Z",
-    "until": "2026-12-14T15:00:00Z"
+    "since": "2026-12-14T15:00:00Z",
+    "until": "2026-12-15T15:00:00Z"
   },
   "config_version": 1,
   "totals": {
-    "posts": 54,
-    "positive": 30,
-    "neutral": 13,
-    "negative": 11,
-    "net_score": 35,
-    "weighted_score": 35
+    "posts": 27,
+    "positive": 16,
+    "neutral": 6,
+    "negative": 5,
+    "net_score": 41,
+    "weighted_score": 41
   },
   "dropped": {
     "muted": 0,
@@ -21,7 +21,7 @@
     "duplicate": 0
   },
   "rated_by": {
-    "model": 54,
+    "model": 27,
     "lexicon": 0
   },
   "platforms": {
@@ -44,12 +44,12 @@
       "label": "Threads"
     },
     "bluesky": {
-      "posts": 54,
-      "positive": 30,
-      "neutral": 13,
-      "negative": 11,
-      "net_score": 35,
-      "weighted_score": 35,
+      "posts": 27,
+      "positive": 16,
+      "neutral": 6,
+      "negative": 5,
+      "net_score": 41,
+      "weighted_score": 41,
       "label": "Bluesky"
     },
     "instagram": {
@@ -73,47 +73,37 @@
   },
   "brands": [
     {
-      "posts": 7,
+      "posts": 3,
       "positive": 1,
-      "neutral": 1,
-      "negative": 5,
+      "neutral": 0,
+      "negative": 2,
       "platforms": {
         "bluesky": {
-          "posts": 7,
+          "posts": 3,
           "positive": 1,
-          "neutral": 1,
-          "negative": 5,
-          "net_score": -57,
-          "weighted_score": -57
+          "neutral": 0,
+          "negative": 2,
+          "net_score": -33,
+          "weighted_score": -33
         }
       },
-      "net_score": -57,
-      "weighted_score": -57,
+      "net_score": -33,
+      "weighted_score": -33,
       "key": "carnival_corp",
       "name": "Carnival Corporation (corporate & stock)",
       "group": "Carnival Corporation",
       "ships": [],
-      "destinations": [
-        {
-          "name": "Alaska",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 1,
-          "net_score": -100,
-          "weighted_score": -100
-        }
-      ],
+      "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n4lfpqy5uc2c",
+          "id": "bluesky:3n4nu4rr2ts26",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4lfpqy5uc2c",
-          "author": "@cruiselaw.bsky.social",
-          "posted_at": "2026-12-13T21:50:55.197Z",
-          "excerpt": "Previously the agency also stopped asking #cruise ships owned by Carnival Corp. for information related to open loop scrubbers which convert air pollution into…",
+          "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4nu4rr2ts26",
+          "author": "@portcruisecontrol.bsky.social",
+          "posted_at": "2026-12-14T21:14:04.074Z",
+          "excerpt": "SEN. TALBOT ROSS & REP. RIELLY ISSUE JOINT STATEMENT REGARDING CARNIVAL CORPORATION’S SETTLEMENT OVER POLLUTION VIOLATIONS | Maine “We have worked together to…",
           "sentiment": "negative",
-          "sentiment_reason": "agency eased scrubber oversight of Carnival",
+          "sentiment_reason": "Maine lawmakers push cleaner fuel after settlement",
           "rated_by": "model",
           "brands": [
             "carnival_corp"
@@ -123,14 +113,14 @@
           "topics": []
         },
         {
-          "id": "bluesky:3n4i4rwxar22a",
+          "id": "bluesky:3n4pk4ynmxc2j",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4i4rwxar22a",
-          "author": "@cruise-news.bsky.social",
-          "posted_at": "2026-12-12T14:33:05.675Z",
-          "excerpt": "Carnival Cruise Line Brings Back FunPacks By Popular Demand 👇👇 cruise-news.net/carnival-cru... Image: © 2026 Carnival Corporation All rights reserved.",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4pk4ynmxc2j",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-15T13:20:33.370Z",
+          "excerpt": "Did you know? Cruise ship cooks weigh food and follow portion guides so less is thrown away. Carnival Corporation, owner of Carnival Cruise Line, says it has c…",
           "sentiment": "positive",
-          "sentiment_reason": "Carnival brings back FunPacks",
+          "sentiment_reason": "Carnival Corp kitchens reduce food waste",
           "rated_by": "model",
           "brands": [
             "carnival_corp",
@@ -139,339 +129,6 @@
           "ships": [],
           "destinations": [],
           "topics": []
-        },
-        {
-          "id": "bluesky:3n4n5kfcxik2t",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/glsequity.com/post/3n4n5kfcxik2t",
-          "author": "@glsequity.com",
-          "posted_at": "2026-12-14T14:30:04.738Z",
-          "excerpt": "📅 Stock Market Week Ahead | Dec 14–18, 2026 📉 S&P 500: -3.2% last week 🗓️ Tuesday: PPI at 8:30 am ET (+0.3% expected), PMI at 9:45 am ET (52 expected) 🗓️ Wedne…",
-          "sentiment": "neutral",
-          "sentiment_reason": "CCL earnings due this week",
-          "rated_by": "model",
-          "brands": [
-            "carnival_corp"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 2,
-          "positive": 1,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 50,
-          "weighted_score": 50
-        }
-      },
-      "net_score": 50,
-      "weighted_score": 50,
-      "key": "princess",
-      "name": "Princess Cruises",
-      "group": "Carnival Corporation",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Royal Princess",
-          "brand": "princess",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4l4nmngu52d",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n4l4nmngu52d",
-              "author": "@otepotifacts.bsky.social",
-              "posted_at": "2026-12-13T19:08:39.003Z",
-              "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 14 Dec at 09:30, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Royal Princess arriving in Dunedin",
-              "rated_by": "model",
-              "brands": [
-                "princess"
-              ],
-              "ships": [
-                "Royal Princess"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Bahamas",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n4izn6vmo22a",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/trance.bsky.social/post/3n4izn6vmo22a",
-          "author": "@trance.bsky.social",
-          "posted_at": "2026-12-12T23:09:24.753Z",
-          "excerpt": "actually lovely. But when we disembarked in Nassau, we ran into people from other ships... terrible ships... Princess Cruise ships... And heard tale of the coc…",
-          "sentiment": "positive",
-          "sentiment_reason": "lovely cruise, unlike other ships",
-          "rated_by": "model",
-          "brands": [
-            "princess"
-          ],
-          "ships": [],
-          "destinations": [
-            "Bahamas"
-          ],
-          "topics": [
-            "Food & dining"
-          ]
-        },
-        {
-          "id": "bluesky:3n4l4nmngu52d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n4l4nmngu52d",
-          "author": "@otepotifacts.bsky.social",
-          "posted_at": "2026-12-13T19:08:39.003Z",
-          "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 14 Dec at 09:30, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Royal Princess arriving in Dunedin",
-          "rated_by": "model",
-          "brands": [
-            "princess"
-          ],
-          "ships": [
-            "Royal Princess"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 10,
-      "positive": 4,
-      "neutral": 2,
-      "negative": 4,
-      "platforms": {
-        "bluesky": {
-          "posts": 10,
-          "positive": 4,
-          "neutral": 2,
-          "negative": 4,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      },
-      "net_score": 0,
-      "weighted_score": 0,
-      "key": "carnival",
-      "name": "Carnival Cruise Line",
-      "group": "Carnival Corporation",
-      "ships": [
-        {
-          "posts": 5,
-          "positive": 3,
-          "neutral": 2,
-          "negative": 0,
-          "net_score": 60,
-          "weighted_score": 60,
-          "name": "Carnival Festivale",
-          "brand": "carnival",
-          "standout": true,
-          "samples": [
-            {
-              "id": "bluesky:3n4kpaulyj225",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-              "author": "@cruiserhacks.com",
-              "posted_at": "2026-12-13T15:08:53.356Z",
-              "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
-              "sentiment": "positive",
-              "sentiment_reason": "Carnival Festivale leaves building hall",
-              "rated_by": "model",
-              "brands": [
-                "carnival"
-              ],
-              "ships": [
-                "Carnival Festivale"
-              ],
-              "destinations": [
-                "Florida homeports"
-              ],
-              "topics": [
-                "New ships & launches"
-              ]
-            },
-            {
-              "id": "bluesky:3n4n52xppas2y",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-14T14:21:27.159Z",
-              "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-              "sentiment": "neutral",
-              "sentiment_reason": "Cruise Hive news video roundup",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "ncl"
-              ],
-              "ships": [
-                "Carnival Festivale",
-                "Norwegian Aqua"
-              ],
-              "destinations": [],
-              "topics": [
-                "Safety & incidents"
-              ]
-            }
-          ]
-        },
-        {
-          "posts": 2,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 2,
-          "net_score": -100,
-          "weighted_score": -100,
-          "name": "Carnival Sunshine",
-          "brand": "carnival",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4gy7ah2cs2l",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n4gy7ah2cs2l",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-12T03:38:23.392Z",
-              "excerpt": "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed. www.cruisehive.com/carnival-sun... #cruise #cruises #cruisenews #travelnews",
-              "sentiment": "negative",
-              "sentiment_reason": "Carnival Sunshine delayed by weather",
-              "rated_by": "model",
-              "brands": [
-                "carnival"
-              ],
-              "ships": [
-                "Carnival Sunshine"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Florida homeports",
-          "posts": 2,
-          "positive": 2,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Northern Europe",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Bahamas",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 1,
-          "net_score": -100,
-          "weighted_score": -100
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n4fp4wqlfk2i",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/arcticgoddess.bsky.social/post/3n4fp4wqlfk2i",
-          "author": "@arcticgoddess.bsky.social",
-          "posted_at": "2026-12-11T15:23:22.693Z",
-          "excerpt": "Carnival Cruise Line projected to make $23 BILLION in 2026. Or $75 MILLION a day. This fine is like buying a $36 lobster salad on a $100k salary. A $36 lobster…",
-          "sentiment": "negative",
-          "sentiment_reason": "fine small next to Carnival revenue",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4kpaulyj225",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-          "author": "@cruiserhacks.com",
-          "posted_at": "2026-12-13T15:08:53.356Z",
-          "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
-          "sentiment": "positive",
-          "sentiment_reason": "Carnival Festivale leaves building hall",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Festivale"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
-        },
-        {
-          "id": "bluesky:3n4n52xppas2y",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-14T14:21:27.159Z",
-          "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cruise Hive news video roundup",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Festivale",
-            "Norwegian Aqua"
-          ],
-          "destinations": [],
-          "topics": [
-            "Safety & incidents"
-          ]
         }
       ]
     },
@@ -492,140 +149,40 @@
       },
       "net_score": 100,
       "weighted_score": 100,
-      "key": "hal",
-      "name": "Holland America Line",
+      "key": "princess",
+      "name": "Princess Cruises",
       "group": "Carnival Corporation",
-      "ships": [],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n4inogeojk22",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/shultzman.com/post/3n4inogeojk22",
-          "author": "@shultzman.com",
-          "posted_at": "2026-12-12T19:35:21.237Z",
-          "excerpt": "I was monogamous to Holland America. So glad that @jococruise.bsky.social -ing keeps it “in the family”. Wait. That REALLY doesn’t sound right! 🤣",
-          "sentiment": "positive",
-          "sentiment_reason": "loyal to Holland America",
-          "rated_by": "model",
-          "brands": [
-            "hal"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 3,
-      "positive": 1,
-      "neutral": 2,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 3,
-          "positive": 1,
-          "neutral": 2,
-          "negative": 0,
-          "net_score": 33,
-          "weighted_score": 33
-        }
-      },
-      "net_score": 33,
-      "weighted_score": 33,
-      "key": "cunard",
-      "name": "Cunard",
-      "group": "Carnival Corporation",
-      "ships": [],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n4fyhy3hck2c",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/beauchamp45.bsky.social/post/3n4fyhy3hck2c",
-          "author": "@beauchamp45.bsky.social",
-          "posted_at": "2026-12-11T18:10:36.875Z",
-          "excerpt": "We didn’t until Cunard changed to Starlink",
-          "sentiment": "positive",
-          "sentiment_reason": "Cunard switched to Starlink",
-          "rated_by": "model",
-          "brands": [
-            "cunard"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4lqmbhglc2k",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/schmutzie.bsky.social/post/3n4lqmbhglc2k",
-          "author": "@schmutzie.bsky.social",
-          "posted_at": "2026-12-14T01:05:49.418Z",
-          "excerpt": "Yeah. Cunard Lines runs from New York to various ports, and back. 8-9 days each way.",
-          "sentiment": "neutral",
-          "sentiment_reason": "describes Cunard transatlantic crossings",
-          "rated_by": "model",
-          "brands": [
-            "cunard"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 13,
-      "positive": 9,
-      "neutral": 3,
-      "negative": 1,
-      "platforms": {
-        "bluesky": {
-          "posts": 13,
-          "positive": 9,
-          "neutral": 3,
-          "negative": 1,
-          "net_score": 62,
-          "weighted_score": 62
-        }
-      },
-      "net_score": 62,
-      "weighted_score": 62,
-      "key": "rci",
-      "name": "Royal Caribbean",
-      "group": "Royal Caribbean Group",
       "ships": [
         {
           "posts": 1,
-          "positive": 0,
-          "neutral": 1,
+          "positive": 1,
+          "neutral": 0,
           "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Grandeur of the Seas",
-          "brand": "rci",
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Diamond Princess",
+          "brand": "princess",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n4mvjyc3as2u",
+              "id": "bluesky:3n4pk4hcyoo2u",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvjyc3as2u",
-              "author": "@thetraveler.org",
-              "posted_at": "2026-12-14T12:06:41.143Z",
-              "excerpt": "Royal Caribbean is redeploying Grandeur of the Seas to seven-night Southern Caribbean cruises from Colon. www.thetraveler.org/grandeur-of-...",
-              "sentiment": "neutral",
-              "sentiment_reason": "Grandeur redeployed to Colon",
+              "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+              "author": "@cruiseable.bsky.social",
+              "posted_at": "2026-12-15T13:20:15.101076Z",
+              "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+              "sentiment": "positive",
+              "sentiment_reason": "Sapphire Princess's first Tokyo call",
               "rated_by": "model",
               "brands": [
-                "rci"
+                "princess"
               ],
               "ships": [
-                "Grandeur of the Seas"
+                "Sapphire Princess",
+                "Diamond Princess"
               ],
               "destinations": [
-                "Caribbean"
+                "Asia"
               ],
               "topics": []
             }
@@ -634,6 +191,292 @@
         {
           "posts": 1,
           "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Sapphire Princess",
+          "brand": "princess",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4pk4hcyoo2u",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+              "author": "@cruiseable.bsky.social",
+              "posted_at": "2026-12-15T13:20:15.101076Z",
+              "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+              "sentiment": "positive",
+              "sentiment_reason": "Sapphire Princess's first Tokyo call",
+              "rated_by": "model",
+              "brands": [
+                "princess"
+              ],
+              "ships": [
+                "Sapphire Princess",
+                "Diamond Princess"
+              ],
+              "destinations": [
+                "Asia"
+              ],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Asia",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4pk4hcyoo2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+          "author": "@cruiseable.bsky.social",
+          "posted_at": "2026-12-15T13:20:15.101076Z",
+          "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+          "sentiment": "positive",
+          "sentiment_reason": "Sapphire Princess's first Tokyo call",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Sapphire Princess",
+            "Diamond Princess"
+          ],
+          "destinations": [
+            "Asia"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 5,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 5,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 67,
+          "weighted_score": 67
+        }
+      },
+      "net_score": 67,
+      "weighted_score": 67,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Carnival Festivale",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4plg6cqth2e",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4plg6cqth2e",
+              "author": "@shipbot.bsky.social",
+              "posted_at": "2026-12-15T13:43:34.208308Z",
+              "excerpt": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany Marine Insight · 15 Dec 2026 #Shipbuilding #ShippingIndustry",
+              "sentiment": "positive",
+              "sentiment_reason": "Carnival Festivale floats out",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Festivale"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Carnival Luminosa",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4ntw5aiok2a",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4ntw5aiok2a",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-14T21:10:21.242Z",
+              "excerpt": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock. www.cruisehive.com/carnival-lum... #cruise #cruises #cruisenews #travelnews",
+              "sentiment": "positive",
+              "sentiment_reason": "Luminosa back in Brisbane after drydock",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Luminosa"
+              ],
+              "destinations": [
+                "Australia & New Zealand",
+                "Asia"
+              ],
+              "topics": [
+                "Cabins & ship condition"
+              ]
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Australia & New Zealand",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Asia",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4nigkojfk2g",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/finnanhaddie.bsky.social/post/3n4nigkojfk2g",
+          "author": "@finnanhaddie.bsky.social",
+          "posted_at": "2026-12-14T17:44:47.303Z",
+          "excerpt": "New (to me) scam in my voicemail: to thank me for my recent Carnival cruise, they’re offering me & a pal a free cruise in 2027! No doubt this freebie will requ…",
+          "sentiment": "negative",
+          "sentiment_reason": "scam call using a Carnival cruise",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Norovirus & illness"
+          ]
+        },
+        {
+          "id": "bluesky:3n4pk4ynmxc2j",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4pk4ynmxc2j",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-15T13:20:33.370Z",
+          "excerpt": "Did you know? Cruise ship cooks weigh food and follow portion guides so less is thrown away. Carnival Corporation, owner of Carnival Cruise Line, says it has c…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival Corp kitchens reduce food waste",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp",
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "seabourn",
+      "name": "Seabourn",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4obufkcuc2e",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/carolhamilton79.bsky.social/post/3n4obufkcuc2e",
+          "author": "@carolhamilton79.bsky.social",
+          "posted_at": "2026-12-15T01:19:55.229Z",
+          "excerpt": "I loved Norwegian and Four Seasons at Sea. My goal is the Seabourn",
+          "sentiment": "positive",
+          "sentiment_reason": "loved Norwegian, aims for Seabourn",
+          "rated_by": "model",
+          "brands": [
+            "seabourn"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 8,
+      "positive": 4,
+      "neutral": 3,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 8,
+          "positive": 4,
+          "neutral": 3,
+          "negative": 1,
+          "net_score": 38,
+          "weighted_score": 38
+        }
+      },
+      "net_score": 38,
+      "weighted_score": 38,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 2,
+          "positive": 2,
           "neutral": 0,
           "negative": 0,
           "net_score": 100,
@@ -643,14 +486,14 @@
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n4hqs2d2ts2c",
+              "id": "bluesky:3n4pazxoqki2s",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/thenurseisin.bsky.social/post/3n4hqs2d2ts2c",
-              "author": "@thenurseisin.bsky.social",
-              "posted_at": "2026-12-12T10:58:24.282Z",
-              "excerpt": "Post cruise depression is so real. What a lovely week we’ve had aboard the Icon of the Seas. The countdown begins now for next year aboard the Hero of the Seas…",
+              "url": "https://bsky.app/profile/rainmaker1973-m.bsky.social/post/3n4pazxoqki2s",
+              "author": "@rainmaker1973-m.bsky.social",
+              "posted_at": "2026-12-15T10:37:47.906Z",
+              "excerpt": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami. [📹 cruiseshipsailings] Original post",
               "sentiment": "positive",
-              "sentiment_reason": "lovely week aboard Icon of the Seas",
+              "sentiment_reason": "Icon of the Seas enters Miami",
               "rated_by": "model",
               "brands": [
                 "rci"
@@ -658,73 +501,9 @@
               "ships": [
                 "Icon of the Seas"
               ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Jewel of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4kloxxp222d",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n4kloxxp222d",
-              "author": "@getwanderlost.bsky.social",
-              "posted_at": "2026-12-13T14:05:11.679Z",
-              "excerpt": "If you’re sailing on Jewel of the Seas soon or considering booking this smaller Royal Caribbean ship and are wondering what the food situation is like on board…",
-              "sentiment": "positive",
-              "sentiment_reason": "Jewel of the Seas guide",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Jewel of the Seas"
-              ],
               "destinations": [
-                "Caribbean"
+                "Florida homeports"
               ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Utopia of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4if43as5trs",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4if43as5trs",
-              "author": "@cruiseandthemepark.bsky.social",
-              "posted_at": "2026-12-12T17:01:58.257Z",
-              "excerpt": "Boarding day on Utopia of the Seas: first meal, a pesky parrot and sail away. 🦜 youtu.be/TmVKsPvv4-o",
-              "sentiment": "positive",
-              "sentiment_reason": "boarding day on Utopia of the Seas",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Utopia of the Seas"
-              ],
-              "destinations": [],
               "topics": []
             }
           ]
@@ -733,24 +512,33 @@
       "destinations": [
         {
           "name": "Caribbean",
-          "posts": 11,
-          "positive": 7,
+          "posts": 7,
+          "positive": 3,
           "neutral": 3,
           "negative": 1,
-          "net_score": 55,
-          "weighted_score": 55
+          "net_score": 29,
+          "weighted_score": 29
+        },
+        {
+          "name": "Florida homeports",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
         }
       ],
       "samples": [
         {
-          "id": "bluesky:3n4g26cxsh22c",
+          "id": "bluesky:3n4obnyzl7s2e",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/kylenne.etheirys.social/post/3n4g26cxsh22c",
-          "author": "@kylenne.etheirys.social",
-          "posted_at": "2026-12-11T18:41:00.229Z",
-          "excerpt": "I need to provide some context for ppl not familiar with cruising. there is hardcore racism and classism in this community. Carnival and Royal Caribbean are th…",
+          "url": "https://bsky.app/profile/carolhamilton79.bsky.social/post/3n4obnyzl7s2e",
+          "author": "@carolhamilton79.bsky.social",
+          "posted_at": "2026-12-15T01:16:20.772Z",
+          "excerpt": "Lady crying over not wanting to tip the porters on Royal Caribbean and expecting them to carry your bags for free? Girl, stop being stingy damn",
           "sentiment": "negative",
-          "sentiment_reason": "racism and classism in cruise discourse",
+          "sentiment_reason": "guest refusing to tip porters",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -762,35 +550,35 @@
           "topics": []
         },
         {
-          "id": "bluesky:3n4kloxxp222d",
+          "id": "bluesky:3n4pazxoqki2s",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n4kloxxp222d",
-          "author": "@getwanderlost.bsky.social",
-          "posted_at": "2026-12-13T14:05:11.679Z",
-          "excerpt": "If you’re sailing on Jewel of the Seas soon or considering booking this smaller Royal Caribbean ship and are wondering what the food situation is like on board…",
+          "url": "https://bsky.app/profile/rainmaker1973-m.bsky.social/post/3n4pazxoqki2s",
+          "author": "@rainmaker1973-m.bsky.social",
+          "posted_at": "2026-12-15T10:37:47.906Z",
+          "excerpt": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami. [📹 cruiseshipsailings] Original post",
           "sentiment": "positive",
-          "sentiment_reason": "Jewel of the Seas guide",
+          "sentiment_reason": "Icon of the Seas enters Miami",
           "rated_by": "model",
           "brands": [
             "rci"
           ],
           "ships": [
-            "Jewel of the Seas"
+            "Icon of the Seas"
           ],
           "destinations": [
-            "Caribbean"
+            "Florida homeports"
           ],
           "topics": []
         },
         {
-          "id": "bluesky:3n4mxkockks2s",
+          "id": "bluesky:3n4poekmzq22l",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4mxkockks2s",
-          "author": "@cruiserhacks.com",
-          "posted_at": "2026-12-14T12:42:51.712Z",
-          "excerpt": "Did you know? A cruise ship has a long hallway only for crew. Royal Caribbean calls its main one I-95, like the US highway. Crew use it to move food, laundry a…",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4poekmzq22l",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-15T14:36:22.072Z",
+          "excerpt": "Missing Costa Passenger Still Not Found, Royal Caribbean Orders Two Icon Ships & Festivale Officers. youtu.be/0JfjELVnI-M #cruise #cruises #cruisenews #traveln…",
           "sentiment": "neutral",
-          "sentiment_reason": "crew hallway trivia",
+          "sentiment_reason": "Cruise Hive news video roundup",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -799,9 +587,7 @@
           "destinations": [
             "Caribbean"
           ],
-          "topics": [
-            "Service & crew"
-          ]
+          "topics": []
         }
       ]
     },
@@ -829,14 +615,14 @@
       "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n4m65jmwza2j",
+          "id": "bluesky:3n4nbc2hqd22q",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/bluefox07.bsky.social/post/3n4m65jmwza2j",
-          "author": "@bluefox07.bsky.social",
-          "posted_at": "2026-12-14T05:08:06.828Z",
-          "excerpt": "Celebrity Cruises is building its very first river ship. Will this project shake up vacations on the water? Here is what we know about the huge new build.",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4nbc2hqd22q",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-14T15:36:59.860Z",
+          "excerpt": "Celebrity River Cruises Unveils Onboard Experiences, Setting A New Standard For River Vacations 👇👇 cruise-news.net/celebrity-ri... Images: © 2026 Celebrity Cru…",
           "sentiment": "positive",
-          "sentiment_reason": "Celebrity building first river ship",
+          "sentiment_reason": "Celebrity River unveils onboard experiences",
           "rated_by": "model",
           "brands": [
             "celebrity"
@@ -848,86 +634,29 @@
       ]
     },
     {
-      "posts": 6,
-      "positive": 4,
-      "neutral": 2,
-      "negative": 0,
+      "posts": 2,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1,
       "platforms": {
         "bluesky": {
-          "posts": 6,
-          "positive": 4,
-          "neutral": 2,
-          "negative": 0,
-          "net_score": 67,
-          "weighted_score": 67
+          "posts": 2,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
         }
       },
-      "net_score": 67,
-      "weighted_score": 67,
+      "net_score": 0,
+      "weighted_score": 0,
       "key": "ncl",
       "name": "Norwegian Cruise Line",
       "group": "Norwegian Cruise Line Holdings",
       "ships": [
         {
-          "posts": 2,
+          "posts": 1,
           "positive": 1,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 50,
-          "weighted_score": 50,
-          "name": "Norwegian Aqua",
-          "brand": "ncl",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4kxzfr6rc24",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n4kxzfr6rc24",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-13T17:45:46.593Z",
-              "excerpt": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay. www.cruisehive.com/norwegian-aq... #cruise #cruises #cruisenews #travelnews",
-              "sentiment": "positive",
-              "sentiment_reason": "Norwegian Aqua rescues stranded boater",
-              "rated_by": "model",
-              "brands": [
-                "ncl"
-              ],
-              "ships": [
-                "Norwegian Aqua"
-              ],
-              "destinations": [
-                "Private islands"
-              ],
-              "topics": []
-            },
-            {
-              "id": "bluesky:3n4n52xppas2y",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-14T14:21:27.159Z",
-              "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-              "sentiment": "neutral",
-              "sentiment_reason": "Cruise Hive news video roundup",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "ncl"
-              ],
-              "ships": [
-                "Carnival Festivale",
-                "Norwegian Aqua"
-              ],
-              "destinations": [],
-              "topics": [
-                "Safety & incidents"
-              ]
-            }
-          ]
-        },
-        {
-          "posts": 2,
-          "positive": 2,
           "neutral": 0,
           "negative": 0,
           "net_score": 100,
@@ -937,14 +666,14 @@
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n4g5paoezc2a",
+              "id": "bluesky:3n4nm5x55yj2y",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n4g5paoezc2a",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-11T19:44:09.474Z",
-              "excerpt": "Norwegian Bliss Heads to Asia-Pacific as NCL Opens Winter 2028-29 Cruises. www.cruisehive.com/norwegian-bl... #cruise #cruises #cruisenews #travelnews",
+              "url": "https://bsky.app/profile/theage.nzcow.com/post/3n4nm5x55yj2y",
+              "author": "@theage.nzcow.com",
+              "posted_at": "2026-12-14T18:51:33.307508+00:00",
+              "excerpt": "📢 Cabin capacity in Australia has plummeted by 30 per cent in recent years, but the arrival of the 4010-passenger Norwegian Bliss will buck the trend.",
               "sentiment": "positive",
-              "sentiment_reason": "Norwegian Bliss heads to Asia-Pacific",
+              "sentiment_reason": "Norwegian Bliss boosts Australia capacity",
               "rated_by": "model",
               "brands": [
                 "ncl"
@@ -952,170 +681,9 @@
               "ships": [
                 "Norwegian Bliss"
               ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Norwegian Jade",
-          "brand": "ncl",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4iy2k354s2h",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/ironspike.bsky.social/post/3n4iy2k354s2h",
-              "author": "@ironspike.bsky.social",
-              "posted_at": "2026-12-12T22:41:05.192Z",
-              "excerpt": "Norwegian Jade from Norwegian Cruise Lines, for the curious, BTW. This profile is a strict “no gate keeping” zone. :V",
-              "sentiment": "neutral",
-              "sentiment_reason": "mentions Norwegian Jade",
-              "rated_by": "model",
-              "brands": [
-                "ncl"
+              "destinations": [
+                "Australia & New Zealand"
               ],
-              "ships": [
-                "Norwegian Jade"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Hawaii",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Australia & New Zealand",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Private islands",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Asia",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n4mvh43uys2u",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvh43uys2u",
-          "author": "@thetraveler.org",
-          "posted_at": "2026-12-14T12:05:04.472Z",
-          "excerpt": "Norwegian Cruise Line is bringing back Africa cruises in winter 2028/2029, with longer South Africa calls. www.thetraveler.org/ncl-brings-b...",
-          "sentiment": "positive",
-          "sentiment_reason": "NCL returns to Africa",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4iy2k354s2h",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/ironspike.bsky.social/post/3n4iy2k354s2h",
-          "author": "@ironspike.bsky.social",
-          "posted_at": "2026-12-12T22:41:05.192Z",
-          "excerpt": "Norwegian Jade from Norwegian Cruise Lines, for the curious, BTW. This profile is a strict “no gate keeping” zone. :V",
-          "sentiment": "neutral",
-          "sentiment_reason": "mentions Norwegian Jade",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Jade"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 2,
-          "positive": 1,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 50,
-          "weighted_score": 50
-        }
-      },
-      "net_score": 50,
-      "weighted_score": 50,
-      "key": "msc",
-      "name": "MSC Cruises",
-      "group": "Other",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "MSC Seashore",
-          "brand": "msc",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4j4l6hhzudp",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4j4l6hhzudp",
-              "author": "@cruiseandthemepark.bsky.social",
-              "posted_at": "2026-12-13T00:02:01.007Z",
-              "excerpt": "Our MSC Seashore boarding day and interior Bella stateroom tour. 🛳️ Would you book this cabin? youtu.be/sXP_PrwxQ8k",
-              "sentiment": "neutral",
-              "sentiment_reason": "MSC Seashore cabin tour",
-              "rated_by": "model",
-              "brands": [
-                "msc"
-              ],
-              "ships": [
-                "MSC Seashore"
-              ],
-              "destinations": [],
               "topics": [
                 "Cabins & ship condition"
               ]
@@ -1125,7 +693,7 @@
       ],
       "destinations": [
         {
-          "name": "Caribbean",
+          "name": "Australia & New Zealand",
           "posts": 1,
           "positive": 1,
           "neutral": 0,
@@ -1136,266 +704,97 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n4kaiuu2a224",
+          "id": "bluesky:3n4nruaindr2y",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4kaiuu2a224",
-          "author": "@cruise-news.bsky.social",
-          "posted_at": "2026-12-13T10:44:55.919Z",
-          "excerpt": "MSC Cruises Opens Sales For Winter 2028/29 Caribbean Season With More Than 200 Sailings On Offer 👇👇 cruise-news.net/msc-cruises-... Images: © 2026 MSC Cruises…",
+          "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n4nruaindr2y",
+          "author": "@gta-terminal.bsky.social",
+          "posted_at": "2026-12-14T20:33:29.898606Z",
+          "excerpt": "Norwegian Cruise Line ($NCLH) Stock Falls 3.9% as Traders Pile In: What the Chart Shows Norwegian Cruise Line is down 3.9% at $18.34; +2.4% over five sessions.…",
+          "sentiment": "negative",
+          "sentiment_reason": "NCLH fell 3.9%",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4nm5x55yj2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/theage.nzcow.com/post/3n4nm5x55yj2y",
+          "author": "@theage.nzcow.com",
+          "posted_at": "2026-12-14T18:51:33.307508+00:00",
+          "excerpt": "📢 Cabin capacity in Australia has plummeted by 30 per cent in recent years, but the arrival of the 4010-passenger Norwegian Bliss will buck the trend.",
           "sentiment": "positive",
-          "sentiment_reason": "MSC opens 2028/29 Caribbean sales",
+          "sentiment_reason": "Norwegian Bliss boosts Australia capacity",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Bliss"
+          ],
+          "destinations": [
+            "Australia & New Zealand"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Bahamas",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4niwl75pk25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/fiirewalkwithme.bsky.social/post/3n4niwl75pk25",
+          "author": "@fiirewalkwithme.bsky.social",
+          "posted_at": "2026-12-14T17:53:44.714Z",
+          "excerpt": "We're on our first MSC cruise, but we're still in bed after noon. We'll be well rested for tomorrow's port day. We've gone to Nassau a couple times already. It…",
+          "sentiment": "positive",
+          "sentiment_reason": "relaxing on first MSC cruise",
           "rated_by": "model",
           "brands": [
             "msc"
           ],
           "ships": [],
           "destinations": [
-            "Caribbean"
+            "Bahamas"
           ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4j4l6hhzudp",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4j4l6hhzudp",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-13T00:02:01.007Z",
-          "excerpt": "Our MSC Seashore boarding day and interior Bella stateroom tour. 🛳️ Would you book this cabin? youtu.be/sXP_PrwxQ8k",
-          "sentiment": "neutral",
-          "sentiment_reason": "MSC Seashore cabin tour",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC Seashore"
-          ],
-          "destinations": [],
-          "topics": [
-            "Cabins & ship condition"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 2,
-          "positive": 1,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 50,
-          "weighted_score": 50
-        }
-      },
-      "net_score": 50,
-      "weighted_score": 50,
-      "key": "virgin",
-      "name": "Virgin Voyages",
-      "group": "Other",
-      "ships": [],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n4jbucnxms2z",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thejoydoctor.bsky.social/post/3n4jbucnxms2z",
-          "author": "@thejoydoctor.bsky.social",
-          "posted_at": "2026-12-13T01:36:33.506Z",
-          "excerpt": "33 Reasons and a beach is one! #VirginVoyages #Cruise",
-          "sentiment": "positive",
-          "sentiment_reason": "33 reasons to love Virgin Voyages",
-          "rated_by": "model",
-          "brands": [
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4kz3uvmzk2x",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/jodaman23.bsky.social/post/3n4kz3uvmzk2x",
-          "author": "@jodaman23.bsky.social",
-          "posted_at": "2026-12-13T18:05:03.314Z",
-          "excerpt": "Limited Time offer get a $350 Bar tab for a Sea Terrance(balcony) room aboard Virgin Voyages, ps no kids 🤩 Walian.us/halloween27",
-          "sentiment": "neutral",
-          "sentiment_reason": "Virgin bar tab promo",
-          "rated_by": "model",
-          "brands": [
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Cabins & ship condition"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 8,
-      "positive": 6,
-      "neutral": 1,
-      "negative": 1,
-      "platforms": {
-        "bluesky": {
-          "posts": 8,
-          "positive": 6,
-          "neutral": 1,
-          "negative": 1,
-          "net_score": 62,
-          "weighted_score": 62
-        }
-      },
-      "net_score": 62,
-      "weighted_score": 62,
-      "key": "disney",
-      "name": "Disney Cruise Line",
-      "group": "Other",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Disney Magic",
-          "brand": "disney",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4fqt4htdk24",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4fqt4htdk24",
-              "author": "@thedclblog.bsky.social",
-              "posted_at": "2026-12-11T15:53:40.638Z",
-              "excerpt": "Trip Log Day 1: 14-Night Panama Canal Cruise on Disney Magic – San Diego, California – November 6, 2026 disneycruiselineblog.com/2026/12/trip...",
-              "sentiment": "positive",
-              "sentiment_reason": "Disney Magic Panama Canal trip log",
-              "rated_by": "model",
-              "brands": [
-                "disney"
-              ],
-              "ships": [
-                "Disney Magic"
-              ],
-              "destinations": [
-                "Panama Canal"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Disney Wish",
-          "brand": "disney",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n4humplnun2j",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n4humplnun2j",
-              "author": "@visiteenfamille.fr",
-              "posted_at": "2026-12-12T12:06:59.801Z",
-              "excerpt": "Disney Cruise Line ramène le Disney Wish à New York en 2027-2028 visiteenfamille.fr/18831-disney...",
-              "sentiment": "positive",
-              "sentiment_reason": "Disney Wish returns to New York",
-              "rated_by": "model",
-              "brands": [
-                "disney"
-              ],
-              "ships": [
-                "Disney Wish"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Mexican Riviera",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Panama Canal",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n4kqdx2wr22m",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/little-bi-guy.bsky.social/post/3n4kqdx2wr22m",
-          "author": "@little-bi-guy.bsky.social",
-          "posted_at": "2026-12-13T15:28:30.347Z",
-          "excerpt": "Second only to a Disney cruise in terms of nightmare.",
-          "sentiment": "negative",
-          "sentiment_reason": "Disney cruise called a nightmare",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4liclq5zk2i",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/londonfog.swifties.social/post/3n4liclq5zk2i",
-          "author": "@londonfog.swifties.social",
-          "posted_at": "2026-12-13T22:37:14.710Z",
-          "excerpt": "I’m going on a Disney Cruise for my birthday!!! My friends and I got a really great deal and I’m so excited 😍🤩🥳 I’ve never been on any cruise before, let alone…",
-          "sentiment": "positive",
-          "sentiment_reason": "excited for birthday Disney cruise",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4ik3a6blc2h",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/themousierge.bsky.social/post/3n4ik3a6blc2h",
-          "author": "@themousierge.bsky.social",
-          "posted_at": "2026-12-12T18:30:55.965Z",
-          "excerpt": "Disney Parks & Cruise News for the Week Ending December 12 2026 bit.ly/WPCNDec12 🎄How to Watch the Disney Parks Magical Christmas Day Parade! 🟩Dr. Doom Arrives…",
-          "sentiment": "neutral",
-          "sentiment_reason": "weekly Disney news",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [],
-          "destinations": [],
           "topics": []
         }
       ]
@@ -1417,24 +816,128 @@
       },
       "net_score": 100,
       "weighted_score": 100,
-      "key": "viking",
-      "name": "Viking",
+      "key": "virgin",
+      "name": "Virgin Voyages",
       "group": "Other",
       "ships": [],
       "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n4gq77gg3d26",
+          "id": "bluesky:3n4nx7osgqs25",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/gazewire.com/post/3n4gq77gg3d26",
-          "author": "@gazewire.com",
-          "posted_at": "2026-12-12T01:15:10Z",
-          "excerpt": "Viking Holdings rose 3.2% in morning trading as US equities stabilised after Thursday's sharp decline, with falling crude prices and a modest analyst target in…",
+          "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4nx7osgqs25",
+          "author": "@lgbtqiatravel.bsky.social",
+          "posted_at": "2026-12-14T22:09:22.871Z",
+          "excerpt": "33 Reasons and a beach is one! Book your next Virgin Voyages cruise with us, and we'll tack on advisor perks. Connect w/Me: www.travelleaders.com/agent/379960.…",
           "sentiment": "positive",
-          "sentiment_reason": "Viking shares rose 3.2%",
+          "sentiment_reason": "Virgin Voyages promo",
           "rated_by": "model",
           "brands": [
-            "viking"
+            "virgin"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 4,
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 1,
+          "neutral": 3,
+          "negative": 0,
+          "net_score": 25,
+          "weighted_score": 25
+        }
+      },
+      "net_score": 25,
+      "weighted_score": 25,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Disney Treasure",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4nlso7d4c2f",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4nlso7d4c2f",
+              "author": "@intenitineraries.bsky.social",
+              "posted_at": "2026-12-14T18:45:14.875Z",
+              "excerpt": "$21,804.82: what our Disney Treasure cruise cost for 5 people, 3 generations and 2 cabins, door to door. Every receipt is in a free starter pack, plus our 100-…",
+              "sentiment": "neutral",
+              "sentiment_reason": "itemized cost of a Disney Treasure trip",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Treasure"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Alaska",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4nij2qfuk2w",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/blogmickey.com/post/3n4nij2qfuk2w",
+          "author": "@blogmickey.com",
+          "posted_at": "2026-12-14T17:46:11.249Z",
+          "excerpt": "NEW: Disney Cruise Line has revealed more stateroom details, including the deck-by-deck stateroom themes! Here's everything we know so far 🔗 blogmickey.com/202…",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney reveals stateroom themes",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        },
+        {
+          "id": "bluesky:3n4ngzdikhc2n",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/pixelkitties.bsky.social/post/3n4ngzdikhc2n",
+          "author": "@pixelkitties.bsky.social",
+          "posted_at": "2026-12-14T17:19:29.817Z",
+          "excerpt": "I have reoccurring nightmares where I'm on a Disney Cruise and every time I go to meet Minnie they tell me I'm banned and escort me out. Last night I had the d…",
+          "sentiment": "neutral",
+          "sentiment_reason": "joking nightmare about Disney cruise",
+          "rated_by": "model",
+          "brands": [
+            "disney"
           ],
           "ships": [],
           "destinations": [],
@@ -1452,87 +955,27 @@
     "weighted_score": 0
   },
   "standouts": {
-    "ships": [
-      {
-        "posts": 5,
-        "positive": 3,
-        "neutral": 2,
-        "negative": 0,
-        "net_score": 60,
-        "weighted_score": 60,
-        "name": "Carnival Festivale",
-        "brand": "carnival",
-        "standout": true,
-        "samples": [
-          {
-            "id": "bluesky:3n4kpaulyj225",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-            "author": "@cruiserhacks.com",
-            "posted_at": "2026-12-13T15:08:53.356Z",
-            "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
-            "sentiment": "positive",
-            "sentiment_reason": "Carnival Festivale leaves building hall",
-            "rated_by": "model",
-            "brands": [
-              "carnival"
-            ],
-            "ships": [
-              "Carnival Festivale"
-            ],
-            "destinations": [
-              "Florida homeports"
-            ],
-            "topics": [
-              "New ships & launches"
-            ]
-          },
-          {
-            "id": "bluesky:3n4n52xppas2y",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-            "author": "@cruisehive.com",
-            "posted_at": "2026-12-14T14:21:27.159Z",
-            "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-            "sentiment": "neutral",
-            "sentiment_reason": "Cruise Hive news video roundup",
-            "rated_by": "model",
-            "brands": [
-              "carnival",
-              "ncl"
-            ],
-            "ships": [
-              "Carnival Festivale",
-              "Norwegian Aqua"
-            ],
-            "destinations": [],
-            "topics": [
-              "Safety & incidents"
-            ]
-          }
-        ]
-      }
-    ],
+    "ships": [],
     "destinations": [
       {
-        "posts": 12,
-        "positive": 8,
+        "posts": 7,
+        "positive": 3,
         "neutral": 3,
         "negative": 1,
-        "net_score": 58,
-        "weighted_score": 58,
+        "net_score": 29,
+        "weighted_score": 29,
         "name": "Caribbean",
         "standout": true,
         "samples": [
           {
-            "id": "bluesky:3n4g26cxsh22c",
+            "id": "bluesky:3n4obnyzl7s2e",
             "platform": "bluesky",
-            "url": "https://bsky.app/profile/kylenne.etheirys.social/post/3n4g26cxsh22c",
-            "author": "@kylenne.etheirys.social",
-            "posted_at": "2026-12-11T18:41:00.229Z",
-            "excerpt": "I need to provide some context for ppl not familiar with cruising. there is hardcore racism and classism in this community. Carnival and Royal Caribbean are th…",
+            "url": "https://bsky.app/profile/carolhamilton79.bsky.social/post/3n4obnyzl7s2e",
+            "author": "@carolhamilton79.bsky.social",
+            "posted_at": "2026-12-15T01:16:20.772Z",
+            "excerpt": "Lady crying over not wanting to tip the porters on Royal Caribbean and expecting them to carry your bags for free? Girl, stop being stingy damn",
             "sentiment": "negative",
-            "sentiment_reason": "racism and classism in cruise discourse",
+            "sentiment_reason": "guest refusing to tip porters",
             "rated_by": "model",
             "brands": [
               "rci"
@@ -1544,20 +987,20 @@
             "topics": []
           },
           {
-            "id": "bluesky:3n4kloxxp222d",
+            "id": "bluesky:3n4pk2rdnjc2b",
             "platform": "bluesky",
-            "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n4kloxxp222d",
-            "author": "@getwanderlost.bsky.social",
-            "posted_at": "2026-12-13T14:05:11.679Z",
-            "excerpt": "If you’re sailing on Jewel of the Seas soon or considering booking this smaller Royal Caribbean ship and are wondering what the food situation is like on board…",
+            "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4pk2rdnjc2b",
+            "author": "@cruiserhacks.com",
+            "posted_at": "2026-12-15T13:19:18.594Z",
+            "excerpt": "Nine by 2032: Royal Caribbean Group has ordered two more giant ships like Icon of the Seas, due in 2031 and 2032. Three sail today. You can't book the new ones…",
             "sentiment": "positive",
-            "sentiment_reason": "Jewel of the Seas guide",
+            "sentiment_reason": "Royal Caribbean orders two more Icon ships",
             "rated_by": "model",
             "brands": [
               "rci"
             ],
             "ships": [
-              "Jewel of the Seas"
+              "Icon of the Seas"
             ],
             "destinations": [
               "Caribbean"
@@ -1570,25 +1013,25 @@
   },
   "ships": [
     {
-      "posts": 5,
-      "positive": 3,
-      "neutral": 2,
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
       "negative": 0,
-      "net_score": 60,
-      "weighted_score": 60,
+      "net_score": 100,
+      "weighted_score": 100,
       "name": "Carnival Festivale",
       "brand": "carnival",
-      "standout": true,
+      "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4kpaulyj225",
+          "id": "bluesky:3n4plg6cqth2e",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-          "author": "@cruiserhacks.com",
-          "posted_at": "2026-12-13T15:08:53.356Z",
-          "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
+          "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4plg6cqth2e",
+          "author": "@shipbot.bsky.social",
+          "posted_at": "2026-12-15T13:43:34.208308Z",
+          "excerpt": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany Marine Insight · 15 Dec 2026 #Shipbuilding #ShippingIndustry",
           "sentiment": "positive",
-          "sentiment_reason": "Carnival Festivale leaves building hall",
+          "sentiment_reason": "Carnival Festivale floats out",
           "rated_by": "model",
           "brands": [
             "carnival"
@@ -1596,124 +1039,8 @@
           "ships": [
             "Carnival Festivale"
           ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
-        },
-        {
-          "id": "bluesky:3n4n52xppas2y",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-14T14:21:27.159Z",
-          "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cruise Hive news video roundup",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Festivale",
-            "Norwegian Aqua"
-          ],
-          "destinations": [],
-          "topics": [
-            "Safety & incidents"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 0,
-      "neutral": 0,
-      "negative": 2,
-      "net_score": -100,
-      "weighted_score": -100,
-      "name": "Carnival Sunshine",
-      "brand": "carnival",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4gy7ah2cs2l",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4gy7ah2cs2l",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-12T03:38:23.392Z",
-          "excerpt": "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed. www.cruisehive.com/carnival-sun... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "Carnival Sunshine delayed by weather",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Sunshine"
-          ],
           "destinations": [],
           "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 50,
-      "weighted_score": 50,
-      "name": "Norwegian Aqua",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4kxzfr6rc24",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4kxzfr6rc24",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-13T17:45:46.593Z",
-          "excerpt": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay. www.cruisehive.com/norwegian-aq... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "positive",
-          "sentiment_reason": "Norwegian Aqua rescues stranded boater",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Aqua"
-          ],
-          "destinations": [
-            "Private islands"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4n52xppas2y",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-14T14:21:27.159Z",
-          "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cruise Hive news video roundup",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Festivale",
-            "Norwegian Aqua"
-          ],
-          "destinations": [],
-          "topics": [
-            "Safety & incidents"
-          ]
         }
       ]
     },
@@ -1724,151 +1051,19 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Norwegian Bliss",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4g5paoezc2a",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4g5paoezc2a",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-11T19:44:09.474Z",
-          "excerpt": "Norwegian Bliss Heads to Asia-Pacific as NCL Opens Winter 2028-29 Cruises. www.cruisehive.com/norwegian-bl... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "positive",
-          "sentiment_reason": "Norwegian Bliss heads to Asia-Pacific",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Bliss"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Disney Magic",
-      "brand": "disney",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4fqt4htdk24",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4fqt4htdk24",
-          "author": "@thedclblog.bsky.social",
-          "posted_at": "2026-12-11T15:53:40.638Z",
-          "excerpt": "Trip Log Day 1: 14-Night Panama Canal Cruise on Disney Magic – San Diego, California – November 6, 2026 disneycruiselineblog.com/2026/12/trip...",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney Magic Panama Canal trip log",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [
-            "Disney Magic"
-          ],
-          "destinations": [
-            "Panama Canal"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Disney Wish",
-      "brand": "disney",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4humplnun2j",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n4humplnun2j",
-          "author": "@visiteenfamille.fr",
-          "posted_at": "2026-12-12T12:06:59.801Z",
-          "excerpt": "Disney Cruise Line ramène le Disney Wish à New York en 2027-2028 visiteenfamille.fr/18831-disney...",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney Wish returns to New York",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [
-            "Disney Wish"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Grandeur of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4mvjyc3as2u",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvjyc3as2u",
-          "author": "@thetraveler.org",
-          "posted_at": "2026-12-14T12:06:41.143Z",
-          "excerpt": "Royal Caribbean is redeploying Grandeur of the Seas to seven-night Southern Caribbean cruises from Colon. www.thetraveler.org/grandeur-of-...",
-          "sentiment": "neutral",
-          "sentiment_reason": "Grandeur redeployed to Colon",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Grandeur of the Seas"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
       "name": "Icon of the Seas",
       "brand": "rci",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4hqs2d2ts2c",
+          "id": "bluesky:3n4pazxoqki2s",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/thenurseisin.bsky.social/post/3n4hqs2d2ts2c",
-          "author": "@thenurseisin.bsky.social",
-          "posted_at": "2026-12-12T10:58:24.282Z",
-          "excerpt": "Post cruise depression is so real. What a lovely week we’ve had aboard the Icon of the Seas. The countdown begins now for next year aboard the Hero of the Seas…",
+          "url": "https://bsky.app/profile/rainmaker1973-m.bsky.social/post/3n4pazxoqki2s",
+          "author": "@rainmaker1973-m.bsky.social",
+          "posted_at": "2026-12-15T10:37:47.906Z",
+          "excerpt": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami. [📹 cruiseshipsailings] Original post",
           "sentiment": "positive",
-          "sentiment_reason": "lovely week aboard Icon of the Seas",
+          "sentiment_reason": "Icon of the Seas enters Miami",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -1876,7 +1071,9 @@
           "ships": [
             "Icon of the Seas"
           ],
-          "destinations": [],
+          "destinations": [
+            "Florida homeports"
+          ],
           "topics": []
         }
       ]
@@ -1888,28 +1085,66 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Jewel of the Seas",
-      "brand": "rci",
+      "name": "Carnival Luminosa",
+      "brand": "carnival",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4kloxxp222d",
+          "id": "bluesky:3n4ntw5aiok2a",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n4kloxxp222d",
-          "author": "@getwanderlost.bsky.social",
-          "posted_at": "2026-12-13T14:05:11.679Z",
-          "excerpt": "If you’re sailing on Jewel of the Seas soon or considering booking this smaller Royal Caribbean ship and are wondering what the food situation is like on board…",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4ntw5aiok2a",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-14T21:10:21.242Z",
+          "excerpt": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock. www.cruisehive.com/carnival-lum... #cruise #cruises #cruisenews #travelnews",
           "sentiment": "positive",
-          "sentiment_reason": "Jewel of the Seas guide",
+          "sentiment_reason": "Luminosa back in Brisbane after drydock",
           "rated_by": "model",
           "brands": [
-            "rci"
+            "carnival"
           ],
           "ships": [
-            "Jewel of the Seas"
+            "Carnival Luminosa"
           ],
           "destinations": [
-            "Caribbean"
+            "Australia & New Zealand",
+            "Asia"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Diamond Princess",
+      "brand": "princess",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4pk4hcyoo2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+          "author": "@cruiseable.bsky.social",
+          "posted_at": "2026-12-15T13:20:15.101076Z",
+          "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+          "sentiment": "positive",
+          "sentiment_reason": "Sapphire Princess's first Tokyo call",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Sapphire Princess",
+            "Diamond Princess"
+          ],
+          "destinations": [
+            "Asia"
           ],
           "topics": []
         }
@@ -1922,27 +1157,220 @@
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "MSC Seashore",
-      "brand": "msc",
+      "name": "Disney Treasure",
+      "brand": "disney",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4j4l6hhzudp",
+          "id": "bluesky:3n4nlso7d4c2f",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4j4l6hhzudp",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-13T00:02:01.007Z",
-          "excerpt": "Our MSC Seashore boarding day and interior Bella stateroom tour. 🛳️ Would you book this cabin? youtu.be/sXP_PrwxQ8k",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4nlso7d4c2f",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-14T18:45:14.875Z",
+          "excerpt": "$21,804.82: what our Disney Treasure cruise cost for 5 people, 3 generations and 2 cabins, door to door. Every receipt is in a free starter pack, plus our 100-…",
           "sentiment": "neutral",
-          "sentiment_reason": "MSC Seashore cabin tour",
+          "sentiment_reason": "itemized cost of a Disney Treasure trip",
           "rated_by": "model",
           "brands": [
-            "msc"
+            "disney"
           ],
           "ships": [
-            "MSC Seashore"
+            "Disney Treasure"
           ],
           "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Norwegian Bliss",
+      "brand": "ncl",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4nm5x55yj2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/theage.nzcow.com/post/3n4nm5x55yj2y",
+          "author": "@theage.nzcow.com",
+          "posted_at": "2026-12-14T18:51:33.307508+00:00",
+          "excerpt": "📢 Cabin capacity in Australia has plummeted by 30 per cent in recent years, but the arrival of the 4010-passenger Norwegian Bliss will buck the trend.",
+          "sentiment": "positive",
+          "sentiment_reason": "Norwegian Bliss boosts Australia capacity",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Bliss"
+          ],
+          "destinations": [
+            "Australia & New Zealand"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Sapphire Princess",
+      "brand": "princess",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4pk4hcyoo2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+          "author": "@cruiseable.bsky.social",
+          "posted_at": "2026-12-15T13:20:15.101076Z",
+          "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+          "sentiment": "positive",
+          "sentiment_reason": "Sapphire Princess's first Tokyo call",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Sapphire Princess",
+            "Diamond Princess"
+          ],
+          "destinations": [
+            "Asia"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 7,
+      "positive": 3,
+      "neutral": 3,
+      "negative": 1,
+      "net_score": 29,
+      "weighted_score": 29,
+      "name": "Caribbean",
+      "standout": true,
+      "samples": [
+        {
+          "id": "bluesky:3n4obnyzl7s2e",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/carolhamilton79.bsky.social/post/3n4obnyzl7s2e",
+          "author": "@carolhamilton79.bsky.social",
+          "posted_at": "2026-12-15T01:16:20.772Z",
+          "excerpt": "Lady crying over not wanting to tip the porters on Royal Caribbean and expecting them to carry your bags for free? Girl, stop being stingy damn",
+          "sentiment": "negative",
+          "sentiment_reason": "guest refusing to tip porters",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4pk2rdnjc2b",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4pk2rdnjc2b",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-15T13:19:18.594Z",
+          "excerpt": "Nine by 2032: Royal Caribbean Group has ordered two more giant ships like Icon of the Seas, due in 2031 and 2032. Three sail today. You can't book the new ones…",
+          "sentiment": "positive",
+          "sentiment_reason": "Royal Caribbean orders two more Icon ships",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Icon of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Asia",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4pk4hcyoo2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+          "author": "@cruiseable.bsky.social",
+          "posted_at": "2026-12-15T13:20:15.101076Z",
+          "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+          "sentiment": "positive",
+          "sentiment_reason": "Sapphire Princess's first Tokyo call",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Sapphire Princess",
+            "Diamond Princess"
+          ],
+          "destinations": [
+            "Asia"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Australia & New Zealand",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4ntw5aiok2a",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4ntw5aiok2a",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-14T21:10:21.242Z",
+          "excerpt": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock. www.cruisehive.com/carnival-lum... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "positive",
+          "sentiment_reason": "Luminosa back in Brisbane after drydock",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Luminosa"
+          ],
+          "destinations": [
+            "Australia & New Zealand",
+            "Asia"
+          ],
           "topics": [
             "Cabins & ship condition"
           ]
@@ -1956,260 +1384,21 @@
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "Norwegian Jade",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4iy2k354s2h",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/ironspike.bsky.social/post/3n4iy2k354s2h",
-          "author": "@ironspike.bsky.social",
-          "posted_at": "2026-12-12T22:41:05.192Z",
-          "excerpt": "Norwegian Jade from Norwegian Cruise Lines, for the curious, BTW. This profile is a strict “no gate keeping” zone. :V",
-          "sentiment": "neutral",
-          "sentiment_reason": "mentions Norwegian Jade",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Jade"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Royal Princess",
-      "brand": "princess",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4l4nmngu52d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n4l4nmngu52d",
-          "author": "@otepotifacts.bsky.social",
-          "posted_at": "2026-12-13T19:08:39.003Z",
-          "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 14 Dec at 09:30, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Royal Princess arriving in Dunedin",
-          "rated_by": "model",
-          "brands": [
-            "princess"
-          ],
-          "ships": [
-            "Royal Princess"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Utopia of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4if43as5trs",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4if43as5trs",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-12T17:01:58.257Z",
-          "excerpt": "Boarding day on Utopia of the Seas: first meal, a pesky parrot and sail away. 🦜 youtu.be/TmVKsPvv4-o",
-          "sentiment": "positive",
-          "sentiment_reason": "boarding day on Utopia of the Seas",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Utopia of the Seas"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    }
-  ],
-  "destinations": [
-    {
-      "posts": 12,
-      "positive": 8,
-      "neutral": 3,
-      "negative": 1,
-      "net_score": 58,
-      "weighted_score": 58,
-      "name": "Caribbean",
-      "standout": true,
-      "samples": [
-        {
-          "id": "bluesky:3n4g26cxsh22c",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/kylenne.etheirys.social/post/3n4g26cxsh22c",
-          "author": "@kylenne.etheirys.social",
-          "posted_at": "2026-12-11T18:41:00.229Z",
-          "excerpt": "I need to provide some context for ppl not familiar with cruising. there is hardcore racism and classism in this community. Carnival and Royal Caribbean are th…",
-          "sentiment": "negative",
-          "sentiment_reason": "racism and classism in cruise discourse",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4kloxxp222d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n4kloxxp222d",
-          "author": "@getwanderlost.bsky.social",
-          "posted_at": "2026-12-13T14:05:11.679Z",
-          "excerpt": "If you’re sailing on Jewel of the Seas soon or considering booking this smaller Royal Caribbean ship and are wondering what the food situation is like on board…",
-          "sentiment": "positive",
-          "sentiment_reason": "Jewel of the Seas guide",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Jewel of the Seas"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 1,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Bahamas",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4mvc55jdc2u",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvc55jdc2u",
-          "author": "@thetraveler.org",
-          "posted_at": "2026-12-14T12:02:17.802Z",
-          "excerpt": "Carnival Sunshine was slowed by rough Atlantic seas returning to Norfolk, delaying boarding for its Bahamas sailing. www.thetraveler.org/carnival-sun...",
-          "sentiment": "negative",
-          "sentiment_reason": "Carnival Sunshine slowed by rough seas",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Sunshine"
-          ],
-          "destinations": [
-            "Bahamas"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n4izn6vmo22a",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/trance.bsky.social/post/3n4izn6vmo22a",
-          "author": "@trance.bsky.social",
-          "posted_at": "2026-12-12T23:09:24.753Z",
-          "excerpt": "actually lovely. But when we disembarked in Nassau, we ran into people from other ships... terrible ships... Princess Cruise ships... And heard tale of the coc…",
-          "sentiment": "positive",
-          "sentiment_reason": "lovely cruise, unlike other ships",
-          "rated_by": "model",
-          "brands": [
-            "princess"
-          ],
-          "ships": [],
-          "destinations": [
-            "Bahamas"
-          ],
-          "topics": [
-            "Food & dining"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Florida homeports",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4kpaulyj225",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-          "author": "@cruiserhacks.com",
-          "posted_at": "2026-12-13T15:08:53.356Z",
-          "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
-          "sentiment": "positive",
-          "sentiment_reason": "Carnival Festivale leaves building hall",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Festivale"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 0,
-      "negative": 1,
-      "net_score": -100,
-      "weighted_score": -100,
       "name": "Alaska",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4gcv5pys226",
+          "id": "bluesky:3n4nz4ghblc2d",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/adn.com/post/3n4gcv5pys226",
-          "author": "@adn.com",
-          "posted_at": "2026-12-11T21:16:56.416Z",
-          "excerpt": "Carnival Corp. has agreed to pay a $10.1 million settlement for nearly a decade’s worth of environmental violations across 88 of the company’s cruise ships, in…",
-          "sentiment": "negative",
-          "sentiment_reason": "Carnival settlement for environmental violations",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4nz4ghblc2d",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-14T22:43:20.937Z",
+          "excerpt": "Alaska on a Disney Cruise takes a little extra prep. Weather changes quickly, and excursions often mean snow, rain, or chilly breezes. New post: the gear we fo…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Alaska Disney cruise prep tips",
           "rated_by": "model",
           "brands": [
-            "carnival_corp"
+            "disney"
           ],
           "ships": [],
           "destinations": [
@@ -2226,130 +1415,25 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Asia",
+      "name": "Bahamas",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4hyoepnz62d",
+          "id": "bluesky:3n4niwl75pk25",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4hyoepnz62d",
-          "author": "@cruiseable.bsky.social",
-          "posted_at": "2026-12-12T13:19:30.687193Z",
-          "excerpt": "Norwegian Bliss will sail in Australia and Asia for the first time in 2028-29 Norwegian Bliss will reach Sydney on November 9, 2028 after a 20-day voyage from…",
+          "url": "https://bsky.app/profile/fiirewalkwithme.bsky.social/post/3n4niwl75pk25",
+          "author": "@fiirewalkwithme.bsky.social",
+          "posted_at": "2026-12-14T17:53:44.714Z",
+          "excerpt": "We're on our first MSC cruise, but we're still in bed after noon. We'll be well rested for tomorrow's port day. We've gone to Nassau a couple times already. It…",
           "sentiment": "positive",
-          "sentiment_reason": "Norwegian Bliss to sail Australia and Asia",
+          "sentiment_reason": "relaxing on first MSC cruise",
           "rated_by": "model",
           "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Bliss"
-          ],
-          "destinations": [
-            "Hawaii",
-            "Australia & New Zealand",
-            "Asia"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Australia & New Zealand",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4hyoepnz62d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4hyoepnz62d",
-          "author": "@cruiseable.bsky.social",
-          "posted_at": "2026-12-12T13:19:30.687193Z",
-          "excerpt": "Norwegian Bliss will sail in Australia and Asia for the first time in 2028-29 Norwegian Bliss will reach Sydney on November 9, 2028 after a 20-day voyage from…",
-          "sentiment": "positive",
-          "sentiment_reason": "Norwegian Bliss to sail Australia and Asia",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Bliss"
-          ],
-          "destinations": [
-            "Hawaii",
-            "Australia & New Zealand",
-            "Asia"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Hawaii",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4hyoepnz62d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4hyoepnz62d",
-          "author": "@cruiseable.bsky.social",
-          "posted_at": "2026-12-12T13:19:30.687193Z",
-          "excerpt": "Norwegian Bliss will sail in Australia and Asia for the first time in 2028-29 Norwegian Bliss will reach Sydney on November 9, 2028 after a 20-day voyage from…",
-          "sentiment": "positive",
-          "sentiment_reason": "Norwegian Bliss to sail Australia and Asia",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Bliss"
-          ],
-          "destinations": [
-            "Hawaii",
-            "Australia & New Zealand",
-            "Asia"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Mexican Riviera",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4j2lydpic2f",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/gastlichu.com/post/3n4j2lydpic2f",
-          "author": "@gastlichu.com",
-          "posted_at": "2026-12-12T23:26:38.057Z",
-          "excerpt": "btw, if you ever want to try it again, the Disney cruise for two adults was actually super lovely! First night though, and the whole trip to Ensenada and back,…",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney cruise for two adults was lovely",
-          "rated_by": "model",
-          "brands": [
-            "disney"
+            "msc"
           ],
           "ships": [],
           "destinations": [
-            "Mexican Riviera"
+            "Bahamas"
           ],
           "topics": []
         }
@@ -2362,94 +1446,27 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Northern Europe",
+      "name": "Florida homeports",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n4kjd6hcak2r",
+          "id": "bluesky:3n4pazxoqki2s",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4kjd6hcak2r",
-          "author": "@cruiseable.bsky.social",
-          "posted_at": "2026-12-13T13:22:48.241481Z",
-          "excerpt": "Carnival Festivale floats out in Germany ahead of its May 2027 debut Carnival's fourth Excel-class ship left its building hall at Meyer Werft on December 12, 2…",
+          "url": "https://bsky.app/profile/rainmaker1973-m.bsky.social/post/3n4pazxoqki2s",
+          "author": "@rainmaker1973-m.bsky.social",
+          "posted_at": "2026-12-15T10:37:47.906Z",
+          "excerpt": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami. [📹 cruiseshipsailings] Original post",
           "sentiment": "positive",
-          "sentiment_reason": "Festivale floats out before May debut",
+          "sentiment_reason": "Icon of the Seas enters Miami",
           "rated_by": "model",
           "brands": [
-            "carnival"
+            "rci"
           ],
           "ships": [
-            "Carnival Festivale"
+            "Icon of the Seas"
           ],
           "destinations": [
-            "Northern Europe",
             "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Panama Canal",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4fqt4htdk24",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4fqt4htdk24",
-          "author": "@thedclblog.bsky.social",
-          "posted_at": "2026-12-11T15:53:40.638Z",
-          "excerpt": "Trip Log Day 1: 14-Night Panama Canal Cruise on Disney Magic – San Diego, California – November 6, 2026 disneycruiselineblog.com/2026/12/trip...",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney Magic Panama Canal trip log",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [
-            "Disney Magic"
-          ],
-          "destinations": [
-            "Panama Canal"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Private islands",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n4kxzfr6rc24",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4kxzfr6rc24",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-13T17:45:46.593Z",
-          "excerpt": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay. www.cruisehive.com/norwegian-aq... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "positive",
-          "sentiment_reason": "Norwegian Aqua rescues stranded boater",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Aqua"
-          ],
-          "destinations": [
-            "Private islands"
           ],
           "topics": []
         }
@@ -2460,184 +1477,85 @@
     {
       "posts": 1,
       "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "label": "Safety & incidents",
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "label": "Norovirus & illness",
       "highlight": true,
       "boost": 1.5,
       "rank": 1.5,
       "brands": [
-        "carnival",
-        "ncl"
+        "carnival"
       ],
       "samples": [
         {
-          "id": "bluesky:3n4n52xppas2y",
+          "id": "bluesky:3n4nigkojfk2g",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-14T14:21:27.159Z",
-          "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cruise Hive news video roundup",
+          "url": "https://bsky.app/profile/finnanhaddie.bsky.social/post/3n4nigkojfk2g",
+          "author": "@finnanhaddie.bsky.social",
+          "posted_at": "2026-12-14T17:44:47.303Z",
+          "excerpt": "New (to me) scam in my voicemail: to thank me for my recent Carnival cruise, they’re offering me & a pal a free cruise in 2027! No doubt this freebie will requ…",
+          "sentiment": "negative",
+          "sentiment_reason": "scam call using a Carnival cruise",
           "rated_by": "model",
           "brands": [
-            "carnival",
-            "ncl"
+            "carnival"
           ],
-          "ships": [
-            "Carnival Festivale",
-            "Norwegian Aqua"
-          ],
+          "ships": [],
           "destinations": [],
           "topics": [
-            "Safety & incidents"
+            "Norovirus & illness"
           ]
         }
       ]
     },
     {
-      "posts": 2,
-      "positive": 0,
-      "neutral": 2,
+      "posts": 4,
+      "positive": 3,
+      "neutral": 1,
       "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
+      "net_score": 75,
+      "weighted_score": 75,
       "label": "Cabins & ship condition",
       "highlight": false,
       "boost": 1.0,
-      "rank": 2.0,
+      "rank": 4.0,
       "brands": [
-        "msc",
-        "virgin"
+        "carnival",
+        "disney",
+        "ncl",
+        "rci"
       ],
       "samples": [
         {
-          "id": "bluesky:3n4kz3uvmzk2x",
+          "id": "bluesky:3n4nij2qfuk2w",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jodaman23.bsky.social/post/3n4kz3uvmzk2x",
-          "author": "@jodaman23.bsky.social",
-          "posted_at": "2026-12-13T18:05:03.314Z",
-          "excerpt": "Limited Time offer get a $350 Bar tab for a Sea Terrance(balcony) room aboard Virgin Voyages, ps no kids 🤩 Walian.us/halloween27",
-          "sentiment": "neutral",
-          "sentiment_reason": "Virgin bar tab promo",
+          "url": "https://bsky.app/profile/blogmickey.com/post/3n4nij2qfuk2w",
+          "author": "@blogmickey.com",
+          "posted_at": "2026-12-14T17:46:11.249Z",
+          "excerpt": "NEW: Disney Cruise Line has revealed more stateroom details, including the deck-by-deck stateroom themes! Here's everything we know so far 🔗 blogmickey.com/202…",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney reveals stateroom themes",
           "rated_by": "model",
           "brands": [
-            "virgin"
+            "disney"
           ],
           "ships": [],
           "destinations": [],
           "topics": [
             "Cabins & ship condition"
           ]
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "label": "Food & dining",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 2.0,
-      "brands": [
-        "disney",
-        "princess"
-      ],
-      "samples": [
+        },
         {
-          "id": "bluesky:3n4izn6vmo22a",
+          "id": "bluesky:3n4neeivlc22q",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/trance.bsky.social/post/3n4izn6vmo22a",
-          "author": "@trance.bsky.social",
-          "posted_at": "2026-12-12T23:09:24.753Z",
-          "excerpt": "actually lovely. But when we disembarked in Nassau, we ran into people from other ships... terrible ships... Princess Cruise ships... And heard tale of the coc…",
-          "sentiment": "positive",
-          "sentiment_reason": "lovely cruise, unlike other ships",
-          "rated_by": "model",
-          "brands": [
-            "princess"
-          ],
-          "ships": [],
-          "destinations": [
-            "Bahamas"
-          ],
-          "topics": [
-            "Food & dining"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "label": "New ships & launches",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 1.0,
-      "brands": [
-        "carnival"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n4kpaulyj225",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-          "author": "@cruiserhacks.com",
-          "posted_at": "2026-12-13T15:08:53.356Z",
-          "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
-          "sentiment": "positive",
-          "sentiment_reason": "Carnival Festivale leaves building hall",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Festivale"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "label": "Service & crew",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 1.0,
-      "brands": [
-        "rci"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n4mxkockks2s",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4mxkockks2s",
-          "author": "@cruiserhacks.com",
-          "posted_at": "2026-12-14T12:42:51.712Z",
-          "excerpt": "Did you know? A cruise ship has a long hallway only for crew. Royal Caribbean calls its main one I-95, like the US highway. Crew use it to move food, laundry a…",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4neeivlc22q",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-14T16:32:03.360Z",
+          "excerpt": "Royal Caribbean cabin sizes vary more than you might think www.royalcaribbeanblog.com/2026/12/14/r...",
           "sentiment": "neutral",
-          "sentiment_reason": "crew hallway trivia",
+          "sentiment_reason": "RC cabin size guide",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -2647,7 +1565,7 @@
             "Caribbean"
           ],
           "topics": [
-            "Service & crew"
+            "Cabins & ship condition"
           ]
         }
       ]
@@ -2655,86 +1573,14 @@
   ],
   "posts": [
     {
-      "id": "bluesky:3n4fp4wqlfk2i",
+      "id": "bluesky:3n4n7fqdsz22l",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/arcticgoddess.bsky.social/post/3n4fp4wqlfk2i",
-      "author": "@arcticgoddess.bsky.social",
-      "posted_at": "2026-12-11T15:23:22.693Z",
-      "excerpt": "Carnival Cruise Line projected to make $23 BILLION in 2026. Or $75 MILLION a day. This fine is like buying a $36 lobster salad on a $100k salary. A $36 lobster…",
-      "sentiment": "negative",
-      "sentiment_reason": "fine small next to Carnival revenue",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4fqpt62dc2g",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/derryderrydown.bsky.social/post/3n4fqpt62dc2g",
-      "author": "@derryderrydown.bsky.social",
-      "posted_at": "2026-12-11T15:51:50.212Z",
-      "excerpt": "It's not as nice as Anne's Carinthia, tragically. I'm really going to miss Anne when she leaves Cunard in a couple of years.",
+      "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4n7fqdsz22l",
+      "author": "@cruisespotlight.bsky.social",
+      "posted_at": "2026-12-14T15:03:16.012Z",
+      "excerpt": "We updated our chart with the news of more Icon Class ships from Royal Caribbean. It's amazing how both MSC and Royal Caribbean are able to churn out so many m…",
       "sentiment": "neutral",
-      "sentiment_reason": "will miss Queen Anne's Carinthia",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4fqt4htdk24",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4fqt4htdk24",
-      "author": "@thedclblog.bsky.social",
-      "posted_at": "2026-12-11T15:53:40.638Z",
-      "excerpt": "Trip Log Day 1: 14-Night Panama Canal Cruise on Disney Magic – San Diego, California – November 6, 2026 disneycruiselineblog.com/2026/12/trip...",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney Magic Panama Canal trip log",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [
-        "Disney Magic"
-      ],
-      "destinations": [
-        "Panama Canal"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4fyhy3hck2c",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/beauchamp45.bsky.social/post/3n4fyhy3hck2c",
-      "author": "@beauchamp45.bsky.social",
-      "posted_at": "2026-12-11T18:10:36.875Z",
-      "excerpt": "We didn’t until Cunard changed to Starlink",
-      "sentiment": "positive",
-      "sentiment_reason": "Cunard switched to Starlink",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4g26cxsh22c",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/kylenne.etheirys.social/post/3n4g26cxsh22c",
-      "author": "@kylenne.etheirys.social",
-      "posted_at": "2026-12-11T18:41:00.229Z",
-      "excerpt": "I need to provide some context for ppl not familiar with cruising. there is hardcore racism and classism in this community. Carnival and Royal Caribbean are th…",
-      "sentiment": "negative",
-      "sentiment_reason": "racism and classism in cruise discourse",
+      "sentiment_reason": "chart of Icon and MSC orders",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -2746,31 +1592,162 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n4g26cy6622c",
+      "id": "bluesky:3n4nbc2hqd22q",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/kylenne.etheirys.social/post/3n4g26cy6622c",
-      "author": "@kylenne.etheirys.social",
-      "posted_at": "2026-12-11T18:41:00.231Z",
-      "excerpt": "Any time there’s video online of a fight on a cruise ship 9 times out of 10 it’s a Carnival ship. Even though ppl get drunk and fight on Royal too (tho not to…",
-      "sentiment": "negative",
-      "sentiment_reason": "fight videos usually from Carnival ships",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4nbc2hqd22q",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-14T15:36:59.860Z",
+      "excerpt": "Celebrity River Cruises Unveils Onboard Experiences, Setting A New Standard For River Vacations 👇👇 cruise-news.net/celebrity-ri... Images: © 2026 Celebrity Cru…",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity River unveils onboard experiences",
       "rated_by": "model",
       "brands": [
-        "carnival"
+        "celebrity"
       ],
       "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n4g5paoezc2a",
+      "id": "bluesky:3n4neeivlc22q",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n4g5paoezc2a",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-11T19:44:09.474Z",
-      "excerpt": "Norwegian Bliss Heads to Asia-Pacific as NCL Opens Winter 2028-29 Cruises. www.cruisehive.com/norwegian-bl... #cruise #cruises #cruisenews #travelnews",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4neeivlc22q",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-14T16:32:03.360Z",
+      "excerpt": "Royal Caribbean cabin sizes vary more than you might think www.royalcaribbeanblog.com/2026/12/14/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "RC cabin size guide",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n4ngfcijsd23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/franzneumeier.bsky.social/post/3n4ngfcijsd23",
+      "author": "@franzneumeier.bsky.social",
+      "posted_at": "2026-12-14T17:08:17Z",
+      "excerpt": "Carnival Corp. hat in einem zivilrechtlichen Vergleich mit US-Behörden einer Strafzahlung von 10,1 Millionen Dollar für Umweltverstöße in amerikanischen Gewäss…",
+      "sentiment": "negative",
+      "sentiment_reason": "German coverage of Carnival penalty",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ngzdikhc2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/pixelkitties.bsky.social/post/3n4ngzdikhc2n",
+      "author": "@pixelkitties.bsky.social",
+      "posted_at": "2026-12-14T17:19:29.817Z",
+      "excerpt": "I have reoccurring nightmares where I'm on a Disney Cruise and every time I go to meet Minnie they tell me I'm banned and escort me out. Last night I had the d…",
+      "sentiment": "neutral",
+      "sentiment_reason": "joking nightmare about Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nigkojfk2g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/finnanhaddie.bsky.social/post/3n4nigkojfk2g",
+      "author": "@finnanhaddie.bsky.social",
+      "posted_at": "2026-12-14T17:44:47.303Z",
+      "excerpt": "New (to me) scam in my voicemail: to thank me for my recent Carnival cruise, they’re offering me & a pal a free cruise in 2027! No doubt this freebie will requ…",
+      "sentiment": "negative",
+      "sentiment_reason": "scam call using a Carnival cruise",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Norovirus & illness"
+      ]
+    },
+    {
+      "id": "bluesky:3n4nij2qfuk2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/blogmickey.com/post/3n4nij2qfuk2w",
+      "author": "@blogmickey.com",
+      "posted_at": "2026-12-14T17:46:11.249Z",
+      "excerpt": "NEW: Disney Cruise Line has revealed more stateroom details, including the deck-by-deck stateroom themes! Here's everything we know so far 🔗 blogmickey.com/202…",
       "sentiment": "positive",
-      "sentiment_reason": "Norwegian Bliss heads to Asia-Pacific",
+      "sentiment_reason": "Disney reveals stateroom themes",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n4niwl75pk25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/fiirewalkwithme.bsky.social/post/3n4niwl75pk25",
+      "author": "@fiirewalkwithme.bsky.social",
+      "posted_at": "2026-12-14T17:53:44.714Z",
+      "excerpt": "We're on our first MSC cruise, but we're still in bed after noon. We'll be well rested for tomorrow's port day. We've gone to Nassau a couple times already. It…",
+      "sentiment": "positive",
+      "sentiment_reason": "relaxing on first MSC cruise",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [
+        "Bahamas"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nlso7d4c2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4nlso7d4c2f",
+      "author": "@intenitineraries.bsky.social",
+      "posted_at": "2026-12-14T18:45:14.875Z",
+      "excerpt": "$21,804.82: what our Disney Treasure cruise cost for 5 people, 3 generations and 2 cabins, door to door. Every receipt is in a free starter pack, plus our 100-…",
+      "sentiment": "neutral",
+      "sentiment_reason": "itemized cost of a Disney Treasure trip",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Treasure"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nm5x55yj2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/theage.nzcow.com/post/3n4nm5x55yj2y",
+      "author": "@theage.nzcow.com",
+      "posted_at": "2026-12-14T18:51:33.307508+00:00",
+      "excerpt": "📢 Cabin capacity in Australia has plummeted by 30 per cent in recent years, but the arrival of the 4010-passenger Norwegian Bliss will buck the trend.",
+      "sentiment": "positive",
+      "sentiment_reason": "Norwegian Bliss boosts Australia capacity",
       "rated_by": "model",
       "brands": [
         "ncl"
@@ -2778,18 +1755,22 @@
       "ships": [
         "Norwegian Bliss"
       ],
-      "destinations": [],
-      "topics": []
+      "destinations": [
+        "Australia & New Zealand"
+      ],
+      "topics": [
+        "Cabins & ship condition"
+      ]
     },
     {
-      "id": "bluesky:3n4g7cyj3ac2x",
+      "id": "bluesky:3n4nm6u35oc2j",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4g7cyj3ac2x",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4nm6u35oc2j",
       "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-11T20:13:05.741Z",
-      "excerpt": "Royal Caribbean appears to be adding a smoke-free casino to an older cruise ship www.royalcaribbeanblog.com/2026/12/11/r...",
+      "posted_at": "2026-12-14T18:52:03.685Z",
+      "excerpt": "Royal Caribbean fans are already dreaming up destinations for its newest megaships www.royalcaribbeanblog.com/2026/12/14/w...",
       "sentiment": "positive",
-      "sentiment_reason": "smoke-free casino on an older ship",
+      "sentiment_reason": "fans dream up destinations for new ships",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -2801,17 +1782,130 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n4gcv5pys226",
+      "id": "bluesky:3n4nnikbkes2t",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/adn.com/post/3n4gcv5pys226",
-      "author": "@adn.com",
-      "posted_at": "2026-12-11T21:16:56.416Z",
-      "excerpt": "Carnival Corp. has agreed to pay a $10.1 million settlement for nearly a decade’s worth of environmental violations across 88 of the company’s cruise ships, in…",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4nnikbkes2t",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-14T19:15:22.695Z",
+      "excerpt": "First Cruise Director and Senior Officers Revealed for Carnival Festivale. www.cruisehive.com/first-cruise... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "Festivale officers named",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Festivale"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nruaindr2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n4nruaindr2y",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-14T20:33:29.898606Z",
+      "excerpt": "Norwegian Cruise Line ($NCLH) Stock Falls 3.9% as Traders Pile In: What the Chart Shows Norwegian Cruise Line is down 3.9% at $18.34; +2.4% over five sessions.…",
       "sentiment": "negative",
-      "sentiment_reason": "Carnival settlement for environmental violations",
+      "sentiment_reason": "NCLH fell 3.9%",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ntw5aiok2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4ntw5aiok2a",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-14T21:10:21.242Z",
+      "excerpt": "Carnival Luminosa Back in Brisbane After 18-Day Singapore Dry Dock. www.cruisehive.com/carnival-lum... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "Luminosa back in Brisbane after drydock",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Luminosa"
+      ],
+      "destinations": [
+        "Australia & New Zealand",
+        "Asia"
+      ],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n4nu4rr2ts26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4nu4rr2ts26",
+      "author": "@portcruisecontrol.bsky.social",
+      "posted_at": "2026-12-14T21:14:04.074Z",
+      "excerpt": "SEN. TALBOT ROSS & REP. RIELLY ISSUE JOINT STATEMENT REGARDING CARNIVAL CORPORATION’S SETTLEMENT OVER POLLUTION VIOLATIONS | Maine “We have worked together to…",
+      "sentiment": "negative",
+      "sentiment_reason": "Maine lawmakers push cleaner fuel after settlement",
       "rated_by": "model",
       "brands": [
         "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nx7osgqs25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4nx7osgqs25",
+      "author": "@lgbtqiatravel.bsky.social",
+      "posted_at": "2026-12-14T22:09:22.871Z",
+      "excerpt": "33 Reasons and a beach is one! Book your next Virgin Voyages cruise with us, and we'll tack on advisor perks. Connect w/Me: www.travelleaders.com/agent/379960.…",
+      "sentiment": "positive",
+      "sentiment_reason": "Virgin Voyages promo",
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nywz7mc225",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4nywz7mc225",
+      "author": "@shipbot.bsky.social",
+      "posted_at": "2026-12-14T22:40:18.565852Z",
+      "excerpt": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships Maritime Executive · 14 Dec 2026 #CaribbeanSea #AtlanticOcean #Shipbuilding #ShippingIndust…",
+      "sentiment": "positive",
+      "sentiment_reason": "RC orders two more Icon Class ships",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4nz4ghblc2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4nz4ghblc2d",
+      "author": "@intenitineraries.bsky.social",
+      "posted_at": "2026-12-14T22:43:20.937Z",
+      "excerpt": "Alaska on a Disney Cruise takes a little extra prep. Weather changes quickly, and excursions often mean snow, rain, or chilly breezes. New post: the gear we fo…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Alaska Disney cruise prep tips",
+      "rated_by": "model",
+      "brands": [
+        "disney"
       ],
       "ships": [],
       "destinations": [
@@ -2820,86 +1914,50 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n4gm46brlegg",
+      "id": "bluesky:3n4obnyzl7s2e",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/vacationtravels.bsky.social/post/3n4gm46brlegg",
-      "author": "@vacationtravels.bsky.social",
-      "posted_at": "2026-12-12T00:01:59.997Z",
-      "excerpt": "🍽️ On a Disney Cruise, your serving team rotates WITH you to each themed restaurant. They learn your names and your kids' favorites 🤩 Food, theming, or no dish…",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney serving team rotates with you",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Food & dining"
-      ]
-    },
-    {
-      "id": "bluesky:3n4gq77gg3d26",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/gazewire.com/post/3n4gq77gg3d26",
-      "author": "@gazewire.com",
-      "posted_at": "2026-12-12T01:15:10Z",
-      "excerpt": "Viking Holdings rose 3.2% in morning trading as US equities stabilised after Thursday's sharp decline, with falling crude prices and a modest analyst target in…",
-      "sentiment": "positive",
-      "sentiment_reason": "Viking shares rose 3.2%",
-      "rated_by": "model",
-      "brands": [
-        "viking"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4grvfuu3s27",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/stufalk.bsky.social/post/3n4grvfuu3s27",
-      "author": "@stufalk.bsky.social",
-      "posted_at": "2026-12-12T01:45:31.091Z",
-      "excerpt": "Carnival Corporation, the world’s largest cruise operator, has agreed to pay a $10.1 million penalty after committing thousands of Clean Water Act violations o…",
+      "url": "https://bsky.app/profile/carolhamilton79.bsky.social/post/3n4obnyzl7s2e",
+      "author": "@carolhamilton79.bsky.social",
+      "posted_at": "2026-12-15T01:16:20.772Z",
+      "excerpt": "Lady crying over not wanting to tip the porters on Royal Caribbean and expecting them to carry your bags for free? Girl, stop being stingy damn",
       "sentiment": "negative",
-      "sentiment_reason": "Carnival pays $10.1M penalty",
+      "sentiment_reason": "guest refusing to tip porters",
       "rated_by": "model",
       "brands": [
-        "carnival_corp"
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4obufkcuc2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/carolhamilton79.bsky.social/post/3n4obufkcuc2e",
+      "author": "@carolhamilton79.bsky.social",
+      "posted_at": "2026-12-15T01:19:55.229Z",
+      "excerpt": "I loved Norwegian and Four Seasons at Sea. My goal is the Seabourn",
+      "sentiment": "positive",
+      "sentiment_reason": "loved Norwegian, aims for Seabourn",
+      "rated_by": "model",
+      "brands": [
+        "seabourn"
       ],
       "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n4gy7ah2cs2l",
+      "id": "bluesky:3n4pazxoqki2s",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n4gy7ah2cs2l",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-12T03:38:23.392Z",
-      "excerpt": "Carnival Sunshine Slows for Rough Weather, Next Embarkation Delayed. www.cruisehive.com/carnival-sun... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "negative",
-      "sentiment_reason": "Carnival Sunshine delayed by weather",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Sunshine"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4hqs2d2ts2c",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thenurseisin.bsky.social/post/3n4hqs2d2ts2c",
-      "author": "@thenurseisin.bsky.social",
-      "posted_at": "2026-12-12T10:58:24.282Z",
-      "excerpt": "Post cruise depression is so real. What a lovely week we’ve had aboard the Icon of the Seas. The countdown begins now for next year aboard the Hero of the Seas…",
+      "url": "https://bsky.app/profile/rainmaker1973-m.bsky.social/post/3n4pazxoqki2s",
+      "author": "@rainmaker1973-m.bsky.social",
+      "posted_at": "2026-12-15T10:37:47.906Z",
+      "excerpt": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami. [📹 cruiseshipsailings] Original post",
       "sentiment": "positive",
-      "sentiment_reason": "lovely week aboard Icon of the Seas",
+      "sentiment_reason": "Icon of the Seas enters Miami",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -2907,60 +1965,80 @@
       "ships": [
         "Icon of the Seas"
       ],
+      "destinations": [
+        "Florida homeports"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4pg4xcwzs2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/orlandosentinel.com/post/3n4pg4xcwzs2a",
+      "author": "@orlandosentinel.com",
+      "posted_at": "2026-12-15T12:08:57.003Z",
+      "excerpt": "Carnival Cruise Line’s newest ship is one step closer to completion after touching water for the first time on Saturday. www.orlandosentinel.com/2026/12/15/p...",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival's newest ship touches water",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n4humplnun2j",
+      "id": "bluesky:3n4pk2rdnjc2b",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n4humplnun2j",
-      "author": "@visiteenfamille.fr",
-      "posted_at": "2026-12-12T12:06:59.801Z",
-      "excerpt": "Disney Cruise Line ramène le Disney Wish à New York en 2027-2028 visiteenfamille.fr/18831-disney...",
+      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4pk2rdnjc2b",
+      "author": "@cruiserhacks.com",
+      "posted_at": "2026-12-15T13:19:18.594Z",
+      "excerpt": "Nine by 2032: Royal Caribbean Group has ordered two more giant ships like Icon of the Seas, due in 2031 and 2032. Three sail today. You can't book the new ones…",
       "sentiment": "positive",
-      "sentiment_reason": "Disney Wish returns to New York",
+      "sentiment_reason": "Royal Caribbean orders two more Icon ships",
       "rated_by": "model",
       "brands": [
-        "disney"
+        "rci"
       ],
       "ships": [
-        "Disney Wish"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4hyoepnz62d",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4hyoepnz62d",
-      "author": "@cruiseable.bsky.social",
-      "posted_at": "2026-12-12T13:19:30.687193Z",
-      "excerpt": "Norwegian Bliss will sail in Australia and Asia for the first time in 2028-29 Norwegian Bliss will reach Sydney on November 9, 2028 after a 20-day voyage from…",
-      "sentiment": "positive",
-      "sentiment_reason": "Norwegian Bliss to sail Australia and Asia",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [
-        "Norwegian Bliss"
+        "Icon of the Seas"
       ],
       "destinations": [
-        "Hawaii",
-        "Australia & New Zealand",
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4pk4hcyoo2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4pk4hcyoo2u",
+      "author": "@cruiseable.bsky.social",
+      "posted_at": "2026-12-15T13:20:15.101076Z",
+      "excerpt": "Sapphire Princess makes its first call at Tokyo's Odaiba cruise terminal Sapphire Princess has called at Tokyo International Cruise Terminal for the first time…",
+      "sentiment": "positive",
+      "sentiment_reason": "Sapphire Princess's first Tokyo call",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Sapphire Princess",
+        "Diamond Princess"
+      ],
+      "destinations": [
         "Asia"
       ],
       "topics": []
     },
     {
-      "id": "bluesky:3n4i4rwxar22a",
+      "id": "bluesky:3n4pk4ynmxc2j",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4i4rwxar22a",
-      "author": "@cruise-news.bsky.social",
-      "posted_at": "2026-12-12T14:33:05.675Z",
-      "excerpt": "Carnival Cruise Line Brings Back FunPacks By Popular Demand 👇👇 cruise-news.net/carnival-cru... Image: © 2026 Carnival Corporation All rights reserved.",
+      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4pk4ynmxc2j",
+      "author": "@cruiserhacks.com",
+      "posted_at": "2026-12-15T13:20:33.370Z",
+      "excerpt": "Did you know? Cruise ship cooks weigh food and follow portion guides so less is thrown away. Carnival Corporation, owner of Carnival Cruise Line, says it has c…",
       "sentiment": "positive",
-      "sentiment_reason": "Carnival brings back FunPacks",
+      "sentiment_reason": "Carnival Corp kitchens reduce food waste",
       "rated_by": "model",
       "brands": [
         "carnival_corp",
@@ -2971,705 +2049,41 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n4i6fgyikk2b",
+      "id": "bluesky:3n4plg6cqth2e",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4i6fgyikk2b",
-      "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-12T15:01:53.770Z",
-      "excerpt": "A peek inside Royal Caribbean's kitchen revealed things most cruise passengers never realize www.royalcaribbeanblog.com/2026/12/12/r...",
-      "sentiment": "positive",
-      "sentiment_reason": "inside Royal Caribbean's kitchen",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4if43as5trs",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4if43as5trs",
-      "author": "@cruiseandthemepark.bsky.social",
-      "posted_at": "2026-12-12T17:01:58.257Z",
-      "excerpt": "Boarding day on Utopia of the Seas: first meal, a pesky parrot and sail away. 🦜 youtu.be/TmVKsPvv4-o",
-      "sentiment": "positive",
-      "sentiment_reason": "boarding day on Utopia of the Seas",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [
-        "Utopia of the Seas"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4ik3a6blc2h",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/themousierge.bsky.social/post/3n4ik3a6blc2h",
-      "author": "@themousierge.bsky.social",
-      "posted_at": "2026-12-12T18:30:55.965Z",
-      "excerpt": "Disney Parks & Cruise News for the Week Ending December 12 2026 bit.ly/WPCNDec12 🎄How to Watch the Disney Parks Magical Christmas Day Parade! 🟩Dr. Doom Arrives…",
-      "sentiment": "neutral",
-      "sentiment_reason": "weekly Disney news",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4inogeojk22",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/shultzman.com/post/3n4inogeojk22",
-      "author": "@shultzman.com",
-      "posted_at": "2026-12-12T19:35:21.237Z",
-      "excerpt": "I was monogamous to Holland America. So glad that @jococruise.bsky.social -ing keeps it “in the family”. Wait. That REALLY doesn’t sound right! 🤣",
-      "sentiment": "positive",
-      "sentiment_reason": "loyal to Holland America",
-      "rated_by": "model",
-      "brands": [
-        "hal"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4iy2k354s2h",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/ironspike.bsky.social/post/3n4iy2k354s2h",
-      "author": "@ironspike.bsky.social",
-      "posted_at": "2026-12-12T22:41:05.192Z",
-      "excerpt": "Norwegian Jade from Norwegian Cruise Lines, for the curious, BTW. This profile is a strict “no gate keeping” zone. :V",
-      "sentiment": "neutral",
-      "sentiment_reason": "mentions Norwegian Jade",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [
-        "Norwegian Jade"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4izn6vmo22a",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/trance.bsky.social/post/3n4izn6vmo22a",
-      "author": "@trance.bsky.social",
-      "posted_at": "2026-12-12T23:09:24.753Z",
-      "excerpt": "actually lovely. But when we disembarked in Nassau, we ran into people from other ships... terrible ships... Princess Cruise ships... And heard tale of the coc…",
-      "sentiment": "positive",
-      "sentiment_reason": "lovely cruise, unlike other ships",
-      "rated_by": "model",
-      "brands": [
-        "princess"
-      ],
-      "ships": [],
-      "destinations": [
-        "Bahamas"
-      ],
-      "topics": [
-        "Food & dining"
-      ]
-    },
-    {
-      "id": "bluesky:3n4j2lydpic2f",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/gastlichu.com/post/3n4j2lydpic2f",
-      "author": "@gastlichu.com",
-      "posted_at": "2026-12-12T23:26:38.057Z",
-      "excerpt": "btw, if you ever want to try it again, the Disney cruise for two adults was actually super lovely! First night though, and the whole trip to Ensenada and back,…",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney cruise for two adults was lovely",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [
-        "Mexican Riviera"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4j4l6hhzudp",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4j4l6hhzudp",
-      "author": "@cruiseandthemepark.bsky.social",
-      "posted_at": "2026-12-13T00:02:01.007Z",
-      "excerpt": "Our MSC Seashore boarding day and interior Bella stateroom tour. 🛳️ Would you book this cabin? youtu.be/sXP_PrwxQ8k",
-      "sentiment": "neutral",
-      "sentiment_reason": "MSC Seashore cabin tour",
-      "rated_by": "model",
-      "brands": [
-        "msc"
-      ],
-      "ships": [
-        "MSC Seashore"
-      ],
-      "destinations": [],
-      "topics": [
-        "Cabins & ship condition"
-      ]
-    },
-    {
-      "id": "bluesky:3n4jawrrvw22r",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n4jawrrvw22r",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-13T01:20:02.737Z",
-      "excerpt": "Carnival Festivale Floats Out Without Its Whale Tail Funnel. www.cruisehive.com/carnival-fes... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "neutral",
-      "sentiment_reason": "Festivale floats out without funnel",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Festivale"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4jbucnxms2z",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thejoydoctor.bsky.social/post/3n4jbucnxms2z",
-      "author": "@thejoydoctor.bsky.social",
-      "posted_at": "2026-12-13T01:36:33.506Z",
-      "excerpt": "33 Reasons and a beach is one! #VirginVoyages #Cruise",
-      "sentiment": "positive",
-      "sentiment_reason": "33 reasons to love Virgin Voyages",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4jbyh2nmt2s",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/pillarnews.bsky.social/post/3n4jbyh2nmt2s",
-      "author": "@pillarnews.bsky.social",
-      "posted_at": "2026-12-13T01:38:51.473Z",
-      "excerpt": "Eighty eight ships polluted oceans for a decade before a settlement. Cruise giant Carnival Corporation agreed to pay a 10.1 million dollar civil settlement to…",
-      "sentiment": "negative",
-      "sentiment_reason": "88 Carnival ships polluted for a decade",
-      "rated_by": "model",
-      "brands": [
-        "carnival_corp"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4jtmq6puboe",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/heyday.news/post/3n4jtmq6puboe",
-      "author": "@heyday.news",
-      "posted_at": "2026-12-13T06:54:26.511499+00:00",
-      "excerpt": "Tugboats pulled the 344-meter Carnival Festivale out of Meyer Werft’s covered dock in Papenburg, Germany. It was the dock’s first cruise ship to come out in 49…",
-      "sentiment": "positive",
-      "sentiment_reason": "Carnival Festivale floated out",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Festivale"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kaiuu2a224",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4kaiuu2a224",
-      "author": "@cruise-news.bsky.social",
-      "posted_at": "2026-12-13T10:44:55.919Z",
-      "excerpt": "MSC Cruises Opens Sales For Winter 2028/29 Caribbean Season With More Than 200 Sailings On Offer 👇👇 cruise-news.net/msc-cruises-... Images: © 2026 MSC Cruises…",
-      "sentiment": "positive",
-      "sentiment_reason": "MSC opens 2028/29 Caribbean sales",
-      "rated_by": "model",
-      "brands": [
-        "msc"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kdf2rf3224",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/portcruisecontrol.bsky.social/post/3n4kdf2rf3224",
-      "author": "@portcruisecontrol.bsky.social",
-      "posted_at": "2026-12-13T11:36:29.140Z",
-      "excerpt": "U.S. Attorney Aaron Reitz for the Southern District of Texas said that Carnival Corporation and its subsidiaries deliberately created an “environmental mess” b…",
-      "sentiment": "negative",
-      "sentiment_reason": "US attorney on Carnival violations",
-      "rated_by": "model",
-      "brands": [
-        "carnival_corp"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kjd6hcak2r",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseable.bsky.social/post/3n4kjd6hcak2r",
-      "author": "@cruiseable.bsky.social",
-      "posted_at": "2026-12-13T13:22:48.241481Z",
-      "excerpt": "Carnival Festivale floats out in Germany ahead of its May 2027 debut Carnival's fourth Excel-class ship left its building hall at Meyer Werft on December 12, 2…",
-      "sentiment": "positive",
-      "sentiment_reason": "Festivale floats out before May debut",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Festivale"
-      ],
-      "destinations": [
-        "Northern Europe",
-        "Florida homeports"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kloxxp222d",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n4kloxxp222d",
-      "author": "@getwanderlost.bsky.social",
-      "posted_at": "2026-12-13T14:05:11.679Z",
-      "excerpt": "If you’re sailing on Jewel of the Seas soon or considering booking this smaller Royal Caribbean ship and are wondering what the food situation is like on board…",
-      "sentiment": "positive",
-      "sentiment_reason": "Jewel of the Seas guide",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [
-        "Jewel of the Seas"
-      ],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kpaulyj225",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4kpaulyj225",
-      "author": "@cruiserhacks.com",
-      "posted_at": "2026-12-13T15:08:53.356Z",
-      "excerpt": "Carnival's next new ship, Carnival Festivale, left her building hall in Germany on Dec. 12. Her first cruise from Port Canaveral, Florida, is May 19, 2027. cru…",
-      "sentiment": "positive",
-      "sentiment_reason": "Carnival Festivale leaves building hall",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Festivale"
-      ],
-      "destinations": [
-        "Florida homeports"
-      ],
-      "topics": [
-        "New ships & launches"
-      ]
-    },
-    {
-      "id": "bluesky:3n4kqdx2wr22m",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/little-bi-guy.bsky.social/post/3n4kqdx2wr22m",
-      "author": "@little-bi-guy.bsky.social",
-      "posted_at": "2026-12-13T15:28:30.347Z",
-      "excerpt": "Second only to a Disney cruise in terms of nightmare.",
-      "sentiment": "negative",
-      "sentiment_reason": "Disney cruise called a nightmare",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kqegoj3k2k",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4kqegoj3k2k",
-      "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-13T15:28:46.717Z",
-      "excerpt": "There was so much Royal Caribbean news this week! www.royalcaribbeanblog.com/2026/12/13/r...",
-      "sentiment": "neutral",
-      "sentiment_reason": "Royal Caribbean weekly news",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kxzfr6rc24",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n4kxzfr6rc24",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-13T17:45:46.593Z",
-      "excerpt": "Norwegian Aqua Rescues Stranded Boater Near Great Stirrup Cay. www.cruisehive.com/norwegian-aq... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "positive",
-      "sentiment_reason": "Norwegian Aqua rescues stranded boater",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [
-        "Norwegian Aqua"
-      ],
-      "destinations": [
-        "Private islands"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4kz3uvmzk2x",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/jodaman23.bsky.social/post/3n4kz3uvmzk2x",
-      "author": "@jodaman23.bsky.social",
-      "posted_at": "2026-12-13T18:05:03.314Z",
-      "excerpt": "Limited Time offer get a $350 Bar tab for a Sea Terrance(balcony) room aboard Virgin Voyages, ps no kids 🤩 Walian.us/halloween27",
-      "sentiment": "neutral",
-      "sentiment_reason": "Virgin bar tab promo",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Cabins & ship condition"
-      ]
-    },
-    {
-      "id": "bluesky:3n4l4nmngu52d",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n4l4nmngu52d",
-      "author": "@otepotifacts.bsky.social",
-      "posted_at": "2026-12-13T19:08:39.003Z",
-      "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 14 Dec at 09:30, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Royal Princess arriving in Dunedin",
-      "rated_by": "model",
-      "brands": [
-        "princess"
-      ],
-      "ships": [
-        "Royal Princess"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4lfe6ddxk2l",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/mithradatesvi.bsky.social/post/3n4lfe6ddxk2l",
-      "author": "@mithradatesvi.bsky.social",
-      "posted_at": "2026-12-13T21:44:26.538Z",
-      "excerpt": "We are doing a Disney Cruise for Little Bit’s 5th birthday. The instant she saw Minnie she broke containment and ran past the handlers to hug her. I don’t want…",
-      "sentiment": "positive",
-      "sentiment_reason": "daughter thrilled meeting Minnie",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4lfpqy5uc2c",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiselaw.bsky.social/post/3n4lfpqy5uc2c",
-      "author": "@cruiselaw.bsky.social",
-      "posted_at": "2026-12-13T21:50:55.197Z",
-      "excerpt": "Previously the agency also stopped asking #cruise ships owned by Carnival Corp. for information related to open loop scrubbers which convert air pollution into…",
-      "sentiment": "negative",
-      "sentiment_reason": "agency eased scrubber oversight of Carnival",
-      "rated_by": "model",
-      "brands": [
-        "carnival_corp"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4liclq5zk2i",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/londonfog.swifties.social/post/3n4liclq5zk2i",
-      "author": "@londonfog.swifties.social",
-      "posted_at": "2026-12-13T22:37:14.710Z",
-      "excerpt": "I’m going on a Disney Cruise for my birthday!!! My friends and I got a really great deal and I’m so excited 😍🤩🥳 I’ve never been on any cruise before, let alone…",
-      "sentiment": "positive",
-      "sentiment_reason": "excited for birthday Disney cruise",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4lqmbhglc2k",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/schmutzie.bsky.social/post/3n4lqmbhglc2k",
-      "author": "@schmutzie.bsky.social",
-      "posted_at": "2026-12-14T01:05:49.418Z",
-      "excerpt": "Yeah. Cunard Lines runs from New York to various ports, and back. 8-9 days each way.",
-      "sentiment": "neutral",
-      "sentiment_reason": "describes Cunard transatlantic crossings",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4m65jmwza2j",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/bluefox07.bsky.social/post/3n4m65jmwza2j",
-      "author": "@bluefox07.bsky.social",
-      "posted_at": "2026-12-14T05:08:06.828Z",
-      "excerpt": "Celebrity Cruises is building its very first river ship. Will this project shake up vacations on the water? Here is what we know about the huge new build.",
-      "sentiment": "positive",
-      "sentiment_reason": "Celebrity building first river ship",
-      "rated_by": "model",
-      "brands": [
-        "celebrity"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4mvc55jdc2u",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvc55jdc2u",
-      "author": "@thetraveler.org",
-      "posted_at": "2026-12-14T12:02:17.802Z",
-      "excerpt": "Carnival Sunshine was slowed by rough Atlantic seas returning to Norfolk, delaying boarding for its Bahamas sailing. www.thetraveler.org/carnival-sun...",
-      "sentiment": "negative",
-      "sentiment_reason": "Carnival Sunshine slowed by rough seas",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Sunshine"
-      ],
-      "destinations": [
-        "Bahamas"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4mvh43uys2u",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvh43uys2u",
-      "author": "@thetraveler.org",
-      "posted_at": "2026-12-14T12:05:04.472Z",
-      "excerpt": "Norwegian Cruise Line is bringing back Africa cruises in winter 2028/2029, with longer South Africa calls. www.thetraveler.org/ncl-brings-b...",
-      "sentiment": "positive",
-      "sentiment_reason": "NCL returns to Africa",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4mvjyc3as2u",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thetraveler.org/post/3n4mvjyc3as2u",
-      "author": "@thetraveler.org",
-      "posted_at": "2026-12-14T12:06:41.143Z",
-      "excerpt": "Royal Caribbean is redeploying Grandeur of the Seas to seven-night Southern Caribbean cruises from Colon. www.thetraveler.org/grandeur-of-...",
-      "sentiment": "neutral",
-      "sentiment_reason": "Grandeur redeployed to Colon",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [
-        "Grandeur of the Seas"
-      ],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4mxerypg22w",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4mxerypg22w",
-      "author": "@cruiserhacks.com",
-      "posted_at": "2026-12-14T12:39:34.256Z",
-      "excerpt": "Denis is cakemaxxing. Royal Caribbean sells a 6-inch birthday cake with your name on it. Or tell your waiter and get a free slice and a song. cruiserhacks.com/…",
-      "sentiment": "positive",
-      "sentiment_reason": "Royal Caribbean birthday cake perk",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4mxkockks2s",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4mxkockks2s",
-      "author": "@cruiserhacks.com",
-      "posted_at": "2026-12-14T12:42:51.712Z",
-      "excerpt": "Did you know? A cruise ship has a long hallway only for crew. Royal Caribbean calls its main one I-95, like the US highway. Crew use it to move food, laundry a…",
-      "sentiment": "neutral",
-      "sentiment_reason": "crew hallway trivia",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": [
-        "Service & crew"
-      ]
-    },
-    {
-      "id": "bluesky:3n4n2refhls2o",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4n2refhls2o",
-      "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-14T13:40:17.427Z",
-      "excerpt": "Royal Caribbean orders two more of its biggest cruise ships www.royalcaribbeanblog.com/2026/12/14/r...",
-      "sentiment": "positive",
-      "sentiment_reason": "Royal Caribbean orders two more big ships",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4n4g4tqxo2h",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4n4g4tqxo2h",
+      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4plg6cqth2e",
       "author": "@shipbot.bsky.social",
-      "posted_at": "2026-12-14T14:09:47.236313Z",
-      "excerpt": "Royal Caribbean confirms orders for two new Icon-class cruise ships from Meyer Turku Navigator FI · 14 Dec 2026 #CaribbeanSea #AtlanticOcean #Shipbuilding #Shi…",
+      "posted_at": "2026-12-15T13:43:34.208308Z",
+      "excerpt": "Carnival Cruise Line’s Newest Ship Carnival Festivale Floats Out At Meyer Werft In Germany Marine Insight · 15 Dec 2026 #Shipbuilding #ShippingIndustry",
       "sentiment": "positive",
-      "sentiment_reason": "RC confirms two more Icon ships",
+      "sentiment_reason": "Carnival Festivale floats out",
       "rated_by": "model",
       "brands": [
-        "rci"
+        "carnival"
       ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
+      "ships": [
+        "Carnival Festivale"
       ],
+      "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n4n52xppas2y",
+      "id": "bluesky:3n4poekmzq22l",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n4n52xppas2y",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4poekmzq22l",
       "author": "@cruisehive.com",
-      "posted_at": "2026-12-14T14:21:27.159Z",
-      "excerpt": "Norwegian Aqua Turns Around to Rescue Boater, Carnival Festivale Floats Out & Sunshine Delay. youtu.be/VuOmvd4nIDw #cruise #cruises #cruisenews #travelnews",
+      "posted_at": "2026-12-15T14:36:22.072Z",
+      "excerpt": "Missing Costa Passenger Still Not Found, Royal Caribbean Orders Two Icon Ships & Festivale Officers. youtu.be/0JfjELVnI-M #cruise #cruises #cruisenews #traveln…",
       "sentiment": "neutral",
       "sentiment_reason": "Cruise Hive news video roundup",
       "rated_by": "model",
       "brands": [
-        "carnival",
-        "ncl"
-      ],
-      "ships": [
-        "Carnival Festivale",
-        "Norwegian Aqua"
-      ],
-      "destinations": [],
-      "topics": [
-        "Safety & incidents"
-      ]
-    },
-    {
-      "id": "bluesky:3n4n5iptops2x",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/crucero.bsky.social/post/3n4n5iptops2x",
-      "author": "@crucero.bsky.social",
-      "posted_at": "2026-12-14T14:29:08Z",
-      "excerpt": "Royal Caribbean erweitert Icon-Klasse auf neun Schiffe Royal Caribbean hat bei Meyer Turku das achte und neunte Kreuzfahrtschiff der Icon-Klasse bestellt. http…",
-      "sentiment": "positive",
-      "sentiment_reason": "Royal Caribbean expands Icon class to nine",
-      "rated_by": "model",
-      "brands": [
         "rci"
       ],
       "ships": [],
       "destinations": [
         "Caribbean"
       ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n4n5kfcxik2t",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/glsequity.com/post/3n4n5kfcxik2t",
-      "author": "@glsequity.com",
-      "posted_at": "2026-12-14T14:30:04.738Z",
-      "excerpt": "📅 Stock Market Week Ahead | Dec 14–18, 2026 📉 S&P 500: -3.2% last week 🗓️ Tuesday: PPI at 8:30 am ET (+0.3% expected), PMI at 9:45 am ET (52 expected) 🗓️ Wedne…",
-      "sentiment": "neutral",
-      "sentiment_reason": "CCL earnings due this week",
-      "rated_by": "model",
-      "brands": [
-        "carnival_corp"
-      ],
-      "ships": [],
-      "destinations": [],
       "topics": []
     }
   ]

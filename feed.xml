@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"/>
   <link rel="self" type="application/atom+xml" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml"/>
   <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml</id>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author><name>Cruise News You Can Use</name><uri>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/</uri></author>
+  <entry>
+    <title>Cruise brief: Tue Dec 15, 2026</title>
+    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-15.html"/>
+    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-15.html</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Sapphire Princess, which was built in Nagasaki, made its first call at the Tokyo International Cruise Terminal. Princess's 2027 Japan season, with two ships based in Tokyo, offers …</summary>
+  </entry>
   <entry>
     <title>Cruise brief: Mon Dec 14, 2026</title>
     <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-14.html"/>
@@ -238,13 +246,5 @@
     <published>2026-11-04T00:00:00Z</published>
     <updated>2026-11-04T00:00:00Z</updated>
     <summary>MSC cancelled MSC Poesia's 11-night Caribbean sailing after the US Coast Guard detained the ship at PortMiami on Nov 1 for an "expanded examination." MSC cited a regulatory matter …</summary>
-  </entry>
-  <entry>
-    <title>Cruise brief: Tue Nov 3, 2026</title>
-    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-03.html"/>
-    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-03.html</id>
-    <published>2026-11-03T00:00:00Z</published>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <summary>NCLH NCLH is cutting back on fares that include airfare; CEO John Chidsey called the program "basically a marketing subsidy." Savings on guest air phase in through 2027–28 as exist…</summary>
   </entry>
 </feed>
