@@ -1,0 +1,1997 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T14:54:40Z",
+  "window": {
+    "since": "2026-12-15T15:00:00Z",
+    "until": "2026-12-16T15:00:00Z"
+  },
+  "config_version": 1,
+  "totals": {
+    "posts": 24,
+    "positive": 16,
+    "neutral": 7,
+    "negative": 1,
+    "net_score": 62,
+    "weighted_score": 62
+  },
+  "dropped": {
+    "muted": 0,
+    "disabled_platform": 0,
+    "empty": 0,
+    "duplicate": 0
+  },
+  "rated_by": {
+    "model": 24,
+    "lexicon": 0
+  },
+  "platforms": {
+    "x": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "X"
+    },
+    "threads": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Threads"
+    },
+    "bluesky": {
+      "posts": 24,
+      "positive": 16,
+      "neutral": 7,
+      "negative": 1,
+      "net_score": 62,
+      "weighted_score": 62,
+      "label": "Bluesky"
+    },
+    "instagram": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Instagram"
+    },
+    "facebook": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Facebook"
+    }
+  },
+  "brands": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "princess",
+      "name": "Princess Cruises",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Ruby Princess",
+          "brand": "princess",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4qr4eacl22u",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/brucehinze.bsky.social/post/3n4qr4eacl22u",
+              "author": "@brucehinze.bsky.social",
+              "posted_at": "2026-12-16T00:58:07.889Z",
+              "excerpt": "Cruise ship Ruby Princess passing Point Bonita Light outbound in the Golden Gate bound for Manzanillo, Mexico 4:16 December 15, 2026 @trachkids.bsky.social @sf…",
+              "sentiment": "positive",
+              "sentiment_reason": "Ruby Princess sailing out the Golden Gate",
+              "rated_by": "model",
+              "brands": [
+                "princess"
+              ],
+              "ships": [
+                "Ruby Princess"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4qr4eacl22u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/brucehinze.bsky.social/post/3n4qr4eacl22u",
+          "author": "@brucehinze.bsky.social",
+          "posted_at": "2026-12-16T00:58:07.889Z",
+          "excerpt": "Cruise ship Ruby Princess passing Point Bonita Light outbound in the Golden Gate bound for Manzanillo, Mexico 4:16 December 15, 2026 @trachkids.bsky.social @sf…",
+          "sentiment": "positive",
+          "sentiment_reason": "Ruby Princess sailing out the Golden Gate",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Ruby Princess"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 3,
+      "neutral": 3,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 3,
+          "neutral": 3,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 4,
+          "positive": 3,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 75,
+          "weighted_score": 75,
+          "name": "Carnival Liberty",
+          "brand": "carnival",
+          "standout": true,
+          "samples": [
+            {
+              "id": "bluesky:3n4s4inpj3s26",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4s4inpj3s26",
+              "author": "@cruiserhacks.com",
+              "posted_at": "2026-12-16T13:54:31.380Z",
+              "excerpt": "Carnival will sail from Brooklyn, New York, all year for the first time. Carnival Liberty starts in June 2028, with cruises to Bermuda, Canada and the Caribbea…",
+              "sentiment": "positive",
+              "sentiment_reason": "Carnival sails year-round from Brooklyn",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Liberty"
+              ],
+              "destinations": [
+                "Caribbean",
+                "Bermuda"
+              ],
+              "topics": []
+            },
+            {
+              "id": "bluesky:3n4s3zrkpx22o",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4s3zrkpx22o",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-16T13:46:12.100Z",
+              "excerpt": "Royal Caribbean Swaps Evian for Acqua Panna, P&O Aurora Delay & Carnival Liberty Year-Round in NYC. youtu.be/Kbm3MH9rYPs #cruise #cruises #cruisenews #travelne…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Cruise Hive news video roundup",
+              "rated_by": "model",
+              "brands": [
+                "carnival",
+                "rci"
+              ],
+              "ships": [
+                "Carnival Liberty"
+              ],
+              "destinations": [
+                "Caribbean"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Carnival Festivale",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4q2rhqo5s2b",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4q2rhqo5s2b",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-15T18:18:20.153Z",
+              "excerpt": "UPDATED: We now have two Carnival cruise director assignments for the new Carnival Festivale, along with 10 other ship updates. www.cruisehive.com/carnival-cru…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Festivale cruise director assignments",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Festivale"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Carnival Radiance",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4rzkiekzeja",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4rzkiekzeja",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-16T13:01:53.334Z",
+              "excerpt": "Carnival Radiance embarkation day: what to expect from the moment you board 🚢 Watch the full video: youtu.be/XglkyHW0f2Q",
+              "sentiment": "neutral",
+              "sentiment_reason": "Carnival Radiance boarding day video",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Radiance"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 3,
+          "positive": 2,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 67,
+          "weighted_score": 67
+        },
+        {
+          "name": "Bermuda",
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Bahamas",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4s4inpj3s26",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4s4inpj3s26",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-16T13:54:31.380Z",
+          "excerpt": "Carnival will sail from Brooklyn, New York, all year for the first time. Carnival Liberty starts in June 2028, with cruises to Bermuda, Canada and the Caribbea…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival sails year-round from Brooklyn",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Bermuda"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4s3zrkpx22o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4s3zrkpx22o",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-16T13:46:12.100Z",
+          "excerpt": "Royal Caribbean Swaps Evian for Acqua Panna, P&O Aurora Delay & Carnival Liberty Year-Round in NYC. youtu.be/Kbm3MH9rYPs #cruise #cruises #cruisenews #travelne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "carnival",
+            "rci"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 8,
+      "positive": 2,
+      "neutral": 5,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 8,
+          "positive": 2,
+          "neutral": 5,
+          "negative": 1,
+          "net_score": 12,
+          "weighted_score": 12
+        }
+      },
+      "net_score": 12,
+      "weighted_score": 12,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Icon of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4qve7bvi225",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4qve7bvi225",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-16T02:14:06.104Z",
+              "excerpt": "Icon of the Seas vs. Wonder of the Seas: A Giant Comparison. www.cruisehive.com/icon-of-the-...",
+              "sentiment": "neutral",
+              "sentiment_reason": "Icon vs Wonder comparison",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Icon of the Seas",
+                "Wonder of the Seas"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Wonder of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4qve7bvi225",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4qve7bvi225",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-16T02:14:06.104Z",
+              "excerpt": "Icon of the Seas vs. Wonder of the Seas: A Giant Comparison. www.cruisehive.com/icon-of-the-...",
+              "sentiment": "neutral",
+              "sentiment_reason": "Icon vs Wonder comparison",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Icon of the Seas",
+                "Wonder of the Seas"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 7,
+          "positive": 2,
+          "neutral": 4,
+          "negative": 1,
+          "net_score": 14,
+          "weighted_score": 14
+        },
+        {
+          "name": "Private islands",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4qiji7nl222",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qiji7nl222",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-15T22:24:24.596Z",
+          "excerpt": "Royal Caribbean is stepping up enforcement of a cruise dining policy www.royalcaribbeanblog.com/2026/12/15/r...",
+          "sentiment": "negative",
+          "sentiment_reason": "RC tightens dining policy enforcement",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Food & dining"
+          ]
+        },
+        {
+          "id": "bluesky:3n4s6qclt5s2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/mercoglianos.bsky.social/post/3n4s6qclt5s2h",
+          "author": "@mercoglianos.bsky.social",
+          "posted_at": "2026-12-16T14:34:35.643Z",
+          "excerpt": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships maritime-executive.com/article/roya...",
+          "sentiment": "positive",
+          "sentiment_reason": "RC orders two more Icon ships",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4s3zrkpx22o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4s3zrkpx22o",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-16T13:46:12.100Z",
+          "excerpt": "Royal Caribbean Swaps Evian for Acqua Panna, P&O Aurora Delay & Carnival Liberty Year-Round in NYC. youtu.be/Kbm3MH9rYPs #cruise #cruises #cruisenews #travelne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "carnival",
+            "rci"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "celebrity",
+      "name": "Celebrity Cruises",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Celebrity Xcel",
+          "brand": "celebrity",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4s5rvkuds2r",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4s5rvkuds2r",
+              "author": "@cruisespotlight.bsky.social",
+              "posted_at": "2026-12-16T14:17:35.346Z",
+              "excerpt": "Celebrity Cruises is going BIG with its new Nirvana Series. 🚢 First two ships arriving in 2031 and 2033 🚢 179,000 gross tons, 27% larger than Celebrity Xcel 🚢…",
+              "sentiment": "positive",
+              "sentiment_reason": "Celebrity's big new Nirvana Series",
+              "rated_by": "model",
+              "brands": [
+                "celebrity"
+              ],
+              "ships": [
+                "Celebrity Xcel"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4s5rvkuds2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4s5rvkuds2r",
+          "author": "@cruisespotlight.bsky.social",
+          "posted_at": "2026-12-16T14:17:35.346Z",
+          "excerpt": "Celebrity Cruises is going BIG with its new Nirvana Series. 🚢 First two ships arriving in 2031 and 2033 🚢 179,000 gross tons, 27% larger than Celebrity Xcel 🚢…",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity's big new Nirvana Series",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [
+            "Celebrity Xcel"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Norwegian Spirit",
+          "brand": "ncl",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4qnoodro22n",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/iamno-33.bsky.social/post/3n4qnoodro22n",
+              "author": "@iamno-33.bsky.social",
+              "posted_at": "2026-12-15T23:56:47.502Z",
+              "excerpt": "Saw the Norwegian Spirit on the horizon of #Adelaide on my morning walk...makes me long for a return to my cruise-faring ways. Patience Brett, patience. #Cruis…",
+              "sentiment": "positive",
+              "sentiment_reason": "longing for a cruise after seeing Norwegian Spirit",
+              "rated_by": "model",
+              "brands": [
+                "ncl"
+              ],
+              "ships": [
+                "Norwegian Spirit"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4qnoodro22n",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/iamno-33.bsky.social/post/3n4qnoodro22n",
+          "author": "@iamno-33.bsky.social",
+          "posted_at": "2026-12-15T23:56:47.502Z",
+          "excerpt": "Saw the Norwegian Spirit on the horizon of #Adelaide on my morning walk...makes me long for a return to my cruise-faring ways. Patience Brett, patience. #Cruis…",
+          "sentiment": "positive",
+          "sentiment_reason": "longing for a cruise after seeing Norwegian Spirit",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Spirit"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Asia",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4rnmvpops22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/franzneumeier.bsky.social/post/3n4rnmvpops22",
+          "author": "@franzneumeier.bsky.social",
+          "posted_at": "2026-12-16T09:28:27Z",
+          "excerpt": "Le Havre im November: kalt, neblig, verregnet. Trotzdem hat MSC Cruises ihr drittes Schiff der World-Class genau hier getauft, und der Grund hat mehr mit Conta…",
+          "sentiment": "positive",
+          "sentiment_reason": "MSC World Asia christened in Le Havre",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 6,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 6,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Destiny",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4qj76sdrw2z",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/diningandcooking.bsky.social/post/3n4qj76sdrw2z",
+              "author": "@diningandcooking.bsky.social",
+              "posted_at": "2026-12-15T22:36:29+00:00",
+              "excerpt": "Disney Cruise Line Chef Brings a Family Recipe to the Disney Destiny https://www.diningandcooking.com/2925523/disney-cruise-line-chef-brings-a-family-recipe-to…",
+              "sentiment": "positive",
+              "sentiment_reason": "Disney chef brings family recipe to Destiny",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Destiny"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Alaska",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4px25472c2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4px25472c2p",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-15T17:11:36.020Z",
+          "excerpt": "New post: Top 10 Moments from our Alaska Disney Cruise + Vancouver Adventure. Our personal countdown of the moments that really stood out as highlights of the…",
+          "sentiment": "positive",
+          "sentiment_reason": "top moments from an Alaska Disney cruise",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [
+            "Alaska"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "unattributed": {
+    "posts": 0,
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "standouts": {
+    "ships": [
+      {
+        "posts": 4,
+        "positive": 3,
+        "neutral": 1,
+        "negative": 0,
+        "net_score": 75,
+        "weighted_score": 75,
+        "name": "Carnival Liberty",
+        "brand": "carnival",
+        "standout": true,
+        "samples": [
+          {
+            "id": "bluesky:3n4s4inpj3s26",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4s4inpj3s26",
+            "author": "@cruiserhacks.com",
+            "posted_at": "2026-12-16T13:54:31.380Z",
+            "excerpt": "Carnival will sail from Brooklyn, New York, all year for the first time. Carnival Liberty starts in June 2028, with cruises to Bermuda, Canada and the Caribbea…",
+            "sentiment": "positive",
+            "sentiment_reason": "Carnival sails year-round from Brooklyn",
+            "rated_by": "model",
+            "brands": [
+              "carnival"
+            ],
+            "ships": [
+              "Carnival Liberty"
+            ],
+            "destinations": [
+              "Caribbean",
+              "Bermuda"
+            ],
+            "topics": []
+          },
+          {
+            "id": "bluesky:3n4s3zrkpx22o",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/cruisehive.com/post/3n4s3zrkpx22o",
+            "author": "@cruisehive.com",
+            "posted_at": "2026-12-16T13:46:12.100Z",
+            "excerpt": "Royal Caribbean Swaps Evian for Acqua Panna, P&O Aurora Delay & Carnival Liberty Year-Round in NYC. youtu.be/Kbm3MH9rYPs #cruise #cruises #cruisenews #travelne…",
+            "sentiment": "neutral",
+            "sentiment_reason": "Cruise Hive news video roundup",
+            "rated_by": "model",
+            "brands": [
+              "carnival",
+              "rci"
+            ],
+            "ships": [
+              "Carnival Liberty"
+            ],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": []
+          }
+        ]
+      }
+    ],
+    "destinations": [
+      {
+        "posts": 9,
+        "positive": 4,
+        "neutral": 4,
+        "negative": 1,
+        "net_score": 33,
+        "weighted_score": 33,
+        "name": "Caribbean",
+        "standout": true,
+        "samples": [
+          {
+            "id": "bluesky:3n4qiji7nl222",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qiji7nl222",
+            "author": "@royalcaribbeanblog.bsky.social",
+            "posted_at": "2026-12-15T22:24:24.596Z",
+            "excerpt": "Royal Caribbean is stepping up enforcement of a cruise dining policy www.royalcaribbeanblog.com/2026/12/15/r...",
+            "sentiment": "negative",
+            "sentiment_reason": "RC tightens dining policy enforcement",
+            "rated_by": "model",
+            "brands": [
+              "rci"
+            ],
+            "ships": [],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": [
+              "Food & dining"
+            ]
+          },
+          {
+            "id": "bluesky:3n4s6qclt5s2h",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/mercoglianos.bsky.social/post/3n4s6qclt5s2h",
+            "author": "@mercoglianos.bsky.social",
+            "posted_at": "2026-12-16T14:34:35.643Z",
+            "excerpt": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships maritime-executive.com/article/roya...",
+            "sentiment": "positive",
+            "sentiment_reason": "RC orders two more Icon ships",
+            "rated_by": "model",
+            "brands": [
+              "rci"
+            ],
+            "ships": [],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": []
+          }
+        ]
+      }
+    ]
+  },
+  "ships": [
+    {
+      "posts": 4,
+      "positive": 3,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 75,
+      "weighted_score": 75,
+      "name": "Carnival Liberty",
+      "brand": "carnival",
+      "standout": true,
+      "samples": [
+        {
+          "id": "bluesky:3n4s4inpj3s26",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4s4inpj3s26",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-16T13:54:31.380Z",
+          "excerpt": "Carnival will sail from Brooklyn, New York, all year for the first time. Carnival Liberty starts in June 2028, with cruises to Bermuda, Canada and the Caribbea…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival sails year-round from Brooklyn",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Bermuda"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4s3zrkpx22o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4s3zrkpx22o",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-16T13:46:12.100Z",
+          "excerpt": "Royal Caribbean Swaps Evian for Acqua Panna, P&O Aurora Delay & Carnival Liberty Year-Round in NYC. youtu.be/Kbm3MH9rYPs #cruise #cruises #cruisenews #travelne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "carnival",
+            "rci"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Carnival Festivale",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4q2rhqo5s2b",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4q2rhqo5s2b",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-15T18:18:20.153Z",
+          "excerpt": "UPDATED: We now have two Carnival cruise director assignments for the new Carnival Festivale, along with 10 other ship updates. www.cruisehive.com/carnival-cru…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Festivale cruise director assignments",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Festivale"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Carnival Radiance",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4rzkiekzeja",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4rzkiekzeja",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-16T13:01:53.334Z",
+          "excerpt": "Carnival Radiance embarkation day: what to expect from the moment you board 🚢 Watch the full video: youtu.be/XglkyHW0f2Q",
+          "sentiment": "neutral",
+          "sentiment_reason": "Carnival Radiance boarding day video",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Radiance"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Celebrity Xcel",
+      "brand": "celebrity",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4s5rvkuds2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4s5rvkuds2r",
+          "author": "@cruisespotlight.bsky.social",
+          "posted_at": "2026-12-16T14:17:35.346Z",
+          "excerpt": "Celebrity Cruises is going BIG with its new Nirvana Series. 🚢 First two ships arriving in 2031 and 2033 🚢 179,000 gross tons, 27% larger than Celebrity Xcel 🚢…",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity's big new Nirvana Series",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [
+            "Celebrity Xcel"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Destiny",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4qj76sdrw2z",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/diningandcooking.bsky.social/post/3n4qj76sdrw2z",
+          "author": "@diningandcooking.bsky.social",
+          "posted_at": "2026-12-15T22:36:29+00:00",
+          "excerpt": "Disney Cruise Line Chef Brings a Family Recipe to the Disney Destiny https://www.diningandcooking.com/2925523/disney-cruise-line-chef-brings-a-family-recipe-to…",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney chef brings family recipe to Destiny",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Destiny"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Icon of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4qve7bvi225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4qve7bvi225",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-16T02:14:06.104Z",
+          "excerpt": "Icon of the Seas vs. Wonder of the Seas: A Giant Comparison. www.cruisehive.com/icon-of-the-...",
+          "sentiment": "neutral",
+          "sentiment_reason": "Icon vs Wonder comparison",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Icon of the Seas",
+            "Wonder of the Seas"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Norwegian Spirit",
+      "brand": "ncl",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4qnoodro22n",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/iamno-33.bsky.social/post/3n4qnoodro22n",
+          "author": "@iamno-33.bsky.social",
+          "posted_at": "2026-12-15T23:56:47.502Z",
+          "excerpt": "Saw the Norwegian Spirit on the horizon of #Adelaide on my morning walk...makes me long for a return to my cruise-faring ways. Patience Brett, patience. #Cruis…",
+          "sentiment": "positive",
+          "sentiment_reason": "longing for a cruise after seeing Norwegian Spirit",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Spirit"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Ruby Princess",
+      "brand": "princess",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4qr4eacl22u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/brucehinze.bsky.social/post/3n4qr4eacl22u",
+          "author": "@brucehinze.bsky.social",
+          "posted_at": "2026-12-16T00:58:07.889Z",
+          "excerpt": "Cruise ship Ruby Princess passing Point Bonita Light outbound in the Golden Gate bound for Manzanillo, Mexico 4:16 December 15, 2026 @trachkids.bsky.social @sf…",
+          "sentiment": "positive",
+          "sentiment_reason": "Ruby Princess sailing out the Golden Gate",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Ruby Princess"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Wonder of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4qve7bvi225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4qve7bvi225",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-16T02:14:06.104Z",
+          "excerpt": "Icon of the Seas vs. Wonder of the Seas: A Giant Comparison. www.cruisehive.com/icon-of-the-...",
+          "sentiment": "neutral",
+          "sentiment_reason": "Icon vs Wonder comparison",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Icon of the Seas",
+            "Wonder of the Seas"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 9,
+      "positive": 4,
+      "neutral": 4,
+      "negative": 1,
+      "net_score": 33,
+      "weighted_score": 33,
+      "name": "Caribbean",
+      "standout": true,
+      "samples": [
+        {
+          "id": "bluesky:3n4qiji7nl222",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qiji7nl222",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-15T22:24:24.596Z",
+          "excerpt": "Royal Caribbean is stepping up enforcement of a cruise dining policy www.royalcaribbeanblog.com/2026/12/15/r...",
+          "sentiment": "negative",
+          "sentiment_reason": "RC tightens dining policy enforcement",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Food & dining"
+          ]
+        },
+        {
+          "id": "bluesky:3n4s6qclt5s2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/mercoglianos.bsky.social/post/3n4s6qclt5s2h",
+          "author": "@mercoglianos.bsky.social",
+          "posted_at": "2026-12-16T14:34:35.643Z",
+          "excerpt": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships maritime-executive.com/article/roya...",
+          "sentiment": "positive",
+          "sentiment_reason": "RC orders two more Icon ships",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Bermuda",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4s4inpj3s26",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4s4inpj3s26",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-16T13:54:31.380Z",
+          "excerpt": "Carnival will sail from Brooklyn, New York, all year for the first time. Carnival Liberty starts in June 2028, with cruises to Bermuda, Canada and the Caribbea…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival sails year-round from Brooklyn",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Bermuda"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Alaska",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4px25472c2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4px25472c2p",
+          "author": "@intenitineraries.bsky.social",
+          "posted_at": "2026-12-15T17:11:36.020Z",
+          "excerpt": "New post: Top 10 Moments from our Alaska Disney Cruise + Vancouver Adventure. Our personal countdown of the moments that really stood out as highlights of the…",
+          "sentiment": "positive",
+          "sentiment_reason": "top moments from an Alaska Disney cruise",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [
+            "Alaska"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Asia",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4pr73v5xg2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/crucero.bsky.social/post/3n4pr73v5xg2o",
+          "author": "@crucero.bsky.social",
+          "posted_at": "2026-12-15T15:26:59Z",
+          "excerpt": "MSC Orchestra startet 2028 Kreuzfahrten ab Singapur MSC Cruises nimmt Singapur ab Dezember 2028 als neuen Heimathafen in ihr Programm auf. Die MSC Orchestra bi…",
+          "sentiment": "positive",
+          "sentiment_reason": "MSC Orchestra to sail from Singapore",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [
+            "Asia"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Bahamas",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4psw6bejk2i",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4psw6bejk2i",
+          "author": "@cruisespotlight.bsky.social",
+          "posted_at": "2026-12-15T15:57:48.054Z",
+          "excerpt": "Good news for Northeast cruisers! Carnival Liberty will sail year-round from Brooklyn starting in June 2028, offering 4- to 14-day cruises to Bermuda, Canada,…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival Liberty year-round from Brooklyn good news",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Liberty"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Bahamas",
+            "Bermuda"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Private islands",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4qapef2ps23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qapef2ps23",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-15T20:04:31.972Z",
+          "excerpt": "Is Royal Caribbean's Perfect Day at CocoCay worth getting off the cruise ship for? www.royalcaribbeanblog.com/2026/12/15/i...",
+          "sentiment": "neutral",
+          "sentiment_reason": "is Perfect Day at CocoCay worth it",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean",
+            "Private islands"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "label": "Food & dining",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4qiji7nl222",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qiji7nl222",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-15T22:24:24.596Z",
+          "excerpt": "Royal Caribbean is stepping up enforcement of a cruise dining policy www.royalcaribbeanblog.com/2026/12/15/r...",
+          "sentiment": "negative",
+          "sentiment_reason": "RC tightens dining policy enforcement",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Food & dining"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n4pr73v5xg2o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/crucero.bsky.social/post/3n4pr73v5xg2o",
+      "author": "@crucero.bsky.social",
+      "posted_at": "2026-12-15T15:26:59Z",
+      "excerpt": "MSC Orchestra startet 2028 Kreuzfahrten ab Singapur MSC Cruises nimmt Singapur ab Dezember 2028 als neuen Heimathafen in ihr Programm auf. Die MSC Orchestra bi…",
+      "sentiment": "positive",
+      "sentiment_reason": "MSC Orchestra to sail from Singapore",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [
+        "Asia"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4pruapp2k2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4pruapp2k2t",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-15T15:38:49.770Z",
+      "excerpt": "Royal Caribbean is saying goodbye to Evian water on its cruise ships www.royalcaribbeanblog.com/2026/12/15/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "RC drops Evian",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4pso35bts2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4pso35bts2s",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-15T15:53:16.339Z",
+      "excerpt": "Royal Caribbean to Make Gradual Bottled Water Switch Fleetwide. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "RC switching bottled water",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4psw6bejk2i",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4psw6bejk2i",
+      "author": "@cruisespotlight.bsky.social",
+      "posted_at": "2026-12-15T15:57:48.054Z",
+      "excerpt": "Good news for Northeast cruisers! Carnival Liberty will sail year-round from Brooklyn starting in June 2028, offering 4- to 14-day cruises to Bermuda, Canada,…",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival Liberty year-round from Brooklyn good news",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Liberty"
+      ],
+      "destinations": [
+        "Caribbean",
+        "Bahamas",
+        "Bermuda"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4pvw5jalc2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4pvw5jalc2t",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-15T16:51:28.490Z",
+      "excerpt": "Disney Cruise Line Opens Immersive Training Facility at Italian Maritime Academy Technologies disneycruiselineblog.com/2026/12/disn...",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney opens training facility in Italy",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4px25472c2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/intenitineraries.bsky.social/post/3n4px25472c2p",
+      "author": "@intenitineraries.bsky.social",
+      "posted_at": "2026-12-15T17:11:36.020Z",
+      "excerpt": "New post: Top 10 Moments from our Alaska Disney Cruise + Vancouver Adventure. Our personal countdown of the moments that really stood out as highlights of the…",
+      "sentiment": "positive",
+      "sentiment_reason": "top moments from an Alaska Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [
+        "Alaska"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4pxwajt2q2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n4pxwajt2q2y",
+      "author": "@visiteenfamille.fr",
+      "posted_at": "2026-12-15T17:27:18.672Z",
+      "excerpt": "Royal Caribbean commande deux paquebots Icon 8 et Icon 9 pour 2031 et 2032 visiteenfamille.fr/19358-royal-...",
+      "sentiment": "positive",
+      "sentiment_reason": "Icon 8 and 9 ordered",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4q2rhqo5s2b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4q2rhqo5s2b",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-15T18:18:20.153Z",
+      "excerpt": "UPDATED: We now have two Carnival cruise director assignments for the new Carnival Festivale, along with 10 other ship updates. www.cruisehive.com/carnival-cru…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Festivale cruise director assignments",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Festivale"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qapef2ps23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qapef2ps23",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-15T20:04:31.972Z",
+      "excerpt": "Is Royal Caribbean's Perfect Day at CocoCay worth getting off the cruise ship for? www.royalcaribbeanblog.com/2026/12/15/i...",
+      "sentiment": "neutral",
+      "sentiment_reason": "is Perfect Day at CocoCay worth it",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean",
+        "Private islands"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qbptuifs2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4qbptuifs2y",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-15T20:22:41.948Z",
+      "excerpt": "Carnival Liberty Leaving New Orleans for Year-Round Brooklyn Cruises. www.cruisehive.com/carnival-lib... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival Liberty moves to Brooklyn",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Liberty"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qiji7nl222",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4qiji7nl222",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-15T22:24:24.596Z",
+      "excerpt": "Royal Caribbean is stepping up enforcement of a cruise dining policy www.royalcaribbeanblog.com/2026/12/15/r...",
+      "sentiment": "negative",
+      "sentiment_reason": "RC tightens dining policy enforcement",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Food & dining"
+      ]
+    },
+    {
+      "id": "bluesky:3n4qj76sdrw2z",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/diningandcooking.bsky.social/post/3n4qj76sdrw2z",
+      "author": "@diningandcooking.bsky.social",
+      "posted_at": "2026-12-15T22:36:29+00:00",
+      "excerpt": "Disney Cruise Line Chef Brings a Family Recipe to the Disney Destiny https://www.diningandcooking.com/2925523/disney-cruise-line-chef-brings-a-family-recipe-to…",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney chef brings family recipe to Destiny",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Destiny"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qnoodro22n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/iamno-33.bsky.social/post/3n4qnoodro22n",
+      "author": "@iamno-33.bsky.social",
+      "posted_at": "2026-12-15T23:56:47.502Z",
+      "excerpt": "Saw the Norwegian Spirit on the horizon of #Adelaide on my morning walk...makes me long for a return to my cruise-faring ways. Patience Brett, patience. #Cruis…",
+      "sentiment": "positive",
+      "sentiment_reason": "longing for a cruise after seeing Norwegian Spirit",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Spirit"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qpmlve4c2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gastlichu.com/post/3n4qpmlve4c2l",
+      "author": "@gastlichu.com",
+      "posted_at": "2026-12-16T00:31:25.306Z",
+      "excerpt": "I would have loved to be on a Disney Cruise this week. Christmas themed, no internet, and Doomsday would start playing probably starting tomorrow at midnight a…",
+      "sentiment": "positive",
+      "sentiment_reason": "wishes to be on a Christmas Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qr4eacl22u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/brucehinze.bsky.social/post/3n4qr4eacl22u",
+      "author": "@brucehinze.bsky.social",
+      "posted_at": "2026-12-16T00:58:07.889Z",
+      "excerpt": "Cruise ship Ruby Princess passing Point Bonita Light outbound in the Golden Gate bound for Manzanillo, Mexico 4:16 December 15, 2026 @trachkids.bsky.social @sf…",
+      "sentiment": "positive",
+      "sentiment_reason": "Ruby Princess sailing out the Golden Gate",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Ruby Princess"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qrouny3c2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/chimericalgirl.bsky.social/post/3n4qrouny3c2y",
+      "author": "@chimericalgirl.bsky.social",
+      "posted_at": "2026-12-16T01:08:29.097Z",
+      "excerpt": "I feel like I experienced one of the best ways to watch MCU movies; which is to have them on in the background during a day at sea on a Disney cruise because a…",
+      "sentiment": "positive",
+      "sentiment_reason": "enjoyed MCU movies on a Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4qve7bvi225",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4qve7bvi225",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-16T02:14:06.104Z",
+      "excerpt": "Icon of the Seas vs. Wonder of the Seas: A Giant Comparison. www.cruisehive.com/icon-of-the-...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Icon vs Wonder comparison",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Icon of the Seas",
+        "Wonder of the Seas"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4rnmvpops22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/franzneumeier.bsky.social/post/3n4rnmvpops22",
+      "author": "@franzneumeier.bsky.social",
+      "posted_at": "2026-12-16T09:28:27Z",
+      "excerpt": "Le Havre im November: kalt, neblig, verregnet. Trotzdem hat MSC Cruises ihr drittes Schiff der World-Class genau hier getauft, und der Grund hat mehr mit Conta…",
+      "sentiment": "positive",
+      "sentiment_reason": "MSC World Asia christened in Le Havre",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4rwjv5a2227",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n4rwjv5a2227",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-16T12:07:50.271Z",
+      "excerpt": "Disney Cruise Line Expanding Fireworks at Sea Dessert Party Across the Fleet disneycruiselineblog.com/2026/12/disn...",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney expands Fireworks at Sea party",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4rzkiekzeja",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4rzkiekzeja",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-16T13:01:53.334Z",
+      "excerpt": "Carnival Radiance embarkation day: what to expect from the moment you board 🚢 Watch the full video: youtu.be/XglkyHW0f2Q",
+      "sentiment": "neutral",
+      "sentiment_reason": "Carnival Radiance boarding day video",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Radiance"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4s3zrkpx22o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4s3zrkpx22o",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-16T13:46:12.100Z",
+      "excerpt": "Royal Caribbean Swaps Evian for Acqua Panna, P&O Aurora Delay & Carnival Liberty Year-Round in NYC. youtu.be/Kbm3MH9rYPs #cruise #cruises #cruisenews #travelne…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Cruise Hive news video roundup",
+      "rated_by": "model",
+      "brands": [
+        "carnival",
+        "rci"
+      ],
+      "ships": [
+        "Carnival Liberty"
+      ],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4s4inpj3s26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4s4inpj3s26",
+      "author": "@cruiserhacks.com",
+      "posted_at": "2026-12-16T13:54:31.380Z",
+      "excerpt": "Carnival will sail from Brooklyn, New York, all year for the first time. Carnival Liberty starts in June 2028, with cruises to Bermuda, Canada and the Caribbea…",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival sails year-round from Brooklyn",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Liberty"
+      ],
+      "destinations": [
+        "Caribbean",
+        "Bermuda"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4s5rvkuds2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n4s5rvkuds2r",
+      "author": "@cruisespotlight.bsky.social",
+      "posted_at": "2026-12-16T14:17:35.346Z",
+      "excerpt": "Celebrity Cruises is going BIG with its new Nirvana Series. 🚢 First two ships arriving in 2031 and 2033 🚢 179,000 gross tons, 27% larger than Celebrity Xcel 🚢…",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity's big new Nirvana Series",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Xcel"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4s6qclt5s2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mercoglianos.bsky.social/post/3n4s6qclt5s2h",
+      "author": "@mercoglianos.bsky.social",
+      "posted_at": "2026-12-16T14:34:35.643Z",
+      "excerpt": "Royal Caribbean Orders Two More Ultra-Large Icon Class Cruise Ships maritime-executive.com/article/roya...",
+      "sentiment": "positive",
+      "sentiment_reason": "RC orders two more Icon ships",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    }
+  ]
+}
