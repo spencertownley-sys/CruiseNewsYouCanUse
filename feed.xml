@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"/>
   <link rel="self" type="application/atom+xml" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml"/>
   <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>Cruise News You Can Use</name><uri>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/</uri></author>
+  <entry>
+    <title>Cruise brief: Thu Dec 17, 2026</title>
+    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-17.html"/>
+    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-17.html</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>Some guests booked on future Sky Princess sailings were emailed that their cabins will join the Sanctuary Collection after a refit, at no extra cost and with Sanctuary Club access.…</summary>
+  </entry>
   <entry>
     <title>Cruise brief: Wed Dec 16, 2026</title>
     <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-16.html"/>
@@ -238,13 +246,5 @@
     <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <summary>Royal Caribbean opened its summer 2028 Caribbean program, which runs April–October with 11 ships. Four are Icon-class: Hero from Miami, Legend from Fort Lauderdale, Star from Port …</summary>
-  </entry>
-  <entry>
-    <title>Cruise brief: Thu Nov 5, 2026</title>
-    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-05.html"/>
-    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-05.html</id>
-    <published>2026-11-05T00:00:00Z</published>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <summary>Speaking at CruiseWorld, Carnival Corp's Marie McKenzie said Princess Cays is now open to competing cruise lines. She stressed that the destination is "not closed": Princess's publ…</summary>
   </entry>
 </feed>

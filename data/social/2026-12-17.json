@@ -1,0 +1,1644 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:54:15Z",
+  "window": {
+    "since": "2026-12-16T15:00:00Z",
+    "until": "2026-12-17T15:00:00Z"
+  },
+  "config_version": 1,
+  "totals": {
+    "posts": 22,
+    "positive": 14,
+    "neutral": 4,
+    "negative": 4,
+    "net_score": 45,
+    "weighted_score": 45
+  },
+  "dropped": {
+    "muted": 0,
+    "disabled_platform": 0,
+    "empty": 0,
+    "duplicate": 0
+  },
+  "rated_by": {
+    "model": 22,
+    "lexicon": 0
+  },
+  "platforms": {
+    "x": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "X"
+    },
+    "threads": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Threads"
+    },
+    "bluesky": {
+      "posts": 22,
+      "positive": 14,
+      "neutral": 4,
+      "negative": 4,
+      "net_score": 45,
+      "weighted_score": 45,
+      "label": "Bluesky"
+    },
+    "instagram": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Instagram"
+    },
+    "facebook": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Facebook"
+    }
+  },
+  "brands": [
+    {
+      "posts": 3,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 33,
+          "weighted_score": 33
+        }
+      },
+      "net_score": 33,
+      "weighted_score": 33,
+      "key": "carnival_corp",
+      "name": "Carnival Corporation (corporate & stock)",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4uoffp32a2s",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/seattlecourant.bsky.social/post/3n4uoffp32a2s",
+          "author": "@seattlecourant.bsky.social",
+          "posted_at": "2026-12-17T14:00:00.000Z",
+          "excerpt": "Carnival Corp. to pay $10.1M over pollution, including in WA #seattle #news",
+          "sentiment": "negative",
+          "sentiment_reason": "Carnival pays $10.1M over pollution",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4uaemggds2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uaemggds2f",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-17T10:09:10.256Z",
+          "excerpt": "P&O Cruises Introduces More Than 40 New Caribbean Shore Experiences Across 14 Destinations 👇👇 cruise-news.net/po-cruises-exp… Images: © 2026 Carnival Corporati…",
+          "sentiment": "positive",
+          "sentiment_reason": "P&O adds 40+ Caribbean shore experiences",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "princess",
+      "name": "Princess Cruises",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Sky Princess",
+          "brand": "princess",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4tbfpvtv22a",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4tbfpvtv22a",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-17T00:55:01.468Z",
+              "excerpt": "Sky Princess Guests Receive Free Sanctuary Access Upgrades. www.cruisehive.com/sky-princess... #cruise #cruises #cruisenews #travelnews",
+              "sentiment": "positive",
+              "sentiment_reason": "Sky Princess guests get free Sanctuary upgrades",
+              "rated_by": "model",
+              "brands": [
+                "princess"
+              ],
+              "ships": [
+                "Sky Princess"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4szoazt6c2l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/erinbraincandy.bsky.social/post/3n4szoazt6c2l",
+          "author": "@erinbraincandy.bsky.social",
+          "posted_at": "2026-12-16T22:36:37.925Z",
+          "excerpt": "When Princess Cruises announced their ChatGPT integration for cruise planning, I was really pleasantly surprised by how many of the comments were anti-AI and r…",
+          "sentiment": "negative",
+          "sentiment_reason": "skeptical of Princess ChatGPT planning",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Pricing, fees & value"
+          ]
+        },
+        {
+          "id": "bluesky:3n4tbfpvtv22a",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4tbfpvtv22a",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-17T00:55:01.468Z",
+          "excerpt": "Sky Princess Guests Receive Free Sanctuary Access Upgrades. www.cruisehive.com/sky-princess... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "positive",
+          "sentiment_reason": "Sky Princess guests get free Sanctuary upgrades",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Carnival Festivale",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4sjst3f2s2v",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n4sjst3f2s2v",
+              "author": "@veronicatucker.bsky.social",
+              "posted_at": "2026-12-16T17:52:51.199Z",
+              "excerpt": "Carnival Festivale floats out from MEYER WERFT shipyard in Papenburg, Germany. Will debut May 2027 sailing from Port Canaveral, Fla The Excel-class ship will n…",
+              "sentiment": "positive",
+              "sentiment_reason": "Carnival Festivale floats out",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Festivale"
+              ],
+              "destinations": [
+                "Florida homeports"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Carnival Glory",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4ujzq4lvw2i",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4ujzq4lvw2i",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-17T13:02:07.962Z",
+              "excerpt": "Things to do in Nassau cruise port on your own: our self-guided walking tour off the Carnival Glory 🌴 Watch the full video: youtu.be/84FzJxPNRxc",
+              "sentiment": "positive",
+              "sentiment_reason": "self-guided Nassau tour off Carnival Glory",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Glory"
+              ],
+              "destinations": [
+                "Bahamas"
+              ],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Bahamas",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Florida homeports",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4sjst3f2s2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n4sjst3f2s2v",
+          "author": "@veronicatucker.bsky.social",
+          "posted_at": "2026-12-16T17:52:51.199Z",
+          "excerpt": "Carnival Festivale floats out from MEYER WERFT shipyard in Papenburg, Germany. Will debut May 2027 sailing from Port Canaveral, Fla The Excel-class ship will n…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival Festivale floats out",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Festivale"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "cunard",
+      "name": "Cunard",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4sapfrcyk2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/heizered.bsky.social/post/3n4sapfrcyk2v",
+          "author": "@heizered.bsky.social",
+          "posted_at": "2026-12-16T15:09:52.898Z",
+          "excerpt": "Marius is proud to provide every passanger the cunard experience.",
+          "sentiment": "positive",
+          "sentiment_reason": "proud to provide the Cunard experience",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 5,
+      "positive": 2,
+      "neutral": 1,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 5,
+          "positive": 2,
+          "neutral": 1,
+          "negative": 2,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Explorer of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4t2catmck2f",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/figmentsmagic.bsky.social/post/3n4t2catmck2f",
+              "author": "@figmentsmagic.bsky.social",
+              "posted_at": "2026-12-16T22:47:48.809Z",
+              "excerpt": "I have one from the same cruise on the same ship a year later. I got my very first Spirit Jersey on Explorer of the Seas.",
+              "sentiment": "positive",
+              "sentiment_reason": "fond memories of Explorer of the Seas",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Explorer of the Seas"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 4,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 2,
+          "net_score": -25,
+          "weighted_score": -25
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4tv272kcz25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/transitica.bsky.social/post/3n4tv272kcz25",
+          "author": "@transitica.bsky.social",
+          "posted_at": "2026-12-17T06:46:29.423093+00:00",
+          "excerpt": "Цены на интернет и напитки в круизах Carnival и Royal Caribbean стали «плавающими»: они зависят от сезона и маршрута. Чтобы сэкономить, бронируйте пакеты услуг…",
+          "sentiment": "negative",
+          "sentiment_reason": "Carnival and RC drink and Wi-Fi prices now dynamic",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4t2catmck2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/figmentsmagic.bsky.social/post/3n4t2catmck2f",
+          "author": "@figmentsmagic.bsky.social",
+          "posted_at": "2026-12-16T22:47:48.809Z",
+          "excerpt": "I have one from the same cruise on the same ship a year later. I got my very first Spirit Jersey on Explorer of the Seas.",
+          "sentiment": "positive",
+          "sentiment_reason": "fond memories of Explorer of the Seas",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Explorer of the Seas"
+          ],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4sc2e4c5c2l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4sc2e4c5c2l",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-16T15:33:54.001Z",
+          "excerpt": "Royal Caribbean's megaship expansion raises questions about the future of cruising www.royalcaribbeanblog.com/2026/12/16/f...",
+          "sentiment": "neutral",
+          "sentiment_reason": "RC megaship expansion raises questions",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 3,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 3,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "celebrity",
+      "name": "Celebrity Cruises",
+      "group": "Royal Caribbean Group",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4sunlu3j225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4sunlu3j225",
+          "author": "@shipbot.bsky.social",
+          "posted_at": "2026-12-16T21:06:45.931829Z",
+          "excerpt": "Celebrity Cruises Orders 2+4 for a New Class of Large Cruise Ships Maritime Executive · 16 Dec 2026 #CaribbeanSea #AtlanticOcean #Shipbuilding #ShippingIndustry",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity orders new large ship class",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4tlikhwvs2z",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/wolfdaddy747.bsky.social/post/3n4tlikhwvs2z",
+          "author": "@wolfdaddy747.bsky.social",
+          "posted_at": "2026-12-17T03:55:33.851Z",
+          "excerpt": "I guess that's night something you get on Norwegian Cruise Lines seafood night.",
+          "sentiment": "neutral",
+          "sentiment_reason": "NCL seafood night joke",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4sha2o64y2l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4sha2o64y2l",
+          "author": "@shipbot.bsky.social",
+          "posted_at": "2026-12-16T17:06:32.998476Z",
+          "excerpt": "MSC Cruises Wins Bid to Block U.S. Suit Over Trade Secrets Misuse gCaptain · 16 Dec 2026 #ShippingIndustry",
+          "sentiment": "neutral",
+          "sentiment_reason": "MSC wins bid to block U.S. suit",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "virgin",
+      "name": "Virgin Voyages",
+      "group": "Other",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4si7kylts2k",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/scuba49.bsky.social/post/3n4si7kylts2k",
+          "author": "@scuba49.bsky.social",
+          "posted_at": "2026-12-16T17:24:11.437Z",
+          "excerpt": "As with everything on Earth, there is some point when more becomes less. I love Virgin Voyages.",
+          "sentiment": "positive",
+          "sentiment_reason": "loves Virgin Voyages",
+          "rated_by": "model",
+          "brands": [
+            "virgin"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 2,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 67,
+          "weighted_score": 67
+        }
+      },
+      "net_score": 67,
+      "weighted_score": 67,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Adventure",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4sbg2ckq22s",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/holula.bsky.social/post/3n4sbg2ckq22s",
+              "author": "@holula.bsky.social",
+              "posted_at": "2026-12-16T15:22:32.630Z",
+              "excerpt": "Watching the special on the Disney Adventure and I soooo want to be in the room where they come up with ideas for the ships.",
+              "sentiment": "positive",
+              "sentiment_reason": "wants to work on Disney Adventure ideas",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Adventure"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4ssabicuc22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/latinoperv94.bsky.social/post/3n4ssabicuc22",
+          "author": "@latinoperv94.bsky.social",
+          "posted_at": "2026-12-16T20:23:32.446Z",
+          "excerpt": "On the Disney cruise with my son 🌀😈",
+          "sentiment": "positive",
+          "sentiment_reason": "on a Disney cruise with son",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4sevyg6pk2j",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/notesfromneverland.com/post/3n4sevyg6pk2j",
+          "author": "@notesfromneverland.com",
+          "posted_at": "2026-12-16T16:25:08.751Z",
+          "excerpt": "Disney Cruise Line is offering a new fireworks dessert party on more of its ships. The upcharge includes a reserved viewing space. notesfromneverland.com/disne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Disney expands fireworks dessert party",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Pricing, fees & value"
+          ]
+        }
+      ]
+    }
+  ],
+  "unattributed": {
+    "posts": 0,
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "standouts": {
+    "ships": [],
+    "destinations": []
+  },
+  "ships": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Carnival Festivale",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4sjst3f2s2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n4sjst3f2s2v",
+          "author": "@veronicatucker.bsky.social",
+          "posted_at": "2026-12-16T17:52:51.199Z",
+          "excerpt": "Carnival Festivale floats out from MEYER WERFT shipyard in Papenburg, Germany. Will debut May 2027 sailing from Port Canaveral, Fla The Excel-class ship will n…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival Festivale floats out",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Festivale"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Carnival Glory",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4ujzq4lvw2i",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4ujzq4lvw2i",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-17T13:02:07.962Z",
+          "excerpt": "Things to do in Nassau cruise port on your own: our self-guided walking tour off the Carnival Glory 🌴 Watch the full video: youtu.be/84FzJxPNRxc",
+          "sentiment": "positive",
+          "sentiment_reason": "self-guided Nassau tour off Carnival Glory",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Glory"
+          ],
+          "destinations": [
+            "Bahamas"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Adventure",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4sbg2ckq22s",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/holula.bsky.social/post/3n4sbg2ckq22s",
+          "author": "@holula.bsky.social",
+          "posted_at": "2026-12-16T15:22:32.630Z",
+          "excerpt": "Watching the special on the Disney Adventure and I soooo want to be in the room where they come up with ideas for the ships.",
+          "sentiment": "positive",
+          "sentiment_reason": "wants to work on Disney Adventure ideas",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Adventure"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Explorer of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4t2catmck2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/figmentsmagic.bsky.social/post/3n4t2catmck2f",
+          "author": "@figmentsmagic.bsky.social",
+          "posted_at": "2026-12-16T22:47:48.809Z",
+          "excerpt": "I have one from the same cruise on the same ship a year later. I got my very first Spirit Jersey on Explorer of the Seas.",
+          "sentiment": "positive",
+          "sentiment_reason": "fond memories of Explorer of the Seas",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Explorer of the Seas"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Sky Princess",
+      "brand": "princess",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4tbfpvtv22a",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4tbfpvtv22a",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-17T00:55:01.468Z",
+          "excerpt": "Sky Princess Guests Receive Free Sanctuary Access Upgrades. www.cruisehive.com/sky-princess... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "positive",
+          "sentiment_reason": "Sky Princess guests get free Sanctuary upgrades",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 6,
+      "positive": 3,
+      "neutral": 1,
+      "negative": 2,
+      "net_score": 17,
+      "weighted_score": 17,
+      "name": "Caribbean",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4tv272kcz25",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/transitica.bsky.social/post/3n4tv272kcz25",
+          "author": "@transitica.bsky.social",
+          "posted_at": "2026-12-17T06:46:29.423093+00:00",
+          "excerpt": "Цены на интернет и напитки в круизах Carnival и Royal Caribbean стали «плавающими»: они зависят от сезона и маршрута. Чтобы сэкономить, бронируйте пакеты услуг…",
+          "sentiment": "negative",
+          "sentiment_reason": "Carnival and RC drink and Wi-Fi prices now dynamic",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4uaemggds2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uaemggds2f",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-17T10:09:10.256Z",
+          "excerpt": "P&O Cruises Introduces More Than 40 New Caribbean Shore Experiences Across 14 Destinations 👇👇 cruise-news.net/po-cruises-exp… Images: © 2026 Carnival Corporati…",
+          "sentiment": "positive",
+          "sentiment_reason": "P&O adds 40+ Caribbean shore experiences",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Bahamas",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4ujzq4lvw2i",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4ujzq4lvw2i",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-17T13:02:07.962Z",
+          "excerpt": "Things to do in Nassau cruise port on your own: our self-guided walking tour off the Carnival Glory 🌴 Watch the full video: youtu.be/84FzJxPNRxc",
+          "sentiment": "positive",
+          "sentiment_reason": "self-guided Nassau tour off Carnival Glory",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Glory"
+          ],
+          "destinations": [
+            "Bahamas"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Florida homeports",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4sjst3f2s2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n4sjst3f2s2v",
+          "author": "@veronicatucker.bsky.social",
+          "posted_at": "2026-12-16T17:52:51.199Z",
+          "excerpt": "Carnival Festivale floats out from MEYER WERFT shipyard in Papenburg, Germany. Will debut May 2027 sailing from Port Canaveral, Fla The Excel-class ship will n…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival Festivale floats out",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Festivale"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "posts": 2,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1,
+      "net_score": -50,
+      "weighted_score": -50,
+      "label": "Pricing, fees & value",
+      "highlight": false,
+      "boost": 1.2,
+      "rank": 2.4,
+      "brands": [
+        "disney",
+        "princess"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4szoazt6c2l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/erinbraincandy.bsky.social/post/3n4szoazt6c2l",
+          "author": "@erinbraincandy.bsky.social",
+          "posted_at": "2026-12-16T22:36:37.925Z",
+          "excerpt": "When Princess Cruises announced their ChatGPT integration for cruise planning, I was really pleasantly surprised by how many of the comments were anti-AI and r…",
+          "sentiment": "negative",
+          "sentiment_reason": "skeptical of Princess ChatGPT planning",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Pricing, fees & value"
+          ]
+        },
+        {
+          "id": "bluesky:3n4sevyg6pk2j",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/notesfromneverland.com/post/3n4sevyg6pk2j",
+          "author": "@notesfromneverland.com",
+          "posted_at": "2026-12-16T16:25:08.751Z",
+          "excerpt": "Disney Cruise Line is offering a new fireworks dessert party on more of its ships. The upcharge includes a reserved viewing space. notesfromneverland.com/disne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Disney expands fireworks dessert party",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Pricing, fees & value"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "label": "Food & dining",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4sipocvcc22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4sipocvcc22",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-16T17:33:11.798Z",
+          "excerpt": "Royal Caribbean Cracks Down on Dining Cancellations. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "negative",
+          "sentiment_reason": "RC cracks down on dining cancellations",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "New ships & launches",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "celebrity"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4sjisczgp63",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4sjisczgp63",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-16T17:47:17.816Z",
+          "excerpt": "Celebrity Cruises new ship series: meet Nirvana 🚢 Celebrity's first new ship series since Edge in 2018. Ships due 2031 and 2033, with options for 4 more. cruis…",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity's first new class since Edge",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "New ships & launches"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n4sapfrcyk2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/heizered.bsky.social/post/3n4sapfrcyk2v",
+      "author": "@heizered.bsky.social",
+      "posted_at": "2026-12-16T15:09:52.898Z",
+      "excerpt": "Marius is proud to provide every passanger the cunard experience.",
+      "sentiment": "positive",
+      "sentiment_reason": "proud to provide the Cunard experience",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4sbg2ckq22s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/holula.bsky.social/post/3n4sbg2ckq22s",
+      "author": "@holula.bsky.social",
+      "posted_at": "2026-12-16T15:22:32.630Z",
+      "excerpt": "Watching the special on the Disney Adventure and I soooo want to be in the room where they come up with ideas for the ships.",
+      "sentiment": "positive",
+      "sentiment_reason": "wants to work on Disney Adventure ideas",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Adventure"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4sc2e4c5c2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4sc2e4c5c2l",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-16T15:33:54.001Z",
+      "excerpt": "Royal Caribbean's megaship expansion raises questions about the future of cruising www.royalcaribbeanblog.com/2026/12/16/f...",
+      "sentiment": "neutral",
+      "sentiment_reason": "RC megaship expansion raises questions",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4se5koql223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4se5koql223",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-16T16:11:29.045Z",
+      "excerpt": "Celebrity Cruises Orders Largest Ships Yet With New Nirvana Class. www.cruisehive.com/celebrity-cr... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity orders its largest ships yet",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4sevyg6pk2j",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/notesfromneverland.com/post/3n4sevyg6pk2j",
+      "author": "@notesfromneverland.com",
+      "posted_at": "2026-12-16T16:25:08.751Z",
+      "excerpt": "Disney Cruise Line is offering a new fireworks dessert party on more of its ships. The upcharge includes a reserved viewing space. notesfromneverland.com/disne…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Disney expands fireworks dessert party",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Pricing, fees & value"
+      ]
+    },
+    {
+      "id": "bluesky:3n4sha2o64y2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4sha2o64y2l",
+      "author": "@shipbot.bsky.social",
+      "posted_at": "2026-12-16T17:06:32.998476Z",
+      "excerpt": "MSC Cruises Wins Bid to Block U.S. Suit Over Trade Secrets Misuse gCaptain · 16 Dec 2026 #ShippingIndustry",
+      "sentiment": "neutral",
+      "sentiment_reason": "MSC wins bid to block U.S. suit",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4si7kylts2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/scuba49.bsky.social/post/3n4si7kylts2k",
+      "author": "@scuba49.bsky.social",
+      "posted_at": "2026-12-16T17:24:11.437Z",
+      "excerpt": "As with everything on Earth, there is some point when more becomes less. I love Virgin Voyages.",
+      "sentiment": "positive",
+      "sentiment_reason": "loves Virgin Voyages",
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4sipocvcc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4sipocvcc22",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-16T17:33:11.798Z",
+      "excerpt": "Royal Caribbean Cracks Down on Dining Cancellations. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "RC cracks down on dining cancellations",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Food & dining"
+      ]
+    },
+    {
+      "id": "bluesky:3n4sjisczgp63",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4sjisczgp63",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-16T17:47:17.816Z",
+      "excerpt": "Celebrity Cruises new ship series: meet Nirvana 🚢 Celebrity's first new ship series since Edge in 2018. Ships due 2031 and 2033, with options for 4 more. cruis…",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity's first new class since Edge",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "New ships & launches"
+      ]
+    },
+    {
+      "id": "bluesky:3n4sjst3f2s2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n4sjst3f2s2v",
+      "author": "@veronicatucker.bsky.social",
+      "posted_at": "2026-12-16T17:52:51.199Z",
+      "excerpt": "Carnival Festivale floats out from MEYER WERFT shipyard in Papenburg, Germany. Will debut May 2027 sailing from Port Canaveral, Fla The Excel-class ship will n…",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival Festivale floats out",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Festivale"
+      ],
+      "destinations": [
+        "Florida homeports"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ssabicuc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/latinoperv94.bsky.social/post/3n4ssabicuc22",
+      "author": "@latinoperv94.bsky.social",
+      "posted_at": "2026-12-16T20:23:32.446Z",
+      "excerpt": "On the Disney cruise with my son 🌀😈",
+      "sentiment": "positive",
+      "sentiment_reason": "on a Disney cruise with son",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ssfttr3v2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/byteseu.bsky.social/post/3n4ssfttr3v2r",
+      "author": "@byteseu.bsky.social",
+      "posted_at": "2026-12-16T20:26:36+00:00",
+      "excerpt": "Isla Tropicale Team Connects Coastal Cleanup With Environmental Education in Roatán – Carnival Corporation Ltd. https://www.byteseu.com/2593174/ Snapshots In J…",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival's Isla Tropicale team cleans up coast",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4sunlu3j225",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n4sunlu3j225",
+      "author": "@shipbot.bsky.social",
+      "posted_at": "2026-12-16T21:06:45.931829Z",
+      "excerpt": "Celebrity Cruises Orders 2+4 for a New Class of Large Cruise Ships Maritime Executive · 16 Dec 2026 #CaribbeanSea #AtlanticOcean #Shipbuilding #ShippingIndustry",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity orders new large ship class",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4szoazt6c2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/erinbraincandy.bsky.social/post/3n4szoazt6c2l",
+      "author": "@erinbraincandy.bsky.social",
+      "posted_at": "2026-12-16T22:36:37.925Z",
+      "excerpt": "When Princess Cruises announced their ChatGPT integration for cruise planning, I was really pleasantly surprised by how many of the comments were anti-AI and r…",
+      "sentiment": "negative",
+      "sentiment_reason": "skeptical of Princess ChatGPT planning",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Pricing, fees & value"
+      ]
+    },
+    {
+      "id": "bluesky:3n4t2catmck2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/figmentsmagic.bsky.social/post/3n4t2catmck2f",
+      "author": "@figmentsmagic.bsky.social",
+      "posted_at": "2026-12-16T22:47:48.809Z",
+      "excerpt": "I have one from the same cruise on the same ship a year later. I got my very first Spirit Jersey on Explorer of the Seas.",
+      "sentiment": "positive",
+      "sentiment_reason": "fond memories of Explorer of the Seas",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Explorer of the Seas"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4tbfpvtv22a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4tbfpvtv22a",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-17T00:55:01.468Z",
+      "excerpt": "Sky Princess Guests Receive Free Sanctuary Access Upgrades. www.cruisehive.com/sky-princess... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "Sky Princess guests get free Sanctuary upgrades",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Sky Princess"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4tlikhwvs2z",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/wolfdaddy747.bsky.social/post/3n4tlikhwvs2z",
+      "author": "@wolfdaddy747.bsky.social",
+      "posted_at": "2026-12-17T03:55:33.851Z",
+      "excerpt": "I guess that's night something you get on Norwegian Cruise Lines seafood night.",
+      "sentiment": "neutral",
+      "sentiment_reason": "NCL seafood night joke",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4tnr7wofc2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/darksilverhawk.bsky.social/post/3n4tnr7wofc2w",
+      "author": "@darksilverhawk.bsky.social",
+      "posted_at": "2026-12-17T04:36:12.274Z",
+      "excerpt": "I may have seriously screwed myself because now that we have sailed on Edge class I’m not sure I can ever go back to Royal Caribbean.",
+      "sentiment": "positive",
+      "sentiment_reason": "Edge class spoiled them for other ships",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4tv272kcz25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/transitica.bsky.social/post/3n4tv272kcz25",
+      "author": "@transitica.bsky.social",
+      "posted_at": "2026-12-17T06:46:29.423093+00:00",
+      "excerpt": "Цены на интернет и напитки в круизах Carnival и Royal Caribbean стали «плавающими»: они зависят от сезона и маршрута. Чтобы сэкономить, бронируйте пакеты услуг…",
+      "sentiment": "negative",
+      "sentiment_reason": "Carnival and RC drink and Wi-Fi prices now dynamic",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4uaemggds2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uaemggds2f",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-17T10:09:10.256Z",
+      "excerpt": "P&O Cruises Introduces More Than 40 New Caribbean Shore Experiences Across 14 Destinations 👇👇 cruise-news.net/po-cruises-exp… Images: © 2026 Carnival Corporati…",
+      "sentiment": "positive",
+      "sentiment_reason": "P&O adds 40+ Caribbean shore experiences",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4ujzq4lvw2i",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4ujzq4lvw2i",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-17T13:02:07.962Z",
+      "excerpt": "Things to do in Nassau cruise port on your own: our self-guided walking tour off the Carnival Glory 🌴 Watch the full video: youtu.be/84FzJxPNRxc",
+      "sentiment": "positive",
+      "sentiment_reason": "self-guided Nassau tour off Carnival Glory",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Glory"
+      ],
+      "destinations": [
+        "Bahamas"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4uoffp32a2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/seattlecourant.bsky.social/post/3n4uoffp32a2s",
+      "author": "@seattlecourant.bsky.social",
+      "posted_at": "2026-12-17T14:00:00.000Z",
+      "excerpt": "Carnival Corp. to pay $10.1M over pollution, including in WA #seattle #news",
+      "sentiment": "negative",
+      "sentiment_reason": "Carnival pays $10.1M over pollution",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    }
+  ]
+}
