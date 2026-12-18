@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"/>
   <link rel="self" type="application/atom+xml" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml"/>
   <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
   <author><name>Cruise News You Can Use</name><uri>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/</uri></author>
+  <entry>
+    <title>Cruise brief: Fri Dec 18, 2026</title>
+    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-18.html"/>
+    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-18.html</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>CCL Carnival beat its Q4 guidance and set full-year records. Q4 adjusted EPS was $0.24 against a $0.22 estimate, on revenue of $6.5 billion. Net yields rose 2.4% (2.9% excluding th…</summary>
+  </entry>
   <entry>
     <title>Cruise brief: Thu Dec 17, 2026</title>
     <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-17.html"/>
@@ -238,13 +246,5 @@
     <published>2026-11-09T00:00:00Z</published>
     <updated>2026-11-09T00:00:00Z</updated>
     <summary>Princess's Blue Friday sale runs through Dec 7, with up to 50% off fares, up to $400 in instant savings and free fares for third and fourth guests on select sailings. A past-guest …</summary>
-  </entry>
-  <entry>
-    <title>Cruise brief: Fri Nov 6, 2026</title>
-    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-06.html"/>
-    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-06.html</id>
-    <published>2026-11-06T00:00:00Z</published>
-    <updated>2026-11-06T00:00:00Z</updated>
-    <summary>Royal Caribbean opened its summer 2028 Caribbean program, which runs April–October with 11 ships. Four are Icon-class: Hero from Miami, Legend from Fort Lauderdale, Star from Port …</summary>
   </entry>
 </feed>

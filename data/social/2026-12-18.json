@@ -1,0 +1,2045 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:54:39Z",
+  "window": {
+    "since": "2026-12-17T15:00:00Z",
+    "until": "2026-12-18T15:00:00Z"
+  },
+  "config_version": 1,
+  "totals": {
+    "posts": 20,
+    "positive": 10,
+    "neutral": 7,
+    "negative": 3,
+    "net_score": 35,
+    "weighted_score": 35
+  },
+  "dropped": {
+    "muted": 0,
+    "disabled_platform": 0,
+    "empty": 0,
+    "duplicate": 0
+  },
+  "rated_by": {
+    "model": 20,
+    "lexicon": 0
+  },
+  "platforms": {
+    "x": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "X"
+    },
+    "threads": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Threads"
+    },
+    "bluesky": {
+      "posts": 20,
+      "positive": 10,
+      "neutral": 7,
+      "negative": 3,
+      "net_score": 35,
+      "weighted_score": 35,
+      "label": "Bluesky"
+    },
+    "instagram": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Instagram"
+    },
+    "facebook": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Facebook"
+    }
+  },
+  "brands": [
+    {
+      "posts": 4,
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 2,
+          "neutral": 2,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "carnival_corp",
+      "name": "Carnival Corporation (corporate & stock)",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4x6of6qoz2a",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/quant-hub.bsky.social/post/3n4x6of6qoz2a",
+          "author": "@quant-hub.bsky.social",
+          "posted_at": "2026-12-18T14:16:49.107608+00:00",
+          "excerpt": "🚨 $CCL On December 18, 2026 , Carnival Corporation Ltd. issued a press release entitled “ CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL…",
+          "sentiment": "positive",
+          "sentiment_reason": "Carnival outperforms guidance with record year",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4x43nf5v42x",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/dadstreetfinance.substack.com/post/3n4x43nf5v42x",
+          "author": "@dadstreetfinance.substack.com",
+          "posted_at": "2026-12-18T13:30:33.288860Z",
+          "excerpt": "1/ Carnival $CCL reports earnings before the open to lead the morning board, and Uranium Royalty $UROY waits until after the close. The one number that matters…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Carnival reports before the open",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "princess",
+      "name": "Princess Cruises",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Sky Princess",
+          "brand": "princess",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4xaew7jrk2y",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-18T14:47:19.734Z",
+              "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+              "sentiment": "neutral",
+              "sentiment_reason": "Cruise Hive news video roundup",
+              "rated_by": "model",
+              "brands": [
+                "princess",
+                "rci"
+              ],
+              "ships": [
+                "Sky Princess"
+              ],
+              "destinations": [
+                "Caribbean"
+              ],
+              "topics": [
+                "Pricing, fees & value",
+                "Food & dining"
+              ]
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4xaew7jrk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-18T14:47:19.734Z",
+          "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "princess",
+            "rci"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Pricing, fees & value",
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4uusxgfis2n",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/alaskan-dreams.bsky.social/post/3n4uusxgfis2n",
+          "author": "@alaskan-dreams.bsky.social",
+          "posted_at": "2026-12-17T16:15:06.392Z",
+          "excerpt": "they turned towards exhaust scrubbers ,they did not want to abide to low sulfur fuels...that cost more . i know it should be required everywhere on a federal l…",
+          "sentiment": "negative",
+          "sentiment_reason": "scrubbers chosen over cleaner fuel",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "cunard",
+      "name": "Cunard",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Queen Mary 2",
+          "brand": "cunard",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4urbnfsjs2o",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4urbnfsjs2o",
+              "author": "@cruiserhacks.com",
+              "posted_at": "2026-12-17T15:11:44.236Z",
+              "excerpt": "Did you know? Your dog or cat can cross the Atlantic Ocean on a cruise ship. Queen Mary 2 has 24 kennels for pets on trips between New York and England. You bo…",
+              "sentiment": "positive",
+              "sentiment_reason": "Queen Mary 2 has kennels for pets",
+              "rated_by": "model",
+              "brands": [
+                "cunard"
+              ],
+              "ships": [
+                "Queen Mary 2"
+              ],
+              "destinations": [],
+              "topics": [
+                "Cabins & ship condition"
+              ]
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4urbnfsjs2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4urbnfsjs2o",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-17T15:11:44.236Z",
+          "excerpt": "Did you know? Your dog or cat can cross the Atlantic Ocean on a cruise ship. Queen Mary 2 has 24 kennels for pets on trips between New York and England. You bo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Queen Mary 2 has kennels for pets",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Mary 2"
+          ],
+          "destinations": [],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 4,
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 2,
+          "neutral": 2,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Legend of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4voz7e3nk2o",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/jaxxmarczyk.bsky.social/post/3n4voz7e3nk2o",
+              "author": "@jaxxmarczyk.bsky.social",
+              "posted_at": "2026-12-18T00:03:53.317Z",
+              "excerpt": "Legend of the Seas departing Port Everglades (Dec 12, 2026) www.youtube.com/watch?v=QH_x...",
+              "sentiment": "positive",
+              "sentiment_reason": "Legend of the Seas departure video",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Legend of the Seas"
+              ],
+              "destinations": [
+                "Florida homeports"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Serenade of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4x2i26xpdel",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4x2i26xpdel",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-18T13:01:44.796Z",
+              "excerpt": "Costa Maya cruise port in July: many beach clubs were closed for seaweed, so we stayed by the port with its pools, shops and flamingos. Then a Cozumel day pass…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Costa Maya port day amid seaweed",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Serenade of the Seas"
+              ],
+              "destinations": [
+                "Caribbean",
+                "Cozumel"
+              ],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 3,
+          "positive": 1,
+          "neutral": 2,
+          "negative": 0,
+          "net_score": 33,
+          "weighted_score": 33
+        },
+        {
+          "name": "Florida homeports",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        },
+        {
+          "name": "Cozumel",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4voz7e3nk2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jaxxmarczyk.bsky.social/post/3n4voz7e3nk2o",
+          "author": "@jaxxmarczyk.bsky.social",
+          "posted_at": "2026-12-18T00:03:53.317Z",
+          "excerpt": "Legend of the Seas departing Port Everglades (Dec 12, 2026) www.youtube.com/watch?v=QH_x...",
+          "sentiment": "positive",
+          "sentiment_reason": "Legend of the Seas departure video",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Legend of the Seas"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4xaew7jrk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-18T14:47:19.734Z",
+          "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "princess",
+            "rci"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Pricing, fees & value",
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "celebrity",
+      "name": "Celebrity Cruises",
+      "group": "Royal Caribbean Group",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4wfsolcin2x",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/olivia12-39.bsky.social/post/3n4wfsolcin2x",
+          "author": "@olivia12-39.bsky.social",
+          "posted_at": "2026-12-18T06:51:50.266Z",
+          "excerpt": "Celebrity Cruises just announced massive new ships unlike anything in its fleet. Get ready because this brand new ship class is slated to make its official deb…",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity's massive new ships",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "New ships & launches"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Norwegian Bliss",
+          "brand": "ncl",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4uv6fzb7227",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uv6fzb7227",
+              "author": "@cruise-news.bsky.social",
+              "posted_at": "2026-12-17T16:21:30.788Z",
+              "excerpt": "Norwegian Cruise Line Opens Winter 2028/2029 Cruises For Sale, Headlined By The Asia-Pacific Debut Of Norwegian Bliss 👇👇 cruise-news.net/norwegian-crui… Images…",
+              "sentiment": "positive",
+              "sentiment_reason": "NCL opens winter 2028-29 with Bliss in Asia",
+              "rated_by": "model",
+              "brands": [
+                "ncl"
+              ],
+              "ships": [
+                "Norwegian Bliss"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Norwegian Pearl",
+          "brand": "ncl",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4vnvpn52225",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4vnvpn52225",
+              "author": "@lgbtqiatravel.bsky.social",
+              "posted_at": "2026-12-17T23:44:02.423Z",
+              "excerpt": "PRIDE @ SEA: Philly Edition 🏳️‍🌈🚢 Roundtrip from Philly to Bermuda & Virginia Beach on the Norwegian Pearl! 📅 June 10–17, 2027 (7 nights) | LGBTQIA+ & allies ✨…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Pride cruise on Norwegian Pearl",
+              "rated_by": "model",
+              "brands": [
+                "ncl"
+              ],
+              "ships": [
+                "Norwegian Pearl"
+              ],
+              "destinations": [
+                "Bermuda"
+              ],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Bermuda",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4uv6fzb7227",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uv6fzb7227",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-17T16:21:30.788Z",
+          "excerpt": "Norwegian Cruise Line Opens Winter 2028/2029 Cruises For Sale, Headlined By The Asia-Pacific Debut Of Norwegian Bliss 👇👇 cruise-news.net/norwegian-crui… Images…",
+          "sentiment": "positive",
+          "sentiment_reason": "NCL opens winter 2028-29 with Bliss in Asia",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Bliss"
+          ],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4vnvpn52225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4vnvpn52225",
+          "author": "@lgbtqiatravel.bsky.social",
+          "posted_at": "2026-12-17T23:44:02.423Z",
+          "excerpt": "PRIDE @ SEA: Philly Edition 🏳️‍🌈🚢 Roundtrip from Philly to Bermuda & Virginia Beach on the Norwegian Pearl! 📅 June 10–17, 2027 (7 nights) | LGBTQIA+ & allies ✨…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Pride cruise on Norwegian Pearl",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Pearl"
+          ],
+          "destinations": [
+            "Bermuda"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100,
+          "name": "MSC World Asia",
+          "brand": "msc",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4vmgcrgjs2f",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n4vmgcrgjs2f",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-17T23:17:31.883Z",
+              "excerpt": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac. www.cruisehive.com/msc-world-as... #cruise #cruises #cruisenews #travelnews",
+              "sentiment": "negative",
+              "sentiment_reason": "MSC World Asia guest dies after medevac",
+              "rated_by": "model",
+              "brands": [
+                "msc"
+              ],
+              "ships": [
+                "MSC World Asia"
+              ],
+              "destinations": [],
+              "topics": [
+                "Safety & incidents"
+              ]
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4vmgcrgjs2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4vmgcrgjs2f",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-17T23:17:31.883Z",
+          "excerpt": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac. www.cruisehive.com/msc-world-as... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "negative",
+          "sentiment_reason": "MSC World Asia guest dies after medevac",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [
+            "MSC World Asia"
+          ],
+          "destinations": [],
+          "topics": [
+            "Safety & incidents"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "virgin",
+      "name": "Virgin Voyages",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Scarlet Lady",
+          "brand": "virgin",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n4x3xjwmh22r",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/bearcruisedotcom.bsky.social/post/3n4x3xjwmh22r",
+              "author": "@bearcruisedotcom.bsky.social",
+              "posted_at": "2026-12-18T13:28:15.676Z",
+              "excerpt": "New Cruise Announcement for 2028! Join us February 19–26, 2028, aboard Virgin Voyages’ fabulous Scarlet Lady - St. Maarten, Aruba, Curaçao, & San Juan, Puerto…",
+              "sentiment": "positive",
+              "sentiment_reason": "group cruise on Scarlet Lady",
+              "rated_by": "model",
+              "brands": [
+                "virgin"
+              ],
+              "ships": [
+                "Scarlet Lady"
+              ],
+              "destinations": [
+                "Caribbean"
+              ],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4x3xjwmh22r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/bearcruisedotcom.bsky.social/post/3n4x3xjwmh22r",
+          "author": "@bearcruisedotcom.bsky.social",
+          "posted_at": "2026-12-18T13:28:15.676Z",
+          "excerpt": "New Cruise Announcement for 2028! Join us February 19–26, 2028, aboard Virgin Voyages’ fabulous Scarlet Lady - St. Maarten, Aruba, Curaçao, & San Juan, Puerto…",
+          "sentiment": "positive",
+          "sentiment_reason": "group cruise on Scarlet Lady",
+          "rated_by": "model",
+          "brands": [
+            "virgin"
+          ],
+          "ships": [
+            "Scarlet Lady"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 5,
+      "positive": 2,
+      "neutral": 2,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 5,
+          "positive": 2,
+          "neutral": 2,
+          "negative": 1,
+          "net_score": 20,
+          "weighted_score": 20
+        }
+      },
+      "net_score": 20,
+      "weighted_score": 20,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n4va55qso226",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/blogmickey.com/post/3n4va55qso226",
+          "author": "@blogmickey.com",
+          "posted_at": "2026-12-17T19:37:39.727Z",
+          "excerpt": "Disney Cruise Line is now offering a paid fireworks viewing area, complete with a dessert party. Social media reports say that the offering is available on mul…",
+          "sentiment": "negative",
+          "sentiment_reason": "Disney charging for fireworks viewing",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4utvsgazc2z",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/thegaygaston.bsky.social/post/3n4utvsgazc2z",
+          "author": "@thegaygaston.bsky.social",
+          "posted_at": "2026-12-17T15:58:48.060Z",
+          "excerpt": "Come on a disney cruise with us! 🐭🚢🌈www.TheGayGetaway.com Nov 11-15, 2027 🎄 Booking now!",
+          "sentiment": "positive",
+          "sentiment_reason": "group Disney cruise promo",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4x6y7ljss2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/blogmickey.com/post/3n4x6y7ljss2v",
+          "author": "@blogmickey.com",
+          "posted_at": "2026-12-18T14:22:19.614Z",
+          "excerpt": "Morning Brief: Disney Cruise Line is rolling out a paid fireworks dessert party, Delta Air Lines joins the Luggage Transfer service, and more 🔗 blogmickey.com/…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Disney rolling out paid fireworks party",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "unattributed": {
+    "posts": 0,
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "standouts": {
+    "ships": [],
+    "destinations": [
+      {
+        "posts": 4,
+        "positive": 2,
+        "neutral": 2,
+        "negative": 0,
+        "net_score": 50,
+        "weighted_score": 50,
+        "name": "Caribbean",
+        "standout": true,
+        "samples": [
+          {
+            "id": "bluesky:3n4uuun7lms2j",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4uuun7lms2j",
+            "author": "@royalcaribbeanblog.bsky.social",
+            "posted_at": "2026-12-17T16:16:02.792Z",
+            "excerpt": "The best things I did on Royal Caribbean cruises in 2026 www.royalcaribbeanblog.com/2026/12/17/b...",
+            "sentiment": "positive",
+            "sentiment_reason": "best Royal Caribbean experiences of 2026",
+            "rated_by": "model",
+            "brands": [
+              "rci"
+            ],
+            "ships": [],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": []
+          },
+          {
+            "id": "bluesky:3n4xaew7jrk2y",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+            "author": "@cruisehive.com",
+            "posted_at": "2026-12-18T14:47:19.734Z",
+            "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+            "sentiment": "neutral",
+            "sentiment_reason": "Cruise Hive news video roundup",
+            "rated_by": "model",
+            "brands": [
+              "princess",
+              "rci"
+            ],
+            "ships": [
+              "Sky Princess"
+            ],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": [
+              "Pricing, fees & value",
+              "Food & dining"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ships": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Legend of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4voz7e3nk2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jaxxmarczyk.bsky.social/post/3n4voz7e3nk2o",
+          "author": "@jaxxmarczyk.bsky.social",
+          "posted_at": "2026-12-18T00:03:53.317Z",
+          "excerpt": "Legend of the Seas departing Port Everglades (Dec 12, 2026) www.youtube.com/watch?v=QH_x...",
+          "sentiment": "positive",
+          "sentiment_reason": "Legend of the Seas departure video",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Legend of the Seas"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "name": "MSC World Asia",
+      "brand": "msc",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4vmgcrgjs2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4vmgcrgjs2f",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-17T23:17:31.883Z",
+          "excerpt": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac. www.cruisehive.com/msc-world-as... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "negative",
+          "sentiment_reason": "MSC World Asia guest dies after medevac",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [
+            "MSC World Asia"
+          ],
+          "destinations": [],
+          "topics": [
+            "Safety & incidents"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Norwegian Bliss",
+      "brand": "ncl",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4uv6fzb7227",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uv6fzb7227",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-17T16:21:30.788Z",
+          "excerpt": "Norwegian Cruise Line Opens Winter 2028/2029 Cruises For Sale, Headlined By The Asia-Pacific Debut Of Norwegian Bliss 👇👇 cruise-news.net/norwegian-crui… Images…",
+          "sentiment": "positive",
+          "sentiment_reason": "NCL opens winter 2028-29 with Bliss in Asia",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Bliss"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Norwegian Pearl",
+      "brand": "ncl",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4vnvpn52225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4vnvpn52225",
+          "author": "@lgbtqiatravel.bsky.social",
+          "posted_at": "2026-12-17T23:44:02.423Z",
+          "excerpt": "PRIDE @ SEA: Philly Edition 🏳️‍🌈🚢 Roundtrip from Philly to Bermuda & Virginia Beach on the Norwegian Pearl! 📅 June 10–17, 2027 (7 nights) | LGBTQIA+ & allies ✨…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Pride cruise on Norwegian Pearl",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Pearl"
+          ],
+          "destinations": [
+            "Bermuda"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Queen Mary 2",
+      "brand": "cunard",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4urbnfsjs2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4urbnfsjs2o",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-17T15:11:44.236Z",
+          "excerpt": "Did you know? Your dog or cat can cross the Atlantic Ocean on a cruise ship. Queen Mary 2 has 24 kennels for pets on trips between New York and England. You bo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Queen Mary 2 has kennels for pets",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Mary 2"
+          ],
+          "destinations": [],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Scarlet Lady",
+      "brand": "virgin",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4x3xjwmh22r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/bearcruisedotcom.bsky.social/post/3n4x3xjwmh22r",
+          "author": "@bearcruisedotcom.bsky.social",
+          "posted_at": "2026-12-18T13:28:15.676Z",
+          "excerpt": "New Cruise Announcement for 2028! Join us February 19–26, 2028, aboard Virgin Voyages’ fabulous Scarlet Lady - St. Maarten, Aruba, Curaçao, & San Juan, Puerto…",
+          "sentiment": "positive",
+          "sentiment_reason": "group cruise on Scarlet Lady",
+          "rated_by": "model",
+          "brands": [
+            "virgin"
+          ],
+          "ships": [
+            "Scarlet Lady"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Serenade of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4x2i26xpdel",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4x2i26xpdel",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-18T13:01:44.796Z",
+          "excerpt": "Costa Maya cruise port in July: many beach clubs were closed for seaweed, so we stayed by the port with its pools, shops and flamingos. Then a Cozumel day pass…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Costa Maya port day amid seaweed",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Serenade of the Seas"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Cozumel"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Sky Princess",
+      "brand": "princess",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4xaew7jrk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-18T14:47:19.734Z",
+          "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "princess",
+            "rci"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Pricing, fees & value",
+            "Food & dining"
+          ]
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 4,
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0,
+      "net_score": 50,
+      "weighted_score": 50,
+      "name": "Caribbean",
+      "standout": true,
+      "samples": [
+        {
+          "id": "bluesky:3n4uuun7lms2j",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4uuun7lms2j",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-17T16:16:02.792Z",
+          "excerpt": "The best things I did on Royal Caribbean cruises in 2026 www.royalcaribbeanblog.com/2026/12/17/b...",
+          "sentiment": "positive",
+          "sentiment_reason": "best Royal Caribbean experiences of 2026",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n4xaew7jrk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-18T14:47:19.734Z",
+          "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "princess",
+            "rci"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Pricing, fees & value",
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Bermuda",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4vnvpn52225",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4vnvpn52225",
+          "author": "@lgbtqiatravel.bsky.social",
+          "posted_at": "2026-12-17T23:44:02.423Z",
+          "excerpt": "PRIDE @ SEA: Philly Edition 🏳️‍🌈🚢 Roundtrip from Philly to Bermuda & Virginia Beach on the Norwegian Pearl! 📅 June 10–17, 2027 (7 nights) | LGBTQIA+ & allies ✨…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Pride cruise on Norwegian Pearl",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [
+            "Norwegian Pearl"
+          ],
+          "destinations": [
+            "Bermuda"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Cozumel",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4x2i26xpdel",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4x2i26xpdel",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-18T13:01:44.796Z",
+          "excerpt": "Costa Maya cruise port in July: many beach clubs were closed for seaweed, so we stayed by the port with its pools, shops and flamingos. Then a Cozumel day pass…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Costa Maya port day amid seaweed",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Serenade of the Seas"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Cozumel"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Florida homeports",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n4voz7e3nk2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jaxxmarczyk.bsky.social/post/3n4voz7e3nk2o",
+          "author": "@jaxxmarczyk.bsky.social",
+          "posted_at": "2026-12-18T00:03:53.317Z",
+          "excerpt": "Legend of the Seas departing Port Everglades (Dec 12, 2026) www.youtube.com/watch?v=QH_x...",
+          "sentiment": "positive",
+          "sentiment_reason": "Legend of the Seas departure video",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Legend of the Seas"
+          ],
+          "destinations": [
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "label": "Safety & incidents",
+      "highlight": true,
+      "boost": 1.5,
+      "rank": 1.5,
+      "brands": [
+        "msc"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4vmgcrgjs2f",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4vmgcrgjs2f",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-17T23:17:31.883Z",
+          "excerpt": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac. www.cruisehive.com/msc-world-as... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "negative",
+          "sentiment_reason": "MSC World Asia guest dies after medevac",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [
+            "MSC World Asia"
+          ],
+          "destinations": [],
+          "topics": [
+            "Safety & incidents"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Pricing, fees & value",
+      "highlight": false,
+      "boost": 1.2,
+      "rank": 1.2,
+      "brands": [
+        "princess",
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4xaew7jrk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-18T14:47:19.734Z",
+          "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "princess",
+            "rci"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Pricing, fees & value",
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "Cabins & ship condition",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "cunard"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4urbnfsjs2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4urbnfsjs2o",
+          "author": "@cruiserhacks.com",
+          "posted_at": "2026-12-17T15:11:44.236Z",
+          "excerpt": "Did you know? Your dog or cat can cross the Atlantic Ocean on a cruise ship. Queen Mary 2 has 24 kennels for pets on trips between New York and England. You bo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Queen Mary 2 has kennels for pets",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Mary 2"
+          ],
+          "destinations": [],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Food & dining",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "princess",
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4xaew7jrk2y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-18T14:47:19.734Z",
+          "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "neutral",
+          "sentiment_reason": "Cruise Hive news video roundup",
+          "rated_by": "model",
+          "brands": [
+            "princess",
+            "rci"
+          ],
+          "ships": [
+            "Sky Princess"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Pricing, fees & value",
+            "Food & dining"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "New ships & launches",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "celebrity"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n4wfsolcin2x",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/olivia12-39.bsky.social/post/3n4wfsolcin2x",
+          "author": "@olivia12-39.bsky.social",
+          "posted_at": "2026-12-18T06:51:50.266Z",
+          "excerpt": "Celebrity Cruises just announced massive new ships unlike anything in its fleet. Get ready because this brand new ship class is slated to make its official deb…",
+          "sentiment": "positive",
+          "sentiment_reason": "Celebrity's massive new ships",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "New ships & launches"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n4urbnfsjs2o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiserhacks.com/post/3n4urbnfsjs2o",
+      "author": "@cruiserhacks.com",
+      "posted_at": "2026-12-17T15:11:44.236Z",
+      "excerpt": "Did you know? Your dog or cat can cross the Atlantic Ocean on a cruise ship. Queen Mary 2 has 24 kennels for pets on trips between New York and England. You bo…",
+      "sentiment": "positive",
+      "sentiment_reason": "Queen Mary 2 has kennels for pets",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Mary 2"
+      ],
+      "destinations": [],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n4utvsgazc2z",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thegaygaston.bsky.social/post/3n4utvsgazc2z",
+      "author": "@thegaygaston.bsky.social",
+      "posted_at": "2026-12-17T15:58:48.060Z",
+      "excerpt": "Come on a disney cruise with us! 🐭🚢🌈www.TheGayGetaway.com Nov 11-15, 2027 🎄 Booking now!",
+      "sentiment": "positive",
+      "sentiment_reason": "group Disney cruise promo",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4uusxgfis2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/alaskan-dreams.bsky.social/post/3n4uusxgfis2n",
+      "author": "@alaskan-dreams.bsky.social",
+      "posted_at": "2026-12-17T16:15:06.392Z",
+      "excerpt": "they turned towards exhaust scrubbers ,they did not want to abide to low sulfur fuels...that cost more . i know it should be required everywhere on a federal l…",
+      "sentiment": "negative",
+      "sentiment_reason": "scrubbers chosen over cleaner fuel",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4uuun7lms2j",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n4uuun7lms2j",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-17T16:16:02.792Z",
+      "excerpt": "The best things I did on Royal Caribbean cruises in 2026 www.royalcaribbeanblog.com/2026/12/17/b...",
+      "sentiment": "positive",
+      "sentiment_reason": "best Royal Caribbean experiences of 2026",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4uv6fzb7227",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n4uv6fzb7227",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-17T16:21:30.788Z",
+      "excerpt": "Norwegian Cruise Line Opens Winter 2028/2029 Cruises For Sale, Headlined By The Asia-Pacific Debut Of Norwegian Bliss 👇👇 cruise-news.net/norwegian-crui… Images…",
+      "sentiment": "positive",
+      "sentiment_reason": "NCL opens winter 2028-29 with Bliss in Asia",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Bliss"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4va55qso226",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/blogmickey.com/post/3n4va55qso226",
+      "author": "@blogmickey.com",
+      "posted_at": "2026-12-17T19:37:39.727Z",
+      "excerpt": "Disney Cruise Line is now offering a paid fireworks viewing area, complete with a dessert party. Social media reports say that the offering is available on mul…",
+      "sentiment": "negative",
+      "sentiment_reason": "Disney charging for fireworks viewing",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4vmgcrgjs2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4vmgcrgjs2f",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-17T23:17:31.883Z",
+      "excerpt": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac. www.cruisehive.com/msc-world-as... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "MSC World Asia guest dies after medevac",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC World Asia"
+      ],
+      "destinations": [],
+      "topics": [
+        "Safety & incidents"
+      ]
+    },
+    {
+      "id": "bluesky:3n4vnvpn52225",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/lgbtqiatravel.bsky.social/post/3n4vnvpn52225",
+      "author": "@lgbtqiatravel.bsky.social",
+      "posted_at": "2026-12-17T23:44:02.423Z",
+      "excerpt": "PRIDE @ SEA: Philly Edition 🏳️‍🌈🚢 Roundtrip from Philly to Bermuda & Virginia Beach on the Norwegian Pearl! 📅 June 10–17, 2027 (7 nights) | LGBTQIA+ & allies ✨…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Pride cruise on Norwegian Pearl",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Pearl"
+      ],
+      "destinations": [
+        "Bermuda"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4voz7e3nk2o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jaxxmarczyk.bsky.social/post/3n4voz7e3nk2o",
+      "author": "@jaxxmarczyk.bsky.social",
+      "posted_at": "2026-12-18T00:03:53.317Z",
+      "excerpt": "Legend of the Seas departing Port Everglades (Dec 12, 2026) www.youtube.com/watch?v=QH_x...",
+      "sentiment": "positive",
+      "sentiment_reason": "Legend of the Seas departure video",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Legend of the Seas"
+      ],
+      "destinations": [
+        "Florida homeports"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4w32bhcpc2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4w32bhcpc2m",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-18T03:39:13.977Z",
+      "excerpt": "Disney Cruise Line Tests Elite New Option for Fireworks Viewing. www.cruisehive.com/disney-cruis... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "Disney tests elite fireworks viewing",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4wfsolcin2x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/olivia12-39.bsky.social/post/3n4wfsolcin2x",
+      "author": "@olivia12-39.bsky.social",
+      "posted_at": "2026-12-18T06:51:50.266Z",
+      "excerpt": "Celebrity Cruises just announced massive new ships unlike anything in its fleet. Get ready because this brand new ship class is slated to make its official deb…",
+      "sentiment": "positive",
+      "sentiment_reason": "Celebrity's massive new ships",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "New ships & launches"
+      ]
+    },
+    {
+      "id": "bluesky:3n4wy2vwqgs2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/linmamaof2.bsky.social/post/3n4wy2vwqgs2w",
+      "author": "@linmamaof2.bsky.social",
+      "posted_at": "2026-12-18T12:18:33.954Z",
+      "excerpt": "🩷🥹 And yes ... We have a Disney cruise booked next month ... She and the hubs planned it and booked it to celebrate the holiday season, and the 4 of us all bei…",
+      "sentiment": "positive",
+      "sentiment_reason": "family Disney cruise booked",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x2i26xpdel",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n4x2i26xpdel",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-18T13:01:44.796Z",
+      "excerpt": "Costa Maya cruise port in July: many beach clubs were closed for seaweed, so we stayed by the port with its pools, shops and flamingos. Then a Cozumel day pass…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Costa Maya port day amid seaweed",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Serenade of the Seas"
+      ],
+      "destinations": [
+        "Caribbean",
+        "Cozumel"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x2p5c7wp22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n4x2p5c7wp22",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-18T13:05:40.000Z",
+      "excerpt": "$CCL: Carnival reports earnings this morning, Fri Dec 18, before the open. Dark pool volume ran 1.4x normal on Dec 17. Date as scheduled by the company; it can…",
+      "sentiment": "neutral",
+      "sentiment_reason": "CCL dark-pool volume ahead of earnings",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x3xjwmh22r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/bearcruisedotcom.bsky.social/post/3n4x3xjwmh22r",
+      "author": "@bearcruisedotcom.bsky.social",
+      "posted_at": "2026-12-18T13:28:15.676Z",
+      "excerpt": "New Cruise Announcement for 2028! Join us February 19–26, 2028, aboard Virgin Voyages’ fabulous Scarlet Lady - St. Maarten, Aruba, Curaçao, & San Juan, Puerto…",
+      "sentiment": "positive",
+      "sentiment_reason": "group cruise on Scarlet Lady",
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [
+        "Scarlet Lady"
+      ],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x43nf5v42x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/dadstreetfinance.substack.com/post/3n4x43nf5v42x",
+      "author": "@dadstreetfinance.substack.com",
+      "posted_at": "2026-12-18T13:30:33.288860Z",
+      "excerpt": "1/ Carnival $CCL reports earnings before the open to lead the morning board, and Uranium Royalty $UROY waits until after the close. The one number that matters…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Carnival reports before the open",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x6nvxgqs22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/livesquawknews.bsky.social/post/3n4x6nvxgqs22",
+      "author": "@livesquawknews.bsky.social",
+      "posted_at": "2026-12-18T14:16:33.976Z",
+      "excerpt": "$CCL | Carnival Q4 Earnings - Adj EPS: 24c (est 22c) - Revenue: $6.46B (est $6.47B) - Adj EBITDA: $1.33B (est $1.32B) - Adj Net Income: $320M (est $296.7M)",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival Q4 beats EPS estimate",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x6of6qoz2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/quant-hub.bsky.social/post/3n4x6of6qoz2a",
+      "author": "@quant-hub.bsky.social",
+      "posted_at": "2026-12-18T14:16:49.107608+00:00",
+      "excerpt": "🚨 $CCL On December 18, 2026 , Carnival Corporation Ltd. issued a press release entitled “ CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL…",
+      "sentiment": "positive",
+      "sentiment_reason": "Carnival outperforms guidance with record year",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4x6y7ljss2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/blogmickey.com/post/3n4x6y7ljss2v",
+      "author": "@blogmickey.com",
+      "posted_at": "2026-12-18T14:22:19.614Z",
+      "excerpt": "Morning Brief: Disney Cruise Line is rolling out a paid fireworks dessert party, Delta Air Lines joins the Luggage Transfer service, and more 🔗 blogmickey.com/…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Disney rolling out paid fireworks party",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n4xaew7jrk2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n4xaew7jrk2y",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-18T14:47:19.734Z",
+      "excerpt": "Cruise Ship Overboard, Royal Caribbean Dining Fees, & Free Sky Princess Upgrades. youtu.be/B3lMRaDgz38 #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "Cruise Hive news video roundup",
+      "rated_by": "model",
+      "brands": [
+        "princess",
+        "rci"
+      ],
+      "ships": [
+        "Sky Princess"
+      ],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Pricing, fees & value",
+        "Food & dining"
+      ]
+    }
+  ]
+}
