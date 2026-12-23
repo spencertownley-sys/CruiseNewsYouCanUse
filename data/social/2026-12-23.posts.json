@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-23",
+  "window": {
+    "since": "2026-12-22T15:00:00Z",
+    "until": "2026-12-23T15:00:00Z"
+  },
+  "_instructions": "Fill 'posts' with public posts published inside the window. Every post needs platform, url, author, text and a sentiment of positive / neutral / negative with a short sentiment_reason. Run the queries below (web search; Bluesky can also use `fetch`). Skip ads, job posts and giveaways. Keep the text as posted; the scorer makes the excerpts.",
+  "_queries": [
+    {
+      "platform": "x",
+      "query": "site:x.com \"Princess Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Holland America\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Seabourn\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"MSC Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Disney Cruise\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Princess Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Carnival\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Holland America\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Seabourn\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Royal Caribbean\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Celebrity Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"MSC Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Virgin Voyages\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Disney Cruise\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Princess Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Carnival\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Holland America\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Seabourn\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Royal Caribbean\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Celebrity Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"MSC Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Virgin Voyages\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Disney Cruise\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Princess Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Holland America\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Seabourn\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"MSC Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Disney Cruise\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Princess Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Holland America\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Seabourn\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"MSC Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Disney Cruise\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "all",
+      "query": "cruise norovirus"
+    },
+    {
+      "platform": "all",
+      "query": "cruise outbreak"
+    },
+    {
+      "platform": "all",
+      "query": "cruise itinerary change"
+    },
+    {
+      "platform": "all",
+      "query": "cruise missed port"
+    },
+    {
+      "platform": "all",
+      "query": "cruise man overboard"
+    },
+    {
+      "platform": "all",
+      "query": "cruise medical evacuation"
+    }
+  ],
+  "_focus_highlights": [
+    "Norovirus & illness",
+    "Itinerary changes & weather",
+    "Safety & incidents"
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n5dd577bec2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5dd577bec2h",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-23T10:08:38.806Z",
+      "text": "Race Across The World’s Trish Fenton To Marry On P&O Cruises Britannia Just 107 Days After Getting Engaged\n👇👇\ncruise-news.net/po-cruises-wed…\n\nImages: © 2026 Carnival Corporation All rights reserved.",
+      "sentiment": "positive",
+      "sentiment_reason": "celebrity wedding on Britannia",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5broofhss2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/suitrats.bsky.social/post/3n5broofhss2w",
+      "author": "@suitrats.bsky.social",
+      "posted_at": "2026-12-22T19:23:38.079Z",
+      "text": "Princess Cruises is the cruise line from The Love Boat. In 2013 a 27-year-old engineer found a hose in one of their engine rooms. It sent oily water into the sea. He filmed it with his phone. When the inspectors came aboard, the pipe was gone.",
+      "sentiment": "negative",
+      "sentiment_reason": "recalls Princess pollution case",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5drtfwihn2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5drtfwihn2m",
+      "author": "@cruiseshiptracking.bsky.social",
+      "posted_at": "2026-12-23T14:31:35.762Z",
+      "text": "Busy morning in Cozumel! 🛳️\nAs of 8:43 AM ET, 6 ships are tracked in the port area — including Carnival Valor, MSC World America & Scarlet Lady. Beach club or downtown San Miguel?\nLive port map: https://www.cruiseshiptracking.com/ports/cozumel\n#Cruise #Cozumel\nPhoto: Vecteezy",
+      "sentiment": "neutral",
+      "sentiment_reason": "busy Cozumel port day",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival",
+        "msc",
+        "virgin"
+      ],
+      "ships": [
+        "Carnival Valor",
+        "MSC World America",
+        "Scarlet Lady"
+      ],
+      "destinations": [
+        "Cozumel"
+      ]
+    },
+    {
+      "id": "bluesky:3n5c4fodpy22h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/chairmanwow.bsky.social/post/3n5c4fodpy22h",
+      "author": "@chairmanwow.bsky.social",
+      "posted_at": "2026-12-22T22:35:27.193Z",
+      "text": "I'm on The Carnival Cruise diet. I only eat from a buffet that makes everyone sick",
+      "sentiment": "negative",
+      "sentiment_reason": "jokes buffet makes everyone sick",
+      "engagement": {
+        "likes": 3,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5br72z6oc2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5br72z6oc2f",
+      "author": "@merlintrader.bsky.social",
+      "posted_at": "2026-12-22T19:14:54.438Z",
+      "text": "$CCL $RCL $NCLH — Cruise bookings for 2027: what Carnival, Royal Caribbean and Norwegian can keep. Customer deposits, cancellation terms and what 2027 bookings say about cash flow.\n\nwww.merlintrader.com/cruises-late...",
+      "sentiment": "neutral",
+      "sentiment_reason": "analysis of 2027 bookings and deposits",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp",
+        "rci",
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5drnqak5c2g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5drnqak5c2g",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-23T14:28:25.937Z",
+      "text": "Cold front forces Royal Caribbean to cancel Christmas Day visits to CocoCay www.royalcaribbeanblog.com/2026/12/23/r...",
+      "sentiment": "negative",
+      "sentiment_reason": "Christmas Day CocoCay calls cancelled",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean",
+        "Private islands"
+      ]
+    },
+    {
+      "id": "bluesky:3n5ceekg6ak2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/vkonduru.bsky.social/post/3n5ceekg6ak2c",
+      "author": "@vkonduru.bsky.social",
+      "posted_at": "2026-12-23T00:57:59.452Z",
+      "text": "Exactly 14 yrs ago.. 🤗❤️🎉👏🏻\n\nWhat a wonderful 10+ day holiday on Royal Caribbean cruise, Disney with my family. \n\nLove it. Great memories! ❤️🙏🤗🎉",
+      "sentiment": "positive",
+      "sentiment_reason": "wonderful family holiday memories",
+      "engagement": {
+        "likes": 0,
+        "reposts": 1,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5ca2bijey2z",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/shipbot.bsky.social/post/3n5ca2bijey2z",
+      "author": "@shipbot.bsky.social",
+      "posted_at": "2026-12-22T23:40:38.758731Z",
+      "text": "Port Everglades and Royal Caribbean Group Extend Partnership Through 2030\n\nMaritime Executive · 22 Dec 2026\n#CaribbeanSea #AtlanticOcean #Infrastructure #ShippingIndustry",
+      "sentiment": "neutral",
+      "sentiment_reason": "port agreement extended",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean",
+        "Florida homeports"
+      ]
+    },
+    {
+      "id": "bluesky:3n5btwvzo6224",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5btwvzo6224",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-22T20:04:02.001Z",
+      "text": "Royal Caribbean Cruise Director Schedule 2026-2028. www.cruisehive.com/royal-caribb... #cruise #cruises #cruiseships #royalcaribbean",
+      "sentiment": "neutral",
+      "sentiment_reason": "cruise director schedule",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5bnuq4hc22a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/riggsthermonucleon.bsky.social/post/3n5bnuq4hc22a",
+      "author": "@riggsthermonucleon.bsky.social",
+      "posted_at": "2026-12-22T18:15:26.241Z",
+      "text": "Royal Caribbean wants a bigger share of your vacation spending.\n\nCruises, resorts, private islands, restaurants, loyalty programs...\nThe ultimate all-inclusive vacation.\n\nRelax. Unwind. Escape from everything.\nExcept the brand.\n\nYour loyalty has already been enrolled.",
+      "sentiment": "neutral",
+      "sentiment_reason": "RCL wants a bigger share of vacation spending",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5bhhxsyj22x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5bhhxsyj22x",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-22T16:20:55.660Z",
+      "text": "Royal Caribbean Dry Dock Schedule: Ship by Ship Since 2021. www.cruisehive.com/royal-caribb... #cruise #cruises #royalcaribbean #cruiseships",
+      "sentiment": "neutral",
+      "sentiment_reason": "drydock schedule",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5db6vrtnc2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/deuciej.blacksky.app/post/3n5db6vrtnc2a",
+      "author": "@deuciej.blacksky.app",
+      "posted_at": "2026-12-23T09:33:48.557Z",
+      "text": "I’m going on my first cruise in February and it just so happens to be on the Virgin Voyages as well! Some of my friends say that it’s LIT!",
+      "sentiment": "positive",
+      "sentiment_reason": "excited for first Virgin cruise",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5cnr2f57s2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/dronevibess.bsky.social/post/3n5cnr2f57s2n",
+      "author": "@dronevibess.bsky.social",
+      "posted_at": "2026-12-23T03:46:02.530Z",
+      "text": "Def want to add a cruise vacay to my to do list for 2027. Virgin Voyages just might see me",
+      "sentiment": "positive",
+      "sentiment_reason": "wants to try Virgin Voyages",
+      "engagement": {
+        "likes": 12,
+        "reposts": 0,
+        "replies": 3
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5cedvfmr22x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5cedvfmr22x",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-23T00:57:37.421Z",
+      "text": "Disney Cruise Line Carries More Guests in 2026 Than Any Other Year. www.cruisehive.com/disney-cruis... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "record guest year",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5c5dsuqnc2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/blogmickey.com/post/3n5c5dsuqnc2h",
+      "author": "@blogmickey.com",
+      "posted_at": "2026-12-22T22:52:18.574Z",
+      "text": "Disney Cruise Line had its biggest year ever in 2026! More guests sailed with DCL this year than ever before, across more than 600 sailings\n\n🔗 blogmickey.com/2026/12/disn...",
+      "sentiment": "positive",
+      "sentiment_reason": "biggest year ever",
+      "engagement": {
+        "likes": 5,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5bwvodrxk2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n5bwvodrxk2r",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-22T20:57:01.614Z",
+      "text": "Disney Cruise Line Records Record Year in 2026 disneycruiselineblog.com/2026/12/disn...",
+      "sentiment": "positive",
+      "sentiment_reason": "record year",
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5bnuuaius2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n5bnuuaius2y",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-22T18:15:30.567Z",
+      "text": "New Girls Crew x Disney Cruise Line Collab Setting Sail in January disneycruiselineblog.com/2026/12/new-...",
+      "sentiment": "positive",
+      "sentiment_reason": "new collab sailing in January",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5bouqc72k27",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gommash.bsky.social/post/3n5bouqc72k27",
+      "author": "@gommash.bsky.social",
+      "posted_at": "2026-12-22T18:33:20.171Z",
+      "text": "We just went on a Disney Cruise, and I told my wife if a kid open mouth coughs on me I am chucking them overboard.\n\nAt dinner some kid open mouth coughed on his mom and she had this look of utter disgust. \n\nI on the other hand was laughing so hard I couldn't eat for a few minutes.",
+      "sentiment": "negative",
+      "sentiment_reason": "coughing kids on Disney cruise",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5ci4327ac2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/rascalsdad.bsky.social/post/3n5ci4327ac2w",
+      "author": "@rascalsdad.bsky.social",
+      "posted_at": "2026-12-23T02:04:49.868Z",
+      "text": "Currently cruising on MSC Grandiosa on Deck 14 named for Rene Magritte.  The DIFFICULT PASSAGE is the work near the elevator. THE DIFFICULT PASSAGE is not a way to describe MSC Yacht Club.  Especially, with reproductions of Magritte’s work all over this floor!",
+      "sentiment": "positive",
+      "sentiment_reason": "enjoying art on MSC Grandiosa",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC Grandiosa"
+      ],
+      "destinations": []
+    }
+  ]
+}

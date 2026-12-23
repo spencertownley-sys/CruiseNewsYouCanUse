@@ -5,8 +5,16 @@
   <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"/>
   <link rel="self" type="application/atom+xml" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml"/>
   <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/feed.xml</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Cruise News You Can Use</name><uri>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/</uri></author>
+  <entry>
+    <title>Cruise brief: Wed Dec 23, 2026</title>
+    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-23.html"/>
+    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-23.html</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>CCL Carnival is moving ships between brands. Cunard's 3,000-berth Queen Anne goes to P&amp;O Cruises in 2029, and P&amp;O's 2,100-berth Arcadia moves to Holland America, which takes HAL to…</summary>
+  </entry>
   <entry>
     <title>Cruise brief: Tue Dec 22, 2026</title>
     <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-22.html"/>
@@ -238,13 +246,5 @@
     <published>2026-11-12T00:00:00Z</published>
     <updated>2026-11-12T00:00:00Z</updated>
     <summary>Royal Caribbean formally named Legend of the Seas at Port Everglades on Veterans Day, with retired Air Force Gen. Lori J. Robinson as godmother, and sent it out on a three-night na…</summary>
-  </entry>
-  <entry>
-    <title>Cruise brief: Wed Nov 11, 2026</title>
-    <link rel="alternate" type="text/html" href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-11.html"/>
-    <id>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-11-11.html</id>
-    <published>2026-11-11T00:00:00Z</published>
-    <updated>2026-11-11T00:00:00Z</updated>
-    <summary>Holland America's Black Friday sale cuts fares by up to 30% on more than 800 cruises departing from December 2026 to spring 2029, and it includes prepaid crew appreciation. Early a…</summary>
   </entry>
 </feed>
