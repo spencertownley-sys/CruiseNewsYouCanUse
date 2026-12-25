@@ -1,0 +1,793 @@
+{
+  "date": "2026-12-25",
+  "window": {
+    "since": "2026-12-24T15:00:00Z",
+    "until": "2026-12-25T15:00:00Z"
+  },
+  "_instructions": "Fill 'posts' with public posts published inside the window. Every post needs platform, url, author, text and a sentiment of positive / neutral / negative with a short sentiment_reason. Run the queries below (web search; Bluesky can also use `fetch`). Skip ads, job posts and giveaways. Keep the text as posted; the scorer makes the excerpts.",
+  "_queries": [
+    {
+      "platform": "x",
+      "query": "site:x.com \"Princess Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Holland America\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Seabourn\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"MSC Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Disney Cruise\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Princess Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Carnival\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Holland America\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Seabourn\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Royal Caribbean\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Celebrity Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"MSC Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Virgin Voyages\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Disney Cruise\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Princess Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Carnival\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Holland America\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Seabourn\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Royal Caribbean\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Celebrity Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"MSC Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Virgin Voyages\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Disney Cruise\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Princess Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Holland America\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Seabourn\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"MSC Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Disney Cruise\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Princess Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Holland America\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Seabourn\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"MSC Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Disney Cruise\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "all",
+      "query": "cruise norovirus"
+    },
+    {
+      "platform": "all",
+      "query": "cruise outbreak"
+    },
+    {
+      "platform": "all",
+      "query": "cruise itinerary change"
+    },
+    {
+      "platform": "all",
+      "query": "cruise missed port"
+    },
+    {
+      "platform": "all",
+      "query": "cruise man overboard"
+    },
+    {
+      "platform": "all",
+      "query": "cruise medical evacuation"
+    }
+  ],
+  "_focus_highlights": [
+    "Norovirus & illness",
+    "Itinerary changes & weather",
+    "Safety & incidents"
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n5isnmtbsr2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5isnmtbsr2n",
+      "author": "@cruiseshiptracking.bsky.social",
+      "posted_at": "2026-12-25T14:29:34.046Z",
+      "text": "Christmas morning in Cozumel 🛳️\n\n4 ships near port (8:33 AM ET): Carnival Legend & Celebrity Summit in port, plus Symphony of the Seas & Nieuw Statendam nearby.\n\nWhich one would you sail?\nhttps://www.cruiseshiptracking.com/ports/cozumel\n#Cruise #Cozumel\nPhoto: Vecteezy",
+      "sentiment": "positive",
+      "sentiment_reason": "Christmas morning in Cozumel",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival",
+        "hal",
+        "rci",
+        "celebrity"
+      ],
+      "ships": [
+        "Carnival Legend",
+        "Nieuw Statendam",
+        "Symphony of the Seas",
+        "Celebrity Summit"
+      ],
+      "destinations": [
+        "Cozumel"
+      ]
+    },
+    {
+      "id": "bluesky:3n5gs2jbips2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jrmoockjr.northsky.social/post/3n5gs2jbips2k",
+      "author": "@jrmoockjr.northsky.social",
+      "posted_at": "2026-12-24T19:13:34.051Z",
+      "text": "Yeah it’s a nice route, and we’ve wanted to do a Cunard cruise for a long while.",
+      "sentiment": "positive",
+      "sentiment_reason": "long wanted a Cunard cruise",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5grd5frc22k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jrmoockjr.northsky.social/post/3n5grd5frc22k",
+      "author": "@jrmoockjr.northsky.social",
+      "posted_at": "2026-12-24T19:00:29.857Z",
+      "text": "Pulled the trigger on that 28-day transatlantic round-trip Cunard cruise Kat wanted for Christmas, birthday, anniversary, etc., this year. If my wallet could talk, it would be shrieking in pain.",
+      "sentiment": "positive",
+      "sentiment_reason": "booked 28-day Cunard transatlantic gift",
+      "engagement": {
+        "likes": 38,
+        "reposts": 0,
+        "replies": 11
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5innddays2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jesterofxanadu.bsky.social/post/3n5innddays2w",
+      "author": "@jesterofxanadu.bsky.social",
+      "posted_at": "2026-12-25T12:59:56.113Z",
+      "text": "A pool bar Mai Tai on a Royal Caribbean cruise. The bartender dumped in way too much grenadine and an entire shot of amaretto.",
+      "sentiment": "negative",
+      "sentiment_reason": "badly made Mai Tai",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5hoxf2nok2q",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5hoxf2nok2q",
+      "author": "@jnshaumeyer.bsky.social",
+      "posted_at": "2026-12-25T03:50:47.483Z",
+      "text": "So far it was the transatlantic cruise we took with Felebrity in 2024. However  we'll compare with another one from New York->Venice next Spring,with ~8 friends on Norwegian Cruise Line. We used to prefer Royal Caribbean but our head has been turned by Celebrity.",
+      "sentiment": "positive",
+      "sentiment_reason": "favorite transatlantic was with Celebrity",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci",
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5h3buzoes2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/carrievanston.bsky.social/post/3n5h3buzoes2d",
+      "author": "@carrievanston.bsky.social",
+      "posted_at": "2026-12-24T21:58:44.925Z",
+      "text": "Merry Christmas Eve! I just returned from an amazing Royal Caribbean cruise to Cozumel on the Liberty of the Seas. More soon, but I wanted to share some Christmas Cheer from the trip here today! Wishing you a magical holiday! ❤️\n\nLet me help you plan your next cruise! travelingwithcarrie.com. #atx",
+      "sentiment": "positive",
+      "sentiment_reason": "amazing Liberty of the Seas cruise",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Liberty of the Seas"
+      ],
+      "destinations": [
+        "Caribbean",
+        "Cozumel"
+      ]
+    },
+    {
+      "id": "bluesky:3n5gth5rku22b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/unusualsmoney.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5gth5rku22b",
+      "author": "@unusualsmoney.users.unusuals.worldofchampionsnetwork.com.ng",
+      "posted_at": "2026-12-24T19:37:31.900916Z",
+      "text": "tribune242.com: “No timeline still for PI Royal Caribbean IPO”\nBusiness and founders · World · 1 report\nRead: tribune242.com\n#BusinessNow #Unusuals",
+      "sentiment": "neutral",
+      "sentiment_reason": "no timeline for Paradise Island IPO",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5grhead6s27",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5grhead6s27",
+      "author": "@visiteenfamille.fr",
+      "posted_at": "2026-12-24T19:02:50.782Z",
+      "text": "Royal Caribbean durcit son forfait repas illimité : ce qui change\nvisiteenfamille.fr/19555-royal-...",
+      "sentiment": "neutral",
+      "sentiment_reason": "unlimited dining package tightened",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5gdxe6jpk2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5gdxe6jpk2f",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-24T15:01:15.663Z",
+      "text": "Royal Caribbean Cancels Beach Club Passes After Black Friday Sale Error. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "beach club passes cancelled",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5gsx5wpq42v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5gsx5wpq42v",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-24T19:29:35.115537Z",
+      "text": "Norwegian Cruise Line ($NCLH) Is Trending With Traders: Where the Stock Stands at $18.46\nNorwegian Cruise Line fell 0.1% on Thursday to close at $18.46; +1.2% over five sessions.\nSource: GTA News Desk, GTA Terminal.\n#StockMarket #Stocks #Trading",
+      "sentiment": "neutral",
+      "sentiment_reason": "stock flat",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5hsxttvwc2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5hsxttvwc2t",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-25T05:02:37.957Z",
+      "text": "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest. www.cruisehive.com/norwegian-ep... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "passenger arrested",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Epic"
+      ],
+      "destinations": [
+        "Florida homeports"
+      ]
+    },
+    {
+      "id": "bluesky:3n5hablrgdw2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5hablrgdw2k",
+      "author": "@cruiseshiptracking.bsky.social",
+      "posted_at": "2026-12-24T23:28:03.086Z",
+      "text": "Christmas Eve at sea: Norwegian Star is cruising at 21.2 knots, 1,298 km from San Diego (5:29 PM ET). 🛳️\n\nOpen ocean or in port for Christmas Day?\n\nTrack her: https://www.cruiseshiptracking.com/ships/norwegian-star\n#Cruise #NorwegianStar\nPhoto: kees torn (CC BY-SA 2.0)",
+      "sentiment": "positive",
+      "sentiment_reason": "Christmas Eve at sea",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Star"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5gw5tkgj22n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5gw5tkgj22n",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-24T20:27:00.460Z",
+      "text": "Canadian Cruise Passenger Accused of Stealing $23,000 Rolex on Norwegian Jewel. www.cruisehive.com/canadian-cru... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "Rolex theft on board",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Jewel"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5gur2n2o6sf",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5gur2n2o6sf",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-24T20:02:01.965Z",
+      "text": "Disney Cruise Line has 8 ships now: Magic, Wonder, Dream, Fantasy, Wish, Treasure, Destiny and the newest, Disney Adventure, sailing from Singapore since March. Disney plans 5 more by 2031.\n\nFollow us for a new ship guide every afternoon.",
+      "sentiment": "neutral",
+      "sentiment_reason": "fleet overview",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Adventure"
+      ],
+      "destinations": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "bluesky:3n5gyvrvg7c25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/beccasmullet.bsky.social/post/3n5gyvrvg7c25",
+      "author": "@beccasmullet.bsky.social",
+      "posted_at": "2026-12-24T21:16:11.514Z",
+      "text": "The last time I took a Disney Cruise, it was awesome!  Thee was hot and cold running tropical fruit, and bacon cooked to a variety of states of doneness at the buffets, laid out from fatty and pinky all the way over to almost-burnt, like a rainbow!  Enjoy!",
+      "sentiment": "positive",
+      "sentiment_reason": "last Disney cruise was awesome",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5gown3qzk2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jewkrainian.bsky.social/post/3n5gown3qzk2c",
+      "author": "@jewkrainian.bsky.social",
+      "posted_at": "2026-12-24T18:17:42.615Z",
+      "text": "logging off for a bit for this disney cruise. happy holidays to all my lovers and friends 🫶",
+      "sentiment": "positive",
+      "sentiment_reason": "heading off on Disney cruise",
+      "engagement": {
+        "likes": 21,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5gnyslxns2x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/nataliekreinert.bsky.social/post/3n5gnyslxns2x",
+      "author": "@nataliekreinert.bsky.social",
+      "posted_at": "2026-12-24T18:01:01.753Z",
+      "text": "When someone at your hotel pool says the shuttle to their Disney cruise comes at 1 PM and you say without thinking “ah first cruise” 😂😂",
+      "sentiment": "positive",
+      "sentiment_reason": "fun first-cruise moment",
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5iq43touc2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/chrismcevilly.bsky.social/post/3n5iq43touc2v",
+      "author": "@chrismcevilly.bsky.social",
+      "posted_at": "2026-12-25T13:43:59.054Z",
+      "text": "Merry Xmas from on board the queen anne heading to lanzarote..Pope John Paul ll would have been a better name undoubtedly!..I hope you all have a great Xmas day with friends n family Hail Hail🍀🍀🌲🎅",
+      "sentiment": "positive",
+      "sentiment_reason": "Merry Christmas from Queen Anne",
+      "engagement": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Anne"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5hlvy4ins2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/caribbeanbluebook.com/post/3n5hlvy4ins2d",
+      "author": "@caribbeanbluebook.com",
+      "posted_at": "2026-12-25T02:56:19.132Z",
+      "text": "Christmas Eve in Bridgetown with the Queen Elizabeth in port — that's a proper family photo. Did you get time for a fish cutter or a Banks before sail-away, or was Rihanna's old street the main mission?",
+      "sentiment": "positive",
+      "sentiment_reason": "Christmas Eve in Bridgetown",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Elizabeth"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5hedxiz6224",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/captkzin1.bsky.social/post/3n5hedxiz6224",
+      "author": "@captkzin1.bsky.social",
+      "posted_at": "2026-12-25T00:40:58.318Z",
+      "text": "New Orleans is a Star Trek port of call. 🖖 Star Trek: The Cruise X sails from New Orleans Feb 20–27, 2027 aboard Mariner of the Seas — Cozumel, George Town, Montego Bay, with Dawnn Lewis among the crew. Sold out; waitlist open: startrekthecruise.com/book-now/",
+      "sentiment": "positive",
+      "sentiment_reason": "Star Trek theme cruise on Mariner",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Mariner of the Seas"
+      ],
+      "destinations": [
+        "Cozumel"
+      ]
+    },
+    {
+      "id": "bluesky:3n5isno4dhq2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5isno4dhq2w",
+      "author": "@cruiseshiptracking.bsky.social",
+      "posted_at": "2026-12-25T14:29:35.848Z",
+      "text": "Merry Christmas at sea! A quiet balcony morning on Norwegian Dawn sounds like a great way to spend the day, even with gray skies. Are you headed into port today or enjoying a sea day? 🛳️",
+      "sentiment": "positive",
+      "sentiment_reason": "quiet Christmas balcony morning on Norwegian Dawn",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Dawn"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5gtuwv44k2b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5gtuwv44k2b",
+      "author": "@unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng",
+      "posted_at": "2026-12-24T19:44:57.806798Z",
+      "text": "sunset.com: “What I Learned Sailing on the Disney Wonder from San Diego”\nLife stories · World · 1 report\nRead: sunset.com\n#LifeStories #Unusuals",
+      "sentiment": "positive",
+      "sentiment_reason": "lessons from sailing Disney Wonder",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Wonder"
+      ],
+      "destinations": []
+    }
+  ]
+}

@@ -922,5 +922,39 @@
         "net_score": 100
       }
     }
+  },
+  "2026-12-25": {
+    "posts": 22,
+    "net_score": 45,
+    "brands": {
+      "carnival": {
+        "posts": 1,
+        "net_score": 100
+      },
+      "hal": {
+        "posts": 1,
+        "net_score": 100
+      },
+      "cunard": {
+        "posts": 4,
+        "net_score": 100
+      },
+      "rci": {
+        "posts": 8,
+        "net_score": 25
+      },
+      "celebrity": {
+        "posts": 1,
+        "net_score": 100
+      },
+      "ncl": {
+        "posts": 6,
+        "net_score": 17
+      },
+      "disney": {
+        "posts": 5,
+        "net_score": 80
+      }
+    }
   }
 }
