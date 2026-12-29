@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T14:55:11Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:54:33Z",
   "window": {
-    "since": "2026-12-25T15:00:00Z",
-    "until": "2026-12-28T15:00:00Z"
+    "since": "2026-12-28T15:00:00Z",
+    "until": "2026-12-29T15:00:00Z"
   },
   "config_version": 1,
   "totals": {
-    "posts": 43,
-    "positive": 14,
-    "neutral": 12,
-    "negative": 17,
-    "net_score": -7,
-    "weighted_score": -7
+    "posts": 32,
+    "positive": 11,
+    "neutral": 10,
+    "negative": 11,
+    "net_score": 0,
+    "weighted_score": 0
   },
   "dropped": {
     "muted": 0,
@@ -21,7 +21,7 @@
     "duplicate": 0
   },
   "rated_by": {
-    "model": 43,
+    "model": 32,
     "lexicon": 0
   },
   "platforms": {
@@ -44,12 +44,12 @@
       "label": "Threads"
     },
     "bluesky": {
-      "posts": 43,
-      "positive": 14,
-      "neutral": 12,
-      "negative": 17,
-      "net_score": -7,
-      "weighted_score": -7,
+      "posts": 32,
+      "positive": 11,
+      "neutral": 10,
+      "negative": 11,
+      "net_score": 0,
+      "weighted_score": 0,
       "label": "Bluesky"
     },
     "instagram": {
@@ -73,37 +73,67 @@
   },
   "brands": [
     {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
+      "posts": 4,
+      "positive": 0,
+      "neutral": 3,
+      "negative": 1,
       "platforms": {
         "bluesky": {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
+          "posts": 4,
+          "positive": 0,
+          "neutral": 3,
+          "negative": 1,
+          "net_score": -25,
+          "weighted_score": -25
         }
       },
-      "net_score": 100,
-      "weighted_score": 100,
+      "net_score": -25,
+      "weighted_score": -25,
       "key": "carnival_corp",
       "name": "Carnival Corporation (corporate & stock)",
       "group": "Carnival Corporation",
       "ships": [],
-      "destinations": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
       "samples": [
         {
-          "id": "bluesky:3n5pvia6iu2ft",
+          "id": "bluesky:3n5qkroshyv2i",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/stockinvestus.bsky.social/post/3n5pvia6iu2ft",
-          "author": "@stockinvestus.bsky.social",
-          "posted_at": "2026-12-28T10:08:53.148Z",
-          "excerpt": "Carnival Corporation (NYSE: CCL) raised its dividend 33%. The dated StockInvest.us page records a $30.51 close on 2026-12-24. Examine the research: StockInvest…",
-          "sentiment": "positive",
-          "sentiment_reason": "dividend raised 33%",
+          "url": "https://bsky.app/profile/canopyatlas.bsky.social/post/3n5qkroshyv2i",
+          "author": "@canopyatlas.bsky.social",
+          "posted_at": "2026-12-28T16:29:57.770Z",
+          "excerpt": "Royal Caribbean fell 2.4% and Carnival 1.3% after the Cuba strike. Vital Knowledge's Adam Crisafulli said broader markets were taking it \"in stride,\" citing mi…",
+          "sentiment": "negative",
+          "sentiment_reason": "RCL and CCL fall after strike",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp",
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qqo5eve22w",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5qqo5eve22w",
+          "author": "@merlintrader.bsky.social",
+          "posted_at": "2026-12-28T18:15:22.563Z",
+          "excerpt": "$CCL (Carnival Corporation) — A cruise operator, with a possible 2027 catalyst map from yield comparison to capital spending. Get our free newsletter: merlintr…",
+          "sentiment": "neutral",
+          "sentiment_reason": "2027 catalyst analysis",
           "rated_by": "model",
           "brands": [
             "carnival_corp"
@@ -115,306 +145,54 @@
       ]
     },
     {
-      "posts": 7,
+      "posts": 3,
       "positive": 0,
-      "neutral": 1,
-      "negative": 6,
+      "neutral": 0,
+      "negative": 3,
       "platforms": {
         "bluesky": {
-          "posts": 7,
+          "posts": 3,
           "positive": 0,
-          "neutral": 1,
-          "negative": 6,
-          "net_score": -86,
-          "weighted_score": -86
+          "neutral": 0,
+          "negative": 3,
+          "net_score": -100,
+          "weighted_score": -100
         }
       },
-      "net_score": -86,
-      "weighted_score": -86,
+      "net_score": -100,
+      "weighted_score": -100,
       "key": "princess",
       "name": "Princess Cruises",
       "group": "Carnival Corporation",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Sky Princess",
-          "brand": "princess",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5ntbt557e2n",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-27T14:24:10.488Z",
-              "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Port Canaveral",
-              "rated_by": "model",
-              "brands": [
-                "princess",
-                "rci",
-                "ncl",
-                "msc",
-                "disney"
-              ],
-              "ships": [
-                "Sky Princess",
-                "Star of the Seas",
-                "Norwegian Epic",
-                "MSC Seashore",
-                "Disney Fantasy"
-              ],
-              "destinations": [
-                "Florida homeports"
-              ],
-              "topics": []
-            }
-          ]
-        }
-      ],
+      "ships": [],
       "destinations": [
         {
-          "name": "Florida homeports",
-          "posts": 1,
+          "name": "Caribbean",
+          "posts": 2,
           "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
+          "neutral": 0,
+          "negative": 2,
+          "net_score": -100,
+          "weighted_score": -100
         }
       ],
       "samples": [
         {
-          "id": "bluesky:3n5o3rpw3ha23",
+          "id": "bluesky:3n5r5kkq67s2e",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/shayman.bsky.social/post/3n5o3rpw3ha23",
-          "author": "@shayman.bsky.social",
-          "posted_at": "2026-12-27T16:56:14.577Z",
-          "excerpt": "Alert: watch out for an email from Princess Cruise Line claiming a payment didn't go through. Authentic-looking scam email (we got it too) with actual info abo…",
+          "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+          "author": "@wandamocats.bsky.social",
+          "posted_at": "2026-12-28T22:06:00.995Z",
+          "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
           "sentiment": "negative",
-          "sentiment_reason": "warning about scam payment email",
+          "sentiment_reason": "wouldn't take a Caribbean cruise now",
           "rated_by": "model",
           "brands": [
             "princess"
           ],
           "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
           "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 4,
-      "positive": 0,
-      "neutral": 2,
-      "negative": 2,
-      "platforms": {
-        "bluesky": {
-          "posts": 4,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 2,
-          "net_score": -50,
-          "weighted_score": -50
-        }
-      },
-      "net_score": -50,
-      "weighted_score": -50,
-      "key": "carnival",
-      "name": "Carnival Cruise Line",
-      "group": "Carnival Corporation",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Carnival Breeze",
-          "brand": "carnival",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5lcyiylbq2o",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-26T14:27:18.562Z",
-              "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Cozumel port day",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "rci",
-                "ncl"
-              ],
-              "ships": [
-                "Carnival Breeze",
-                "Explorer of the Seas",
-                "Norwegian Gem"
-              ],
-              "destinations": [
-                "Cozumel",
-                "Mediterranean"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Carnival Glory",
-          "brand": "carnival",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5lvno7leun5",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5lvno7leun5",
-              "author": "@cruiseandthemepark.bsky.social",
-              "posted_at": "2026-12-26T20:01:19.873Z",
-              "excerpt": "Carnival Glory sails 3 and 4 day Bahamas cruises from Port Canaveral, through 2026 and into early 2027. Built in 2003, she carries about 2,980 guests: an easy…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Carnival Glory itinerary",
-              "rated_by": "model",
-              "brands": [
-                "carnival"
-              ],
-              "ships": [
-                "Carnival Glory"
-              ],
-              "destinations": [
-                "Bahamas",
-                "Florida homeports"
-              ],
-              "topics": [
-                "New ships & launches"
-              ]
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Bahamas",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Florida homeports",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Cozumel",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Mediterranean",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5nthbrpu22j",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/honeybadger10.bsky.social/post/3n5nthbrpu22j",
-          "author": "@honeybadger10.bsky.social",
-          "posted_at": "2026-12-27T14:27:14.311Z",
-          "excerpt": "Everything I’ve ever seen on a carnival cruise has heightened my anxiety about a cruise. lol",
-          "sentiment": "negative",
-          "sentiment_reason": "Carnival cruises raise anxiety",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5lcyiylbq2o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "rci",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
+            "Caribbean"
           ],
           "topics": []
         }
@@ -437,8 +215,8 @@
       },
       "net_score": 33,
       "weighted_score": 33,
-      "key": "hal",
-      "name": "Holland America Line",
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
       "group": "Carnival Corporation",
       "ships": [
         {
@@ -448,25 +226,26 @@
           "negative": 0,
           "net_score": 0,
           "weighted_score": 0,
-          "name": "Nieuw Statendam",
-          "brand": "hal",
+          "name": "Carnival Celebration",
+          "brand": "carnival",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n5mawvz3lb2z",
+              "id": "bluesky:3n5rjzc6pav22",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5mawvz3lb2z",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-26T23:23:17.226Z",
-              "excerpt": "Nieuw Statendam spotlight 🛳️ Holland America's Pinnacle Class ship: 299 m, 99,836 GT, built in 2018. Would you pick her for a winter cruise? https://www.cruise…",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-29T01:49:01.575Z",
+              "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
               "sentiment": "neutral",
-              "sentiment_reason": "Nieuw Statendam spotlight",
+              "sentiment_reason": "guests informed of Cuba strike",
               "rated_by": "model",
               "brands": [
-                "hal"
+                "carnival"
               ],
               "ships": [
-                "Nieuw Statendam"
+                "Carnival Celebration",
+                "Carnival Spirit"
               ],
               "destinations": [],
               "topics": []
@@ -480,25 +259,26 @@
           "negative": 0,
           "net_score": 0,
           "weighted_score": 0,
-          "name": "Volendam",
-          "brand": "hal",
+          "name": "Carnival Spirit",
+          "brand": "carnival",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n5lpppgg2c25",
+              "id": "bluesky:3n5rjzc6pav22",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/mollyploofkins.bsky.social/post/3n5lpppgg2c25",
-              "author": "@mollyploofkins.bsky.social",
-              "posted_at": "2026-12-26T18:15:02.613Z",
-              "excerpt": "On December 24, 2026, passengers aboard Holland America Line’s cruise ship MS Volendam spotted the U.S. Navy expeditionary sea base USS Hershel “Woody” William…",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-29T01:49:01.575Z",
+              "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
               "sentiment": "neutral",
-              "sentiment_reason": "Volendam guests spot Navy ship off Cuba",
+              "sentiment_reason": "guests informed of Cuba strike",
               "rated_by": "model",
               "brands": [
-                "hal"
+                "carnival"
               ],
               "ships": [
-                "Volendam"
+                "Carnival Celebration",
+                "Carnival Spirit"
               ],
               "destinations": [],
               "topics": []
@@ -509,14 +289,86 @@
       "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n5jdy56txk2w",
+          "id": "bluesky:3n5sgmx7ms22y",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/beprva.bsky.social/post/3n5jdy56txk2w",
-          "author": "@beprva.bsky.social",
-          "posted_at": "2026-12-25T19:39:41.103Z",
-          "excerpt": "The spa ladies on Holland America are always so nice. Did the line decorate the ship nicely? They used to out out Dutch Windmills, wooden shoes, etc….",
+          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5sgmx7ms22y",
+          "author": "@veronicatucker.bsky.social",
+          "posted_at": "2026-12-29T10:21:04.607Z",
+          "excerpt": "Make your New Year's resolution one you'll actually keep: take that vacation! Contact me today to start planning your next Carnival cruise and unforgettable me…",
           "sentiment": "positive",
-          "sentiment_reason": "Holland America spa staff are nice",
+          "sentiment_reason": "promoting Carnival cruise for New Year",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5rjzc6pav22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-29T01:49:01.575Z",
+          "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+          "sentiment": "neutral",
+          "sentiment_reason": "guests informed of Cuba strike",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Celebration",
+            "Carnival Spirit"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "hal",
+      "name": "Holland America Line",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Panama Canal",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5r6nweae22h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/glennmcm.bsky.social/post/3n5r6nweae22h",
+          "author": "@glennmcm.bsky.social",
+          "posted_at": "2026-12-28T22:25:47.592Z",
+          "excerpt": "Absolutely! Need to be on a Holland America ship where they remind you in the elevators. bsky.app/profile/slen...",
+          "sentiment": "positive",
+          "sentiment_reason": "enjoys Holland America",
           "rated_by": "model",
           "brands": [
             "hal"
@@ -526,444 +378,33 @@
           "topics": []
         },
         {
-          "id": "bluesky:3n5lpppgg2c25",
+          "id": "bluesky:3n5qwmb5ink2r",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/mollyploofkins.bsky.social/post/3n5lpppgg2c25",
-          "author": "@mollyploofkins.bsky.social",
-          "posted_at": "2026-12-26T18:15:02.613Z",
-          "excerpt": "On December 24, 2026, passengers aboard Holland America Line’s cruise ship MS Volendam spotted the U.S. Navy expeditionary sea base USS Hershel “Woody” William…",
+          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n5qwmb5ink2r",
+          "author": "@0oiiiiio0.bsky.social",
+          "posted_at": "2026-12-28T20:01:41.862Z",
+          "excerpt": "Went on a Holland America Panama Canal cruise in 99 with family. The cruise was mostly retirees and only like 50 kids / 50 teens. Mom & I mostly stayed inside…",
           "sentiment": "neutral",
-          "sentiment_reason": "Volendam guests spot Navy ship off Cuba",
+          "sentiment_reason": "memories of HAL Panama Canal cruise",
           "rated_by": "model",
           "brands": [
             "hal"
           ],
-          "ships": [
-            "Volendam"
+          "ships": [],
+          "destinations": [
+            "Panama Canal"
           ],
-          "destinations": [],
           "topics": []
         }
       ]
     },
     {
       "posts": 1,
-      "positive": 0,
-      "neutral": 1,
+      "positive": 1,
+      "neutral": 0,
       "negative": 0,
       "platforms": {
         "bluesky": {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      },
-      "net_score": 0,
-      "weighted_score": 0,
-      "key": "seabourn",
-      "name": "Seabourn",
-      "group": "Carnival Corporation",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Seabourn Encore",
-          "brand": "seabourn",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5lswzq5yf2w",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5lswzq5yf2w",
-              "author": "@cambodiaexpats.bsky.social",
-              "posted_at": "2026-12-26T19:12:49.149Z",
-              "excerpt": "The luxury cruise ship Seabourn Encore brought 580 tourists of 30 nationalities to Sihanoukville on December 26. cambodiaexpatsonline.com/newsworthy/s...",
-              "sentiment": "neutral",
-              "sentiment_reason": "Seabourn Encore in Sihanoukville",
-              "rated_by": "model",
-              "brands": [
-                "seabourn"
-              ],
-              "ships": [
-                "Seabourn Encore"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n5lswzq5yf2w",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5lswzq5yf2w",
-          "author": "@cambodiaexpats.bsky.social",
-          "posted_at": "2026-12-26T19:12:49.149Z",
-          "excerpt": "The luxury cruise ship Seabourn Encore brought 580 tourists of 30 nationalities to Sihanoukville on December 26. cambodiaexpatsonline.com/newsworthy/s...",
-          "sentiment": "neutral",
-          "sentiment_reason": "Seabourn Encore in Sihanoukville",
-          "rated_by": "model",
-          "brands": [
-            "seabourn"
-          ],
-          "ships": [
-            "Seabourn Encore"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 13,
-      "positive": 4,
-      "neutral": 6,
-      "negative": 3,
-      "platforms": {
-        "bluesky": {
-          "posts": 13,
-          "positive": 4,
-          "neutral": 6,
-          "negative": 3,
-          "net_score": 8,
-          "weighted_score": 8
-        }
-      },
-      "net_score": 8,
-      "weighted_score": 8,
-      "key": "rci",
-      "name": "Royal Caribbean",
-      "group": "Royal Caribbean Group",
-      "ships": [
-        {
-          "posts": 2,
-          "positive": 1,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 50,
-          "weighted_score": 50,
-          "name": "Explorer of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5jo5mxxn22p",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/glow1nthedork.bsky.social/post/3n5jo5mxxn22p",
-              "author": "@glow1nthedork.bsky.social",
-              "posted_at": "2026-12-25T22:41:42.845Z",
-              "excerpt": "Royal Caribbean, Explorer of the Seas! My first time doing a cruise, and, it's, I dunno! I'd be lying if I said I didn't wanna spend more time with friends and…",
-              "sentiment": "positive",
-              "sentiment_reason": "first cruise on Explorer of the Seas",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Explorer of the Seas"
-              ],
-              "destinations": [
-                "Caribbean"
-              ],
-              "topics": []
-            },
-            {
-              "id": "bluesky:3n5lcyiylbq2o",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-26T14:27:18.562Z",
-              "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Cozumel port day",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "rci",
-                "ncl"
-              ],
-              "ships": [
-                "Carnival Breeze",
-                "Explorer of the Seas",
-                "Norwegian Gem"
-              ],
-              "destinations": [
-                "Cozumel",
-                "Mediterranean"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Adventure of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5ordwdaf52o",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ordwdaf52o",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-27T23:22:13.049Z",
-              "excerpt": "Where is Adventure of the Seas? 🛳️ At 5:40 PM ET she was at sea about 33 km off PortMiami, doing 14.8 knots. Have you sailed her? https://www.cruiseshiptrackin…",
-              "sentiment": "neutral",
-              "sentiment_reason": "ship position",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Adventure of the Seas"
-              ],
-              "destinations": [
-                "Florida homeports"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Jewel of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5nsifk4rk27",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n5nsifk4rk27",
-              "author": "@getwanderlost.bsky.social",
-              "posted_at": "2026-12-27T14:09:58.069Z",
-              "excerpt": "Come tour Royal Caribbean’s Jewel of the Seas with us! We’re walking through every deck of this classic Radiance-class ship; from the glass-roofed Solarium & V…",
-              "sentiment": "positive",
-              "sentiment_reason": "Jewel of the Seas tour",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Jewel of the Seas"
-              ],
-              "destinations": [
-                "Caribbean"
-              ],
-              "topics": [
-                "Food & dining"
-              ]
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Mariner of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5qehpeick26",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-28T14:37:00.953Z",
-              "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Cozumel",
-              "rated_by": "model",
-              "brands": [
-                "rci",
-                "ncl",
-                "disney"
-              ],
-              "ships": [
-                "Mariner of the Seas",
-                "Norwegian Viva",
-                "Norwegian Joy",
-                "Disney Treasure"
-              ],
-              "destinations": [
-                "Cozumel"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Ovation of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5jqrp5hbz2n",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5jqrp5hbz2n",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-25T23:28:43.344Z",
-              "excerpt": "Quantum-class ships look great in San Pedro—the North Star observation capsule makes Ovation of the Seas unmistakable from the pier. Did you catch her sailing…",
-              "sentiment": "positive",
-              "sentiment_reason": "Ovation of the Seas looks great",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Ovation of the Seas"
-              ],
-              "destinations": [
-                "West Coast homeports"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Star of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5ntbt557e2n",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-27T14:24:10.488Z",
-              "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Port Canaveral",
-              "rated_by": "model",
-              "brands": [
-                "princess",
-                "rci",
-                "ncl",
-                "msc",
-                "disney"
-              ],
-              "ships": [
-                "Sky Princess",
-                "Star of the Seas",
-                "Norwegian Epic",
-                "MSC Seashore",
-                "Disney Fantasy"
-              ],
-              "destinations": [
-                "Florida homeports"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 1,
-          "net_score": -100,
-          "weighted_score": -100,
-          "name": "Symphony of the Seas",
-          "brand": "rci",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5jqchuggc2p",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n5jqchuggc2p",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-25T23:20:12.741Z",
-              "excerpt": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
-              "sentiment": "negative",
-              "sentiment_reason": "Christmas Cozumel call cancelled",
-              "rated_by": "model",
-              "brands": [
-                "rci"
-              ],
-              "ships": [
-                "Symphony of the Seas"
-              ],
-              "destinations": [
-                "Caribbean",
-                "Cozumel"
-              ],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Caribbean",
-          "posts": 8,
-          "positive": 3,
-          "neutral": 2,
-          "negative": 3,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Cozumel",
-          "posts": 3,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 1,
-          "net_score": -33,
-          "weighted_score": -33
-        },
-        {
-          "name": "Florida homeports",
-          "posts": 2,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Mediterranean",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "West Coast homeports",
           "posts": 1,
           "positive": 1,
           "neutral": 0,
@@ -971,125 +412,39 @@
           "net_score": 100,
           "weighted_score": 100
         }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5ofb6q7is2q",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/terita.bsky.social/post/3n5ofb6q7is2q",
-          "author": "@terita.bsky.social",
-          "posted_at": "2026-12-27T19:45:57.144Z",
-          "excerpt": "My family does carnival every year. I didn’t hate last year’s trip but the staff’s racism jumped out this time. I do like that you see people who look like you…",
-          "sentiment": "negative",
-          "sentiment_reason": "staff racism on Carnival trip",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": [
-            "Service & crew"
-          ]
-        },
-        {
-          "id": "bluesky:3n5jo5mxxn22p",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/glow1nthedork.bsky.social/post/3n5jo5mxxn22p",
-          "author": "@glow1nthedork.bsky.social",
-          "posted_at": "2026-12-25T22:41:42.845Z",
-          "excerpt": "Royal Caribbean, Explorer of the Seas! My first time doing a cruise, and, it's, I dunno! I'd be lying if I said I didn't wanna spend more time with friends and…",
-          "sentiment": "positive",
-          "sentiment_reason": "first cruise on Explorer of the Seas",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Explorer of the Seas"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5lcyiylbq2o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "rci",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
       },
-      "net_score": 0,
-      "weighted_score": 0,
-      "key": "celebrity",
-      "name": "Celebrity Cruises",
-      "group": "Royal Caribbean Group",
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "cunard",
+      "name": "Cunard",
+      "group": "Carnival Corporation",
       "ships": [
         {
           "posts": 1,
-          "positive": 0,
-          "neutral": 1,
+          "positive": 1,
+          "neutral": 0,
           "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Celebrity Edge",
-          "brand": "celebrity",
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Queen Anne",
+          "brand": "cunard",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n5jcapc7lv2e",
+              "id": "bluesky:3n5r5v6drvc2d",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5jcapc7lv2e",
-              "author": "@otepotifacts.bsky.social",
-              "posted_at": "2026-12-25T19:08:40.056Z",
-              "excerpt": "We see you in Dunedin 🚢 Celebrity Edge 📍 Arrive 26 Dec at 07:45, Beach Street, Port Otago 👥 4,750 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Celebrity Edge in Dunedin",
+              "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+              "author": "@exeterobservatory.com",
+              "posted_at": "2026-12-28T22:11:57.101Z",
+              "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+              "sentiment": "positive",
+              "sentiment_reason": "lecturing and enjoying Queen Anne",
               "rated_by": "model",
               "brands": [
-                "celebrity"
+                "cunard"
               ],
               "ships": [
-                "Celebrity Edge"
+                "Queen Anne"
               ],
               "destinations": [],
               "topics": []
@@ -1100,20 +455,20 @@
       "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n5jcapc7lv2e",
+          "id": "bluesky:3n5r5v6drvc2d",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5jcapc7lv2e",
-          "author": "@otepotifacts.bsky.social",
-          "posted_at": "2026-12-25T19:08:40.056Z",
-          "excerpt": "We see you in Dunedin 🚢 Celebrity Edge 📍 Arrive 26 Dec at 07:45, Beach Street, Port Otago 👥 4,750 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Celebrity Edge in Dunedin",
+          "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+          "author": "@exeterobservatory.com",
+          "posted_at": "2026-12-28T22:11:57.101Z",
+          "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+          "sentiment": "positive",
+          "sentiment_reason": "lecturing and enjoying Queen Anne",
           "rated_by": "model",
           "brands": [
-            "celebrity"
+            "cunard"
           ],
           "ships": [
-            "Celebrity Edge"
+            "Queen Anne"
           ],
           "destinations": [],
           "topics": []
@@ -1121,207 +476,75 @@
       ]
     },
     {
-      "posts": 6,
-      "positive": 0,
-      "neutral": 3,
-      "negative": 3,
+      "posts": 11,
+      "positive": 4,
+      "neutral": 2,
+      "negative": 5,
       "platforms": {
         "bluesky": {
-          "posts": 6,
-          "positive": 0,
-          "neutral": 3,
-          "negative": 3,
-          "net_score": -50,
-          "weighted_score": -50
+          "posts": 11,
+          "positive": 4,
+          "neutral": 2,
+          "negative": 5,
+          "net_score": -9,
+          "weighted_score": -9
         }
       },
-      "net_score": -50,
-      "weighted_score": -50,
-      "key": "ncl",
-      "name": "Norwegian Cruise Line",
-      "group": "Norwegian Cruise Line Holdings",
+      "net_score": -9,
+      "weighted_score": -9,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
       "ships": [
         {
           "posts": 1,
-          "positive": 0,
-          "neutral": 1,
+          "positive": 1,
+          "neutral": 0,
           "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Norwegian Epic",
-          "brand": "ncl",
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Mariner of the Seas",
+          "brand": "rci",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n5ntbt557e2n",
+              "id": "bluesky:3n5rbyhvemc2q",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-27T14:24:10.488Z",
-              "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Port Canaveral",
+              "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+              "author": "@fionatherescuemutt.bsky.social",
+              "posted_at": "2026-12-28T23:25:22.745Z",
+              "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+              "sentiment": "positive",
+              "sentiment_reason": "Mariner of the Seas cabin tour",
               "rated_by": "model",
               "brands": [
-                "princess",
-                "rci",
-                "ncl",
-                "msc",
-                "disney"
+                "rci"
               ],
               "ships": [
-                "Sky Princess",
-                "Star of the Seas",
-                "Norwegian Epic",
-                "MSC Seashore",
-                "Disney Fantasy"
+                "Mariner of the Seas"
               ],
               "destinations": [
-                "Florida homeports"
+                "Caribbean"
               ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Norwegian Gem",
-          "brand": "ncl",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5lcyiylbq2o",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-26T14:27:18.562Z",
-              "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Cozumel port day",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "rci",
-                "ncl"
-              ],
-              "ships": [
-                "Carnival Breeze",
-                "Explorer of the Seas",
-                "Norwegian Gem"
-              ],
-              "destinations": [
-                "Cozumel",
-                "Mediterranean"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Norwegian Joy",
-          "brand": "ncl",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5qehpeick26",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-28T14:37:00.953Z",
-              "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Cozumel",
-              "rated_by": "model",
-              "brands": [
-                "rci",
-                "ncl",
-                "disney"
-              ],
-              "ships": [
-                "Mariner of the Seas",
-                "Norwegian Viva",
-                "Norwegian Joy",
-                "Disney Treasure"
-              ],
-              "destinations": [
-                "Cozumel"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Norwegian Viva",
-          "brand": "ncl",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5qehpeick26",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-28T14:37:00.953Z",
-              "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Cozumel",
-              "rated_by": "model",
-              "brands": [
-                "rci",
-                "ncl",
-                "disney"
-              ],
-              "ships": [
-                "Mariner of the Seas",
-                "Norwegian Viva",
-                "Norwegian Joy",
-                "Disney Treasure"
-              ],
-              "destinations": [
-                "Cozumel"
-              ],
-              "topics": []
+              "topics": [
+                "Cabins & ship condition"
+              ]
             }
           ]
         }
       ],
       "destinations": [
         {
-          "name": "Cozumel",
-          "posts": 2,
-          "positive": 0,
+          "name": "Caribbean",
+          "posts": 11,
+          "positive": 4,
           "neutral": 2,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
+          "negative": 5,
+          "net_score": -9,
+          "weighted_score": -9
         },
         {
           "name": "Florida homeports",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Mediterranean",
           "posts": 1,
           "positive": 0,
           "neutral": 1,
@@ -1332,14 +555,100 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n5mgiheeck25",
+          "id": "bluesky:3n5qi3emyvc2u",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/raflw.bsky.social/post/3n5mgiheeck25",
-          "author": "@raflw.bsky.social",
-          "posted_at": "2026-12-27T01:02:35.338Z",
-          "excerpt": "The cruise ports are even closer to Havana. NCL, Carnival, Princess, and many more, could be *seriously* inconvenienced if Cuba has anything they can lob or sh…",
+          "url": "https://bsky.app/profile/boombuststories.bsky.social/post/3n5qi3emyvc2u",
+          "author": "@boombuststories.bsky.social",
+          "posted_at": "2026-12-28T15:41:42.706Z",
+          "excerpt": "The market read so far is narrower than the headline: S&P 500 -0.5% and Nasdaq -0.6%, but cruise lines took the hit, with Royal Caribbean and Carnival down mor…",
           "sentiment": "negative",
-          "sentiment_reason": "worry about Cuba risk near ports",
+          "sentiment_reason": "cruise lines take the market hit",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5rbyhvemc2q",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Mariner of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        },
+        {
+          "id": "bluesky:3n5sv4u3q2s2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5sv4u3q2s2p",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-29T14:40:30.591Z",
+          "excerpt": "Cruise Lines Respond to US Strikes in Cuba, Princess Scam Emails & Royal Caribbean Security Changes. youtu.be/qLNgwI1oZuw #cruise #cruises #cruisenews #traveln…",
+          "sentiment": "neutral",
+          "sentiment_reason": "news roundup on Cuba and scams",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 2,
+          "net_score": -67,
+          "weighted_score": -67
+        }
+      },
+      "net_score": -67,
+      "weighted_score": -67,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5sk3wgaqf2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gazewire.com/post/3n5sk3wgaqf2u",
+          "author": "@gazewire.com",
+          "posted_at": "2026-12-29T11:23:06Z",
+          "excerpt": "Carnival, Norwegian Cruise Line and Booking Holdings posted losses after the U.S. strike on a Cuban military facility and naval shipyard in Havana. 🔗 Read the…",
+          "sentiment": "negative",
+          "sentiment_reason": "cruise stocks fall after strike",
           "rated_by": "model",
           "brands": [
             "ncl"
@@ -1349,43 +658,34 @@
           "topics": []
         },
         {
-          "id": "bluesky:3n5lcyiylbq2o",
+          "id": "bluesky:3n5qqirh3qc23",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
+          "url": "https://bsky.app/profile/tat360.bsky.social/post/3n5qqirh3qc23",
+          "author": "@tat360.bsky.social",
+          "posted_at": "2026-12-28T18:12:22.286Z",
+          "excerpt": "Live: Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more www.cnbc.com/2026/12/28/s...",
           "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
+          "sentiment_reason": "NCLH among biggest movers",
           "rated_by": "model",
           "brands": [
-            "carnival",
-            "rci",
             "ncl"
           ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
-          ],
+          "ships": [],
+          "destinations": [],
           "topics": []
         }
       ]
     },
     {
-      "posts": 4,
+      "posts": 2,
       "positive": 1,
-      "neutral": 2,
+      "neutral": 0,
       "negative": 1,
       "platforms": {
         "bluesky": {
-          "posts": 4,
+          "posts": 2,
           "positive": 1,
-          "neutral": 2,
+          "neutral": 0,
           "negative": 1,
           "net_score": 0,
           "weighted_score": 0
@@ -1396,276 +696,74 @@
       "key": "msc",
       "name": "MSC Cruises",
       "group": "Other",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 1,
-          "net_score": -100,
-          "weighted_score": -100,
-          "name": "MSC Seascape",
-          "brand": "msc",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5mfxonfoc2d",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruisehive.com/post/3n5mfxonfoc2d",
-              "author": "@cruisehive.com",
-              "posted_at": "2026-12-27T00:53:12.549Z",
-              "excerpt": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports. www.cruisehive.com/msc-seascape... #crusie #cruises #cruisenews #travelnews",
-              "sentiment": "negative",
-              "sentiment_reason": "high winds cancel two ports",
-              "rated_by": "model",
-              "brands": [
-                "msc"
-              ],
-              "ships": [
-                "MSC Seascape"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "MSC Seashore",
-          "brand": "msc",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5ntbt557e2n",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-27T14:24:10.488Z",
-              "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Port Canaveral",
-              "rated_by": "model",
-              "brands": [
-                "princess",
-                "rci",
-                "ncl",
-                "msc",
-                "disney"
-              ],
-              "ships": [
-                "Sky Princess",
-                "Star of the Seas",
-                "Norwegian Epic",
-                "MSC Seashore",
-                "Disney Fantasy"
-              ],
-              "destinations": [
-                "Florida homeports"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "MSC World America",
-          "brand": "msc",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5mcsmowc22g",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/voyantra.bsky.social/post/3n5mcsmowc22g",
-              "author": "@voyantra.bsky.social",
-              "posted_at": "2026-12-26T23:56:41.505Z",
-              "excerpt": "On MSC, your cabin decides if you get the thermal spa. This one on MSC World America has 8 spots, from a snow room to a salt room. Yacht Club and Aurea guests…",
-              "sentiment": "neutral",
-              "sentiment_reason": "MSC thermal spa access by cabin",
-              "rated_by": "model",
-              "brands": [
-                "msc"
-              ],
-              "ships": [
-                "MSC World America"
-              ],
-              "destinations": [],
-              "topics": [
-                "Cabins & ship condition"
-              ]
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Florida homeports",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5mfxonfoc2d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5mfxonfoc2d",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-27T00:53:12.549Z",
-          "excerpt": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports. www.cruisehive.com/msc-seascape... #crusie #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "high winds cancel two ports",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC Seascape"
-          ],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5kur6ck722c",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5kur6ck722c",
-          "author": "@cruise-news.bsky.social",
-          "posted_at": "2026-12-26T10:12:40.739Z",
-          "excerpt": "@MSC Cruises Unveils Vision For New Frontier Class As It Signs Contracts For Four Next-Generation Ships 👇👇 cruise-news.net/msc-cruises-la… Image: © 2026 MSC Cr…",
-          "sentiment": "positive",
-          "sentiment_reason": "New Frontier vision",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 2,
-          "positive": 2,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      },
-      "net_score": 100,
-      "weighted_score": 100,
-      "key": "virgin",
-      "name": "Virgin Voyages",
-      "group": "Other",
       "ships": [],
       "destinations": [
         {
           "name": "Bahamas",
           "posts": 1,
-          "positive": 1,
+          "positive": 0,
           "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Caribbean",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
         }
       ],
       "samples": [
         {
-          "id": "bluesky:3n5orfbtrgc2h",
+          "id": "bluesky:3n5qhwtykk224",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/marcusmajors.bsky.social/post/3n5orfbtrgc2h",
-          "author": "@marcusmajors.bsky.social",
-          "posted_at": "2026-12-27T23:22:59.516Z",
-          "excerpt": "A little Caribbean photo diary. 🇧🇸🌴 Spent the day at The Beach Club at Bimini, Bahamas, while sailing with Virgin Voyages. Good food, beautiful water, and isla…",
-          "sentiment": "positive",
-          "sentiment_reason": "lovely Bimini beach club day",
+          "url": "https://bsky.app/profile/jillyfromthehilly.bsky.social/post/3n5qhwtykk224",
+          "author": "@jillyfromthehilly.bsky.social",
+          "posted_at": "2026-12-28T15:39:11.039Z",
+          "excerpt": "I made the mistake of taking an MSC cruise out of Miami to the Bahamas. 90% of the passengers were Cuban. Racist as all hell.",
+          "sentiment": "negative",
+          "sentiment_reason": "bad experience on MSC cruise",
           "rated_by": "model",
           "brands": [
-            "virgin"
+            "msc"
           ],
           "ships": [],
           "destinations": [
-            "Caribbean",
             "Bahamas"
           ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qi7r6jye2n",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/touristly.bsky.social/post/3n5qi7r6jye2n",
+          "author": "@touristly.bsky.social",
+          "posted_at": "2026-12-28T15:44:10.060798+00:00",
+          "excerpt": "🛳️ MSC Cruises orders 4 new ships from Germany's Meyer Werft, each carrying up to 5,400 passengers, with the first due in 2030.",
+          "sentiment": "positive",
+          "sentiment_reason": "new ship order",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [],
           "topics": []
         }
       ]
     },
     {
-      "posts": 9,
-      "positive": 5,
-      "neutral": 2,
-      "negative": 2,
+      "posts": 4,
+      "positive": 3,
+      "neutral": 1,
+      "negative": 0,
       "platforms": {
         "bluesky": {
-          "posts": 9,
-          "positive": 5,
-          "neutral": 2,
-          "negative": 2,
-          "net_score": 33,
-          "weighted_score": 33
+          "posts": 4,
+          "positive": 3,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 75,
+          "weighted_score": 75
         }
       },
-      "net_score": 33,
-      "weighted_score": 33,
+      "net_score": 75,
+      "weighted_score": 75,
       "key": "disney",
       "name": "Disney Cruise Line",
       "group": "Other",
@@ -1677,143 +775,43 @@
           "negative": 0,
           "net_score": 100,
           "weighted_score": 100,
-          "name": "Disney Destiny",
+          "name": "Disney Magic",
           "brand": "disney",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n5jbyoyea22d",
+              "id": "bluesky:3n5qjszkxzh2i",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/jadpeanut.bsky.social/post/3n5jbyoyea22d",
-              "author": "@jadpeanut.bsky.social",
-              "posted_at": "2026-12-25T19:04:12.271Z",
-              "excerpt": "Realized I didn’t share the rest of the pics from my Disney Cruise. A look at Cafe Merida. The Brave themed cafe on the Disney Destiny",
+              "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5qjszkxzh2i",
+              "author": "@visiteenfamille.fr",
+              "posted_at": "2026-12-28T16:12:49.687Z",
+              "excerpt": "Marvel Days at Sea revient sur le Disney Magic début 2027 visiteenfamille.fr/19267-marvel...",
               "sentiment": "positive",
-              "sentiment_reason": "Disney Destiny cafe photos",
+              "sentiment_reason": "Marvel Days at Sea returns",
               "rated_by": "model",
               "brands": [
                 "disney"
               ],
               "ships": [
-                "Disney Destiny"
+                "Disney Magic"
               ],
               "destinations": [],
               "topics": []
             }
           ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Disney Fantasy",
-          "brand": "disney",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5ntbt557e2n",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-27T14:24:10.488Z",
-              "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Port Canaveral",
-              "rated_by": "model",
-              "brands": [
-                "princess",
-                "rci",
-                "ncl",
-                "msc",
-                "disney"
-              ],
-              "ships": [
-                "Sky Princess",
-                "Star of the Seas",
-                "Norwegian Epic",
-                "MSC Seashore",
-                "Disney Fantasy"
-              ],
-              "destinations": [
-                "Florida homeports"
-              ],
-              "topics": []
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Disney Treasure",
-          "brand": "disney",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5qehpeick26",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-              "author": "@cruiseshiptracking.bsky.social",
-              "posted_at": "2026-12-28T14:37:00.953Z",
-              "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-              "sentiment": "neutral",
-              "sentiment_reason": "busy Cozumel",
-              "rated_by": "model",
-              "brands": [
-                "rci",
-                "ncl",
-                "disney"
-              ],
-              "ships": [
-                "Mariner of the Seas",
-                "Norwegian Viva",
-                "Norwegian Joy",
-                "Disney Treasure"
-              ],
-              "destinations": [
-                "Cozumel"
-              ],
-              "topics": []
-            }
-          ]
         }
       ],
-      "destinations": [
-        {
-          "name": "Florida homeports",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        },
-        {
-          "name": "Cozumel",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      ],
+      "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n5ofmlzsv22x",
+          "id": "bluesky:3n5rlkbahwc23",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/kausinghavok.bsky.social/post/3n5ofmlzsv22x",
-          "author": "@kausinghavok.bsky.social",
-          "posted_at": "2026-12-27T19:52:20.189Z",
-          "excerpt": "Ohhh if you've already been on a Disney cruise then don't bother looking at Carnival. It's like flying coach when you're used to first class. Ain't no hot towe…",
-          "sentiment": "negative",
-          "sentiment_reason": "Carnival inferior to Disney",
+          "url": "https://bsky.app/profile/profbardlaw.bsky.social/post/3n5rlkbahwc23",
+          "author": "@profbardlaw.bsky.social",
+          "posted_at": "2026-12-29T02:16:23.427Z",
+          "excerpt": "In fact the closest I’ve ever gotten to Cuba was sailing by on a family Disney Cruise!",
+          "sentiment": "positive",
+          "sentiment_reason": "family Disney cruise memory",
           "rated_by": "model",
           "brands": [
             "disney"
@@ -1823,51 +821,20 @@
           "topics": []
         },
         {
-          "id": "bluesky:3n5jbyoyea22d",
+          "id": "bluesky:3n5qs5yvrjs2v",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jadpeanut.bsky.social/post/3n5jbyoyea22d",
-          "author": "@jadpeanut.bsky.social",
-          "posted_at": "2026-12-25T19:04:12.271Z",
-          "excerpt": "Realized I didn’t share the rest of the pics from my Disney Cruise. A look at Cafe Merida. The Brave themed cafe on the Disney Destiny",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney Destiny cafe photos",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [
-            "Disney Destiny"
-          ],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n5qs5yvrjs2v",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-28T18:42:08.490Z",
+          "excerpt": "Special Offers on Disney Cruise Line Sailings as of December 28, 2026 disneycruiselineblog.com/2026/12/spec...",
           "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
+          "sentiment_reason": "special offers",
           "rated_by": "model",
           "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
             "disney"
           ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
+          "ships": [],
+          "destinations": [],
           "topics": []
         }
       ]
@@ -1885,116 +852,56 @@
     "ships": [],
     "destinations": [
       {
-        "posts": 9,
+        "posts": 13,
         "positive": 4,
         "neutral": 2,
-        "negative": 3,
-        "net_score": 11,
-        "weighted_score": 11,
+        "negative": 7,
+        "net_score": -23,
+        "weighted_score": -23,
         "name": "Caribbean",
         "standout": true,
         "samples": [
           {
-            "id": "bluesky:3n5ofb6q7is2q",
+            "id": "bluesky:3n5r5kkq67s2e",
             "platform": "bluesky",
-            "url": "https://bsky.app/profile/terita.bsky.social/post/3n5ofb6q7is2q",
-            "author": "@terita.bsky.social",
-            "posted_at": "2026-12-27T19:45:57.144Z",
-            "excerpt": "My family does carnival every year. I didn’t hate last year’s trip but the staff’s racism jumped out this time. I do like that you see people who look like you…",
+            "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+            "author": "@wandamocats.bsky.social",
+            "posted_at": "2026-12-28T22:06:00.995Z",
+            "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
             "sentiment": "negative",
-            "sentiment_reason": "staff racism on Carnival trip",
+            "sentiment_reason": "wouldn't take a Caribbean cruise now",
             "rated_by": "model",
             "brands": [
-              "rci"
+              "princess"
             ],
             "ships": [],
             "destinations": [
               "Caribbean"
             ],
-            "topics": [
-              "Service & crew"
-            ]
+            "topics": []
           },
           {
-            "id": "bluesky:3n5jo5mxxn22p",
+            "id": "bluesky:3n5rbyhvemc2q",
             "platform": "bluesky",
-            "url": "https://bsky.app/profile/glow1nthedork.bsky.social/post/3n5jo5mxxn22p",
-            "author": "@glow1nthedork.bsky.social",
-            "posted_at": "2026-12-25T22:41:42.845Z",
-            "excerpt": "Royal Caribbean, Explorer of the Seas! My first time doing a cruise, and, it's, I dunno! I'd be lying if I said I didn't wanna spend more time with friends and…",
+            "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+            "author": "@fionatherescuemutt.bsky.social",
+            "posted_at": "2026-12-28T23:25:22.745Z",
+            "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
             "sentiment": "positive",
-            "sentiment_reason": "first cruise on Explorer of the Seas",
+            "sentiment_reason": "Mariner of the Seas cabin tour",
             "rated_by": "model",
             "brands": [
               "rci"
             ],
             "ships": [
-              "Explorer of the Seas"
+              "Mariner of the Seas"
             ],
             "destinations": [
               "Caribbean"
             ],
-            "topics": []
-          }
-        ]
-      },
-      {
-        "posts": 3,
-        "positive": 0,
-        "neutral": 2,
-        "negative": 1,
-        "net_score": -33,
-        "weighted_score": -33,
-        "name": "Cozumel",
-        "standout": true,
-        "samples": [
-          {
-            "id": "bluesky:3n5jqchuggc2p",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/cruisehive.com/post/3n5jqchuggc2p",
-            "author": "@cruisehive.com",
-            "posted_at": "2026-12-25T23:20:12.741Z",
-            "excerpt": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
-            "sentiment": "negative",
-            "sentiment_reason": "Christmas Cozumel call cancelled",
-            "rated_by": "model",
-            "brands": [
-              "rci"
-            ],
-            "ships": [
-              "Symphony of the Seas"
-            ],
-            "destinations": [
-              "Caribbean",
-              "Cozumel"
-            ],
-            "topics": []
-          },
-          {
-            "id": "bluesky:3n5lcyiylbq2o",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-            "author": "@cruiseshiptracking.bsky.social",
-            "posted_at": "2026-12-26T14:27:18.562Z",
-            "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-            "sentiment": "neutral",
-            "sentiment_reason": "Cozumel port day",
-            "rated_by": "model",
-            "brands": [
-              "carnival",
-              "rci",
-              "ncl"
-            ],
-            "ships": [
-              "Carnival Breeze",
-              "Explorer of the Seas",
-              "Norwegian Gem"
-            ],
-            "destinations": [
-              "Cozumel",
-              "Mediterranean"
-            ],
-            "topics": []
+            "topics": [
+              "Cabins & ship condition"
+            ]
           }
         ]
       }
@@ -2002,172 +909,35 @@
   },
   "ships": [
     {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 50,
-      "weighted_score": 50,
-      "name": "Explorer of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5jo5mxxn22p",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/glow1nthedork.bsky.social/post/3n5jo5mxxn22p",
-          "author": "@glow1nthedork.bsky.social",
-          "posted_at": "2026-12-25T22:41:42.845Z",
-          "excerpt": "Royal Caribbean, Explorer of the Seas! My first time doing a cruise, and, it's, I dunno! I'd be lying if I said I didn't wanna spend more time with friends and…",
-          "sentiment": "positive",
-          "sentiment_reason": "first cruise on Explorer of the Seas",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Explorer of the Seas"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5lcyiylbq2o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "rci",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
       "posts": 1,
       "positive": 0,
       "neutral": 1,
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "Adventure of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ordwdaf52o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ordwdaf52o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T23:22:13.049Z",
-          "excerpt": "Where is Adventure of the Seas? 🛳️ At 5:40 PM ET she was at sea about 33 km off PortMiami, doing 14.8 knots. Have you sailed her? https://www.cruiseshiptrackin…",
-          "sentiment": "neutral",
-          "sentiment_reason": "ship position",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Adventure of the Seas"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Carnival Breeze",
+      "name": "Carnival Celebration",
       "brand": "carnival",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5lcyiylbq2o",
+          "id": "bluesky:3n5rjzc6pav22",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "rci",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Carnival Glory",
-      "brand": "carnival",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5lvno7leun5",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5lvno7leun5",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
           "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-26T20:01:19.873Z",
-          "excerpt": "Carnival Glory sails 3 and 4 day Bahamas cruises from Port Canaveral, through 2026 and into early 2027. Built in 2003, she carries about 2,980 guests: an easy…",
+          "posted_at": "2026-12-29T01:49:01.575Z",
+          "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
           "sentiment": "neutral",
-          "sentiment_reason": "Carnival Glory itinerary",
+          "sentiment_reason": "guests informed of Cuba strike",
           "rated_by": "model",
           "brands": [
             "carnival"
           ],
           "ships": [
-            "Carnival Glory"
+            "Carnival Celebration",
+            "Carnival Spirit"
           ],
-          "destinations": [
-            "Bahamas",
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
+          "destinations": [],
+          "topics": []
         }
       ]
     },
@@ -2178,25 +948,26 @@
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "Celebrity Edge",
-      "brand": "celebrity",
+      "name": "Carnival Spirit",
+      "brand": "carnival",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5jcapc7lv2e",
+          "id": "bluesky:3n5rjzc6pav22",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5jcapc7lv2e",
-          "author": "@otepotifacts.bsky.social",
-          "posted_at": "2026-12-25T19:08:40.056Z",
-          "excerpt": "We see you in Dunedin 🚢 Celebrity Edge 📍 Arrive 26 Dec at 07:45, Beach Street, Port Otago 👥 4,750 pax Today's full events and schedules 🔗 https://cruise-news.n…",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-29T01:49:01.575Z",
+          "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
           "sentiment": "neutral",
-          "sentiment_reason": "Celebrity Edge in Dunedin",
+          "sentiment_reason": "guests informed of Cuba strike",
           "rated_by": "model",
           "brands": [
-            "celebrity"
+            "carnival"
           ],
           "ships": [
-            "Celebrity Edge"
+            "Carnival Celebration",
+            "Carnival Spirit"
           ],
           "destinations": [],
           "topics": []
@@ -2210,108 +981,27 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Disney Destiny",
+      "name": "Disney Magic",
       "brand": "disney",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5jbyoyea22d",
+          "id": "bluesky:3n5qjszkxzh2i",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jadpeanut.bsky.social/post/3n5jbyoyea22d",
-          "author": "@jadpeanut.bsky.social",
-          "posted_at": "2026-12-25T19:04:12.271Z",
-          "excerpt": "Realized I didn’t share the rest of the pics from my Disney Cruise. A look at Cafe Merida. The Brave themed cafe on the Disney Destiny",
+          "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5qjszkxzh2i",
+          "author": "@visiteenfamille.fr",
+          "posted_at": "2026-12-28T16:12:49.687Z",
+          "excerpt": "Marvel Days at Sea revient sur le Disney Magic début 2027 visiteenfamille.fr/19267-marvel...",
           "sentiment": "positive",
-          "sentiment_reason": "Disney Destiny cafe photos",
+          "sentiment_reason": "Marvel Days at Sea returns",
           "rated_by": "model",
           "brands": [
             "disney"
           ],
           "ships": [
-            "Disney Destiny"
+            "Disney Magic"
           ],
           "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Disney Fantasy",
-      "brand": "disney",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Disney Treasure",
-      "brand": "disney",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5qehpeick26",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-28T14:37:00.953Z",
-          "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Cozumel",
-          "rated_by": "model",
-          "brands": [
-            "rci",
-            "ncl",
-            "disney"
-          ],
-          "ships": [
-            "Mariner of the Seas",
-            "Norwegian Viva",
-            "Norwegian Joy",
-            "Disney Treasure"
-          ],
-          "destinations": [
-            "Cozumel"
-          ],
           "topics": []
         }
       ]
@@ -2323,137 +1013,29 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Jewel of the Seas",
+      "name": "Mariner of the Seas",
       "brand": "rci",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5nsifk4rk27",
+          "id": "bluesky:3n5rbyhvemc2q",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n5nsifk4rk27",
-          "author": "@getwanderlost.bsky.social",
-          "posted_at": "2026-12-27T14:09:58.069Z",
-          "excerpt": "Come tour Royal Caribbean’s Jewel of the Seas with us! We’re walking through every deck of this classic Radiance-class ship; from the glass-roofed Solarium & V…",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
           "sentiment": "positive",
-          "sentiment_reason": "Jewel of the Seas tour",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
           "rated_by": "model",
           "brands": [
             "rci"
           ],
           "ships": [
-            "Jewel of the Seas"
+            "Mariner of the Seas"
           ],
           "destinations": [
             "Caribbean"
           ],
-          "topics": [
-            "Food & dining"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 0,
-      "negative": 1,
-      "net_score": -100,
-      "weighted_score": -100,
-      "name": "MSC Seascape",
-      "brand": "msc",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5mfxonfoc2d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5mfxonfoc2d",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-27T00:53:12.549Z",
-          "excerpt": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports. www.cruisehive.com/msc-seascape... #crusie #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "high winds cancel two ports",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC Seascape"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "MSC Seashore",
-      "brand": "msc",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "MSC World America",
-      "brand": "msc",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5mcsmowc22g",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/voyantra.bsky.social/post/3n5mcsmowc22g",
-          "author": "@voyantra.bsky.social",
-          "posted_at": "2026-12-26T23:56:41.505Z",
-          "excerpt": "On MSC, your cabin decides if you get the thermal spa. This one on MSC World America has 8 spots, from a snow room to a salt room. Yacht Club and Aurea guests…",
-          "sentiment": "neutral",
-          "sentiment_reason": "MSC thermal spa access by cabin",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC World America"
-          ],
-          "destinations": [],
           "topics": [
             "Cabins & ship condition"
           ]
@@ -2462,445 +1044,30 @@
     },
     {
       "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Mariner of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5qehpeick26",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-28T14:37:00.953Z",
-          "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Cozumel",
-          "rated_by": "model",
-          "brands": [
-            "rci",
-            "ncl",
-            "disney"
-          ],
-          "ships": [
-            "Mariner of the Seas",
-            "Norwegian Viva",
-            "Norwegian Joy",
-            "Disney Treasure"
-          ],
-          "destinations": [
-            "Cozumel"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Nieuw Statendam",
-      "brand": "hal",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5mawvz3lb2z",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5mawvz3lb2z",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T23:23:17.226Z",
-          "excerpt": "Nieuw Statendam spotlight 🛳️ Holland America's Pinnacle Class ship: 299 m, 99,836 GT, built in 2018. Would you pick her for a winter cruise? https://www.cruise…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Nieuw Statendam spotlight",
-          "rated_by": "model",
-          "brands": [
-            "hal"
-          ],
-          "ships": [
-            "Nieuw Statendam"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Norwegian Epic",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Norwegian Gem",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5lcyiylbq2o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "rci",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Norwegian Joy",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5qehpeick26",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-28T14:37:00.953Z",
-          "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Cozumel",
-          "rated_by": "model",
-          "brands": [
-            "rci",
-            "ncl",
-            "disney"
-          ],
-          "ships": [
-            "Mariner of the Seas",
-            "Norwegian Viva",
-            "Norwegian Joy",
-            "Disney Treasure"
-          ],
-          "destinations": [
-            "Cozumel"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Norwegian Viva",
-      "brand": "ncl",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5qehpeick26",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-28T14:37:00.953Z",
-          "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Cozumel",
-          "rated_by": "model",
-          "brands": [
-            "rci",
-            "ncl",
-            "disney"
-          ],
-          "ships": [
-            "Mariner of the Seas",
-            "Norwegian Viva",
-            "Norwegian Joy",
-            "Disney Treasure"
-          ],
-          "destinations": [
-            "Cozumel"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
       "positive": 1,
       "neutral": 0,
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Ovation of the Seas",
-      "brand": "rci",
+      "name": "Queen Anne",
+      "brand": "cunard",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5jqrp5hbz2n",
+          "id": "bluesky:3n5r5v6drvc2d",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5jqrp5hbz2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-25T23:28:43.344Z",
-          "excerpt": "Quantum-class ships look great in San Pedro—the North Star observation capsule makes Ovation of the Seas unmistakable from the pier. Did you catch her sailing…",
+          "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+          "author": "@exeterobservatory.com",
+          "posted_at": "2026-12-28T22:11:57.101Z",
+          "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
           "sentiment": "positive",
-          "sentiment_reason": "Ovation of the Seas looks great",
+          "sentiment_reason": "lecturing and enjoying Queen Anne",
           "rated_by": "model",
           "brands": [
-            "rci"
+            "cunard"
           ],
           "ships": [
-            "Ovation of the Seas"
-          ],
-          "destinations": [
-            "West Coast homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Seabourn Encore",
-      "brand": "seabourn",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5lswzq5yf2w",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5lswzq5yf2w",
-          "author": "@cambodiaexpats.bsky.social",
-          "posted_at": "2026-12-26T19:12:49.149Z",
-          "excerpt": "The luxury cruise ship Seabourn Encore brought 580 tourists of 30 nationalities to Sihanoukville on December 26. cambodiaexpatsonline.com/newsworthy/s...",
-          "sentiment": "neutral",
-          "sentiment_reason": "Seabourn Encore in Sihanoukville",
-          "rated_by": "model",
-          "brands": [
-            "seabourn"
-          ],
-          "ships": [
-            "Seabourn Encore"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Sky Princess",
-      "brand": "princess",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Star of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ntbt557e2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-          "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 0,
-      "negative": 1,
-      "net_score": -100,
-      "weighted_score": -100,
-      "name": "Symphony of the Seas",
-      "brand": "rci",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5jqchuggc2p",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5jqchuggc2p",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-25T23:20:12.741Z",
-          "excerpt": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "Christmas Cozumel call cancelled",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Symphony of the Seas"
-          ],
-          "destinations": [
-            "Caribbean",
-            "Cozumel"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Volendam",
-      "brand": "hal",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5lpppgg2c25",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/mollyploofkins.bsky.social/post/3n5lpppgg2c25",
-          "author": "@mollyploofkins.bsky.social",
-          "posted_at": "2026-12-26T18:15:02.613Z",
-          "excerpt": "On December 24, 2026, passengers aboard Holland America Line’s cruise ship MS Volendam spotted the U.S. Navy expeditionary sea base USS Hershel “Woody” William…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Volendam guests spot Navy ship off Cuba",
-          "rated_by": "model",
-          "brands": [
-            "hal"
-          ],
-          "ships": [
-            "Volendam"
+            "Queen Anne"
           ],
           "destinations": [],
           "topics": []
@@ -2910,123 +1077,94 @@
   ],
   "destinations": [
     {
-      "posts": 9,
+      "posts": 13,
       "positive": 4,
       "neutral": 2,
-      "negative": 3,
-      "net_score": 11,
-      "weighted_score": 11,
+      "negative": 7,
+      "net_score": -23,
+      "weighted_score": -23,
       "name": "Caribbean",
       "standout": true,
       "samples": [
         {
-          "id": "bluesky:3n5ofb6q7is2q",
+          "id": "bluesky:3n5r5kkq67s2e",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/terita.bsky.social/post/3n5ofb6q7is2q",
-          "author": "@terita.bsky.social",
-          "posted_at": "2026-12-27T19:45:57.144Z",
-          "excerpt": "My family does carnival every year. I didn’t hate last year’s trip but the staff’s racism jumped out this time. I do like that you see people who look like you…",
+          "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+          "author": "@wandamocats.bsky.social",
+          "posted_at": "2026-12-28T22:06:00.995Z",
+          "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
           "sentiment": "negative",
-          "sentiment_reason": "staff racism on Carnival trip",
+          "sentiment_reason": "wouldn't take a Caribbean cruise now",
           "rated_by": "model",
           "brands": [
-            "rci"
+            "princess"
           ],
           "ships": [],
           "destinations": [
             "Caribbean"
           ],
-          "topics": [
-            "Service & crew"
-          ]
+          "topics": []
         },
         {
-          "id": "bluesky:3n5jo5mxxn22p",
+          "id": "bluesky:3n5rbyhvemc2q",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/glow1nthedork.bsky.social/post/3n5jo5mxxn22p",
-          "author": "@glow1nthedork.bsky.social",
-          "posted_at": "2026-12-25T22:41:42.845Z",
-          "excerpt": "Royal Caribbean, Explorer of the Seas! My first time doing a cruise, and, it's, I dunno! I'd be lying if I said I didn't wanna spend more time with friends and…",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
           "sentiment": "positive",
-          "sentiment_reason": "first cruise on Explorer of the Seas",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
           "rated_by": "model",
           "brands": [
             "rci"
           ],
           "ships": [
-            "Explorer of the Seas"
+            "Mariner of the Seas"
           ],
           "destinations": [
             "Caribbean"
           ],
-          "topics": []
+          "topics": [
+            "Cabins & ship condition"
+          ]
         }
       ]
     },
     {
-      "posts": 3,
+      "posts": 1,
       "positive": 0,
-      "neutral": 2,
+      "neutral": 0,
       "negative": 1,
-      "net_score": -33,
-      "weighted_score": -33,
-      "name": "Cozumel",
-      "standout": true,
+      "net_score": -100,
+      "weighted_score": -100,
+      "name": "Bahamas",
+      "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5jqchuggc2p",
+          "id": "bluesky:3n5qhwtykk224",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5jqchuggc2p",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-25T23:20:12.741Z",
-          "excerpt": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+          "url": "https://bsky.app/profile/jillyfromthehilly.bsky.social/post/3n5qhwtykk224",
+          "author": "@jillyfromthehilly.bsky.social",
+          "posted_at": "2026-12-28T15:39:11.039Z",
+          "excerpt": "I made the mistake of taking an MSC cruise out of Miami to the Bahamas. 90% of the passengers were Cuban. Racist as all hell.",
           "sentiment": "negative",
-          "sentiment_reason": "Christmas Cozumel call cancelled",
+          "sentiment_reason": "bad experience on MSC cruise",
           "rated_by": "model",
           "brands": [
-            "rci"
+            "msc"
           ],
-          "ships": [
-            "Symphony of the Seas"
-          ],
+          "ships": [],
           "destinations": [
-            "Caribbean",
-            "Cozumel"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5lcyiylbq2o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "rci",
-            "ncl"
-          ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
-          "destinations": [
-            "Cozumel",
-            "Mediterranean"
+            "Bahamas"
           ],
           "topics": []
         }
       ]
     },
     {
-      "posts": 3,
+      "posts": 1,
       "positive": 0,
-      "neutral": 3,
+      "neutral": 1,
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
@@ -3034,89 +1172,24 @@
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5ntbt557e2n",
+          "id": "bluesky:3n5sjylkzcc2w",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-27T14:24:10.488Z",
-          "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5sjylkzcc2w",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-29T11:21:16.277Z",
+          "excerpt": "Port Everglades And Royal Caribbean Group Extend Partnership Through 2030 👇👇 cruise-news.net/port-everglade… Image: © 2026 Port Everglades. All Rights Reserved",
           "sentiment": "neutral",
-          "sentiment_reason": "busy Port Canaveral",
+          "sentiment_reason": "port agreement news",
           "rated_by": "model",
           "brands": [
-            "princess",
-            "rci",
-            "ncl",
-            "msc",
-            "disney"
-          ],
-          "ships": [
-            "Sky Princess",
-            "Star of the Seas",
-            "Norwegian Epic",
-            "MSC Seashore",
-            "Disney Fantasy"
-          ],
-          "destinations": [
-            "Florida homeports"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 50,
-      "weighted_score": 50,
-      "name": "Bahamas",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5orfbtrgc2h",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/marcusmajors.bsky.social/post/3n5orfbtrgc2h",
-          "author": "@marcusmajors.bsky.social",
-          "posted_at": "2026-12-27T23:22:59.516Z",
-          "excerpt": "A little Caribbean photo diary. 🇧🇸🌴 Spent the day at The Beach Club at Bimini, Bahamas, while sailing with Virgin Voyages. Good food, beautiful water, and isla…",
-          "sentiment": "positive",
-          "sentiment_reason": "lovely Bimini beach club day",
-          "rated_by": "model",
-          "brands": [
-            "virgin"
+            "rci"
           ],
           "ships": [],
           "destinations": [
             "Caribbean",
-            "Bahamas"
-          ],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5lvno7leun5",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5lvno7leun5",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-26T20:01:19.873Z",
-          "excerpt": "Carnival Glory sails 3 and 4 day Bahamas cruises from Port Canaveral, through 2026 and into early 2027. Built in 2003, she carries about 2,980 guests: an easy…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Carnival Glory itinerary",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Glory"
-          ],
-          "destinations": [
-            "Bahamas",
             "Florida homeports"
           ],
-          "topics": [
-            "New ships & launches"
-          ]
+          "topics": []
         }
       ]
     },
@@ -3127,65 +1200,25 @@
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "Mediterranean",
+      "name": "Panama Canal",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5lcyiylbq2o",
+          "id": "bluesky:3n5qwmb5ink2r",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-26T14:27:18.562Z",
-          "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
+          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n5qwmb5ink2r",
+          "author": "@0oiiiiio0.bsky.social",
+          "posted_at": "2026-12-28T20:01:41.862Z",
+          "excerpt": "Went on a Holland America Panama Canal cruise in 99 with family. The cruise was mostly retirees and only like 50 kids / 50 teens. Mom & I mostly stayed inside…",
           "sentiment": "neutral",
-          "sentiment_reason": "Cozumel port day",
+          "sentiment_reason": "memories of HAL Panama Canal cruise",
           "rated_by": "model",
           "brands": [
-            "carnival",
-            "rci",
-            "ncl"
+            "hal"
           ],
-          "ships": [
-            "Carnival Breeze",
-            "Explorer of the Seas",
-            "Norwegian Gem"
-          ],
+          "ships": [],
           "destinations": [
-            "Cozumel",
-            "Mediterranean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "West Coast homeports",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5jqrp5hbz2n",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5jqrp5hbz2n",
-          "author": "@cruiseshiptracking.bsky.social",
-          "posted_at": "2026-12-25T23:28:43.344Z",
-          "excerpt": "Quantum-class ships look great in San Pedro—the North Star observation capsule makes Ovation of the Seas unmistakable from the pier. Did you catch her sailing…",
-          "sentiment": "positive",
-          "sentiment_reason": "Ovation of the Seas looks great",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Ovation of the Seas"
-          ],
-          "destinations": [
-            "West Coast homeports"
+            "Panama Canal"
           ],
           "topics": []
         }
@@ -3200,87 +1233,71 @@
       "negative": 1,
       "net_score": -100,
       "weighted_score": -100,
-      "label": "Norovirus & illness",
-      "highlight": true,
-      "boost": 1.5,
-      "rank": 1.5,
+      "label": "Booking & customer service",
+      "highlight": false,
+      "boost": 1.2,
+      "rank": 1.2,
       "brands": [
-        "carnival"
+        "rci"
       ],
       "samples": [
         {
-          "id": "bluesky:3n5jbuwk77s27",
+          "id": "bluesky:3n5qs4l436s22",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jenvn.bsky.social/post/3n5jbuwk77s27",
-          "author": "@jenvn.bsky.social",
-          "posted_at": "2026-12-25T19:02:05.985Z",
-          "excerpt": "Said the carnival cruise norovirus survivors",
+          "url": "https://bsky.app/profile/magikell.net/post/3n5qs4l436s22",
+          "author": "@magikell.net",
+          "posted_at": "2026-12-28T18:41:20.463Z",
+          "excerpt": "Does Royal Caribbean have a refund in case of war policy cause uhhhhhhhhh",
           "sentiment": "negative",
-          "sentiment_reason": "norovirus joke",
+          "sentiment_reason": "asks about war refund policy",
           "rated_by": "model",
           "brands": [
-            "carnival"
+            "rci"
           ],
           "ships": [],
-          "destinations": [],
+          "destinations": [
+            "Caribbean"
+          ],
           "topics": [
-            "Norovirus & illness"
+            "Booking & customer service"
           ]
         }
       ]
     },
     {
-      "posts": 2,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 1,
-      "net_score": -50,
-      "weighted_score": -50,
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
       "label": "Cabins & ship condition",
       "highlight": false,
       "boost": 1.0,
-      "rank": 2.0,
+      "rank": 1.0,
       "brands": [
-        "msc",
-        "princess"
+        "rci"
       ],
       "samples": [
         {
-          "id": "bluesky:3n5qcw5bnw224",
+          "id": "bluesky:3n5rbyhvemc2q",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n5qcw5bnw224",
-          "author": "@cruisespotlight.bsky.social",
-          "posted_at": "2026-12-28T14:09:18.510Z",
-          "excerpt": "SCAM ALERT: Princess Cruises guests are receiving convincing phishing emails requesting payment. What's particularly concerning is that these emails contain ac…",
-          "sentiment": "negative",
-          "sentiment_reason": "phishing scam alert",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
           "rated_by": "model",
           "brands": [
-            "princess"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Cabins & ship condition"
-          ]
-        },
-        {
-          "id": "bluesky:3n5mcsmowc22g",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/voyantra.bsky.social/post/3n5mcsmowc22g",
-          "author": "@voyantra.bsky.social",
-          "posted_at": "2026-12-26T23:56:41.505Z",
-          "excerpt": "On MSC, your cabin decides if you get the thermal spa. This one on MSC World America has 8 spots, from a snow room to a salt room. Yacht Club and Aurea guests…",
-          "sentiment": "neutral",
-          "sentiment_reason": "MSC thermal spa access by cabin",
-          "rated_by": "model",
-          "brands": [
-            "msc"
+            "rci"
           ],
           "ships": [
-            "MSC World America"
+            "Mariner of the Seas"
           ],
-          "destinations": [],
+          "destinations": [
+            "Caribbean"
+          ],
           "topics": [
             "Cabins & ship condition"
           ]
@@ -3294,87 +1311,6 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "label": "Food & dining",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 1.0,
-      "brands": [
-        "rci"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5nsifk4rk27",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n5nsifk4rk27",
-          "author": "@getwanderlost.bsky.social",
-          "posted_at": "2026-12-27T14:09:58.069Z",
-          "excerpt": "Come tour Royal Caribbean’s Jewel of the Seas with us! We’re walking through every deck of this classic Radiance-class ship; from the glass-roofed Solarium & V…",
-          "sentiment": "positive",
-          "sentiment_reason": "Jewel of the Seas tour",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [
-            "Jewel of the Seas"
-          ],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": [
-            "Food & dining"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "label": "New ships & launches",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 1.0,
-      "brands": [
-        "carnival"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5lvno7leun5",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5lvno7leun5",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-26T20:01:19.873Z",
-          "excerpt": "Carnival Glory sails 3 and 4 day Bahamas cruises from Port Canaveral, through 2026 and into early 2027. Built in 2003, she carries about 2,980 guests: an easy…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Carnival Glory itinerary",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [
-            "Carnival Glory"
-          ],
-          "destinations": [
-            "Bahamas",
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 0,
-      "negative": 1,
-      "net_score": -100,
-      "weighted_score": -100,
       "label": "Service & crew",
       "highlight": false,
       "boost": 1.0,
@@ -3384,14 +1320,14 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n5ofb6q7is2q",
+          "id": "bluesky:3n5srysrmm223",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/terita.bsky.social/post/3n5ofb6q7is2q",
-          "author": "@terita.bsky.social",
-          "posted_at": "2026-12-27T19:45:57.144Z",
-          "excerpt": "My family does carnival every year. I didn’t hate last year’s trip but the staff’s racism jumped out this time. I do like that you see people who look like you…",
-          "sentiment": "negative",
-          "sentiment_reason": "staff racism on Carnival trip",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5srysrmm223",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-29T13:44:33.767Z",
+          "excerpt": "Inside Royal Caribbean's crew-only Christmas celebration www.royalcaribbeanblog.com/2026/12/29/r...",
+          "sentiment": "positive",
+          "sentiment_reason": "crew Christmas celebration",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -3409,152 +1345,90 @@
   ],
   "posts": [
     {
-      "id": "bluesky:3n5jbuwk77s27",
+      "id": "bluesky:3n5qhct5zkk2v",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/jenvn.bsky.social/post/3n5jbuwk77s27",
-      "author": "@jenvn.bsky.social",
-      "posted_at": "2026-12-25T19:02:05.985Z",
-      "excerpt": "Said the carnival cruise norovirus survivors",
-      "sentiment": "negative",
-      "sentiment_reason": "norovirus joke",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Norovirus & illness"
-      ]
-    },
-    {
-      "id": "bluesky:3n5jbyoyea22d",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/jadpeanut.bsky.social/post/3n5jbyoyea22d",
-      "author": "@jadpeanut.bsky.social",
-      "posted_at": "2026-12-25T19:04:12.271Z",
-      "excerpt": "Realized I didn’t share the rest of the pics from my Disney Cruise. A look at Cafe Merida. The Brave themed cafe on the Disney Destiny",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5qhct5zkk2v",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-28T15:27:59.081Z",
+      "excerpt": "Royal Caribbean is making it harder for someone else to access your cruise reservation www.royalcaribbeanblog.com/2026/12/28/r...",
       "sentiment": "positive",
-      "sentiment_reason": "Disney Destiny cafe photos",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [
-        "Disney Destiny"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5jcapc7lv2e",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5jcapc7lv2e",
-      "author": "@otepotifacts.bsky.social",
-      "posted_at": "2026-12-25T19:08:40.056Z",
-      "excerpt": "We see you in Dunedin 🚢 Celebrity Edge 📍 Arrive 26 Dec at 07:45, Beach Street, Port Otago 👥 4,750 pax Today's full events and schedules 🔗 https://cruise-news.n…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Celebrity Edge in Dunedin",
-      "rated_by": "model",
-      "brands": [
-        "celebrity"
-      ],
-      "ships": [
-        "Celebrity Edge"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5jdy56txk2w",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/beprva.bsky.social/post/3n5jdy56txk2w",
-      "author": "@beprva.bsky.social",
-      "posted_at": "2026-12-25T19:39:41.103Z",
-      "excerpt": "The spa ladies on Holland America are always so nice. Did the line decorate the ship nicely? They used to out out Dutch Windmills, wooden shoes, etc….",
-      "sentiment": "positive",
-      "sentiment_reason": "Holland America spa staff are nice",
-      "rated_by": "model",
-      "brands": [
-        "hal"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5jo5mxxn22p",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/glow1nthedork.bsky.social/post/3n5jo5mxxn22p",
-      "author": "@glow1nthedork.bsky.social",
-      "posted_at": "2026-12-25T22:41:42.845Z",
-      "excerpt": "Royal Caribbean, Explorer of the Seas! My first time doing a cruise, and, it's, I dunno! I'd be lying if I said I didn't wanna spend more time with friends and…",
-      "sentiment": "positive",
-      "sentiment_reason": "first cruise on Explorer of the Seas",
+      "sentiment_reason": "harder for others to access reservations",
       "rated_by": "model",
       "brands": [
         "rci"
       ],
-      "ships": [
-        "Explorer of the Seas"
-      ],
+      "ships": [],
       "destinations": [
         "Caribbean"
       ],
       "topics": []
     },
     {
-      "id": "bluesky:3n5jqchuggc2p",
+      "id": "bluesky:3n5qhwtykk224",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5jqchuggc2p",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-25T23:20:12.741Z",
-      "excerpt": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "url": "https://bsky.app/profile/jillyfromthehilly.bsky.social/post/3n5qhwtykk224",
+      "author": "@jillyfromthehilly.bsky.social",
+      "posted_at": "2026-12-28T15:39:11.039Z",
+      "excerpt": "I made the mistake of taking an MSC cruise out of Miami to the Bahamas. 90% of the passengers were Cuban. Racist as all hell.",
       "sentiment": "negative",
-      "sentiment_reason": "Christmas Cozumel call cancelled",
+      "sentiment_reason": "bad experience on MSC cruise",
       "rated_by": "model",
       "brands": [
-        "rci"
+        "msc"
       ],
-      "ships": [
-        "Symphony of the Seas"
-      ],
+      "ships": [],
       "destinations": [
-        "Caribbean",
-        "Cozumel"
+        "Bahamas"
       ],
       "topics": []
     },
     {
-      "id": "bluesky:3n5jqrp5hbz2n",
+      "id": "bluesky:3n5qi3emyvc2u",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5jqrp5hbz2n",
-      "author": "@cruiseshiptracking.bsky.social",
-      "posted_at": "2026-12-25T23:28:43.344Z",
-      "excerpt": "Quantum-class ships look great in San Pedro—the North Star observation capsule makes Ovation of the Seas unmistakable from the pier. Did you catch her sailing…",
-      "sentiment": "positive",
-      "sentiment_reason": "Ovation of the Seas looks great",
+      "url": "https://bsky.app/profile/boombuststories.bsky.social/post/3n5qi3emyvc2u",
+      "author": "@boombuststories.bsky.social",
+      "posted_at": "2026-12-28T15:41:42.706Z",
+      "excerpt": "The market read so far is narrower than the headline: S&P 500 -0.5% and Nasdaq -0.6%, but cruise lines took the hit, with Royal Caribbean and Carnival down mor…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise lines take the market hit",
       "rated_by": "model",
       "brands": [
         "rci"
       ],
-      "ships": [
-        "Ovation of the Seas"
-      ],
+      "ships": [],
       "destinations": [
-        "West Coast homeports"
+        "Caribbean"
       ],
       "topics": []
     },
     {
-      "id": "bluesky:3n5kur6ck722c",
+      "id": "bluesky:3n5qi6bfows2s",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5kur6ck722c",
-      "author": "@cruise-news.bsky.social",
-      "posted_at": "2026-12-26T10:12:40.739Z",
-      "excerpt": "@MSC Cruises Unveils Vision For New Frontier Class As It Signs Contracts For Four Next-Generation Ships 👇👇 cruise-news.net/msc-cruises-la… Image: © 2026 MSC Cr…",
+      "url": "https://bsky.app/profile/boombuststories.bsky.social/post/3n5qi6bfows2s",
+      "author": "@boombuststories.bsky.social",
+      "posted_at": "2026-12-28T15:43:19.983Z",
+      "excerpt": "Stocks opened lower but not scared: S&P 500 -0.5% at 7,395, Nasdaq -0.6% at 25,031. Damage is sector-specific: Royal Caribbean and Carnival are down more than…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise stocks down sharply",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qi7r6jye2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/touristly.bsky.social/post/3n5qi7r6jye2n",
+      "author": "@touristly.bsky.social",
+      "posted_at": "2026-12-28T15:44:10.060798+00:00",
+      "excerpt": "🛳️ MSC Cruises orders 4 new ships from Germany's Meyer Werft, each carrying up to 5,400 passengers, with the first due in 2030.",
       "sentiment": "positive",
-      "sentiment_reason": "New Frontier vision",
+      "sentiment_reason": "new ship order",
       "rated_by": "model",
       "brands": [
         "msc"
@@ -3564,57 +1438,106 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n5lcyiylbq2o",
+      "id": "bluesky:3n5qjszkxzh2i",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5lcyiylbq2o",
-      "author": "@cruiseshiptracking.bsky.social",
-      "posted_at": "2026-12-26T14:27:18.562Z",
-      "excerpt": "Saturday in Cozumel 🛳️ As of 8:43 AM ET, 3 ships are in or near port: Carnival Breeze & Norwegian Gem in the port area, plus Explorer of the Seas nearby. Which…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Cozumel port day",
+      "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5qjszkxzh2i",
+      "author": "@visiteenfamille.fr",
+      "posted_at": "2026-12-28T16:12:49.687Z",
+      "excerpt": "Marvel Days at Sea revient sur le Disney Magic début 2027 visiteenfamille.fr/19267-marvel...",
+      "sentiment": "positive",
+      "sentiment_reason": "Marvel Days at Sea returns",
       "rated_by": "model",
       "brands": [
-        "carnival",
-        "rci",
+        "disney"
+      ],
+      "ships": [
+        "Disney Magic"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qkroshyv2i",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/canopyatlas.bsky.social/post/3n5qkroshyv2i",
+      "author": "@canopyatlas.bsky.social",
+      "posted_at": "2026-12-28T16:29:57.770Z",
+      "excerpt": "Royal Caribbean fell 2.4% and Carnival 1.3% after the Cuba strike. Vital Knowledge's Adam Crisafulli said broader markets were taking it \"in stride,\" citing mi…",
+      "sentiment": "negative",
+      "sentiment_reason": "RCL and CCL fall after strike",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp",
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qngezigk22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5qngezigk22",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-28T17:17:20.922Z",
+      "excerpt": "Royal Caribbean Guest Accounts Getting New Security Rules in 2027. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "stronger account security",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qqirh3qc23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/tat360.bsky.social/post/3n5qqirh3qc23",
+      "author": "@tat360.bsky.social",
+      "posted_at": "2026-12-28T18:12:22.286Z",
+      "excerpt": "Live: Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more www.cnbc.com/2026/12/28/s...",
+      "sentiment": "neutral",
+      "sentiment_reason": "NCLH among biggest movers",
+      "rated_by": "model",
+      "brands": [
         "ncl"
       ],
-      "ships": [
-        "Carnival Breeze",
-        "Explorer of the Seas",
-        "Norwegian Gem"
-      ],
-      "destinations": [
-        "Cozumel",
-        "Mediterranean"
-      ],
+      "ships": [],
+      "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n5ljo7dnou2e",
+      "id": "bluesky:3n5qqo5eve22w",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5ljo7dnou2e",
-      "author": "@visiteenfamille.fr",
-      "posted_at": "2026-12-26T16:26:49.460Z",
-      "excerpt": "JonasCon at Sea 2027 : Disney Cruise Line invite les Jonas Brothers visiteenfamille.fr/19168-disney...",
-      "sentiment": "positive",
-      "sentiment_reason": "Jonas Brothers theme cruise",
+      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5qqo5eve22w",
+      "author": "@merlintrader.bsky.social",
+      "posted_at": "2026-12-28T18:15:22.563Z",
+      "excerpt": "$CCL (Carnival Corporation) — A cruise operator, with a possible 2027 catalyst map from yield comparison to capital spending. Get our free newsletter: merlintr…",
+      "sentiment": "neutral",
+      "sentiment_reason": "2027 catalyst analysis",
       "rated_by": "model",
       "brands": [
-        "disney"
+        "carnival_corp"
       ],
       "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n5lm2kwwrs2i",
+      "id": "bluesky:3n5qs4l436s22",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5lm2kwwrs2i",
-      "author": "@queensicez.bsky.social",
-      "posted_at": "2026-12-26T17:09:32.043Z",
-      "excerpt": "Read \"Royal Caribbean Apologizes To Guests Over $120 Cancellation Error On U.S. Cruise\" on SmartNews: l.smartnews.com/p-98REnaVO/1...",
+      "url": "https://bsky.app/profile/magikell.net/post/3n5qs4l436s22",
+      "author": "@magikell.net",
+      "posted_at": "2026-12-28T18:41:20.463Z",
+      "excerpt": "Does Royal Caribbean have a refund in case of war policy cause uhhhhhhhhh",
       "sentiment": "negative",
-      "sentiment_reason": "cancellation error apology",
+      "sentiment_reason": "asks about war refund policy",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -3623,98 +1546,19 @@
       "destinations": [
         "Caribbean"
       ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5lpppgg2c25",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/mollyploofkins.bsky.social/post/3n5lpppgg2c25",
-      "author": "@mollyploofkins.bsky.social",
-      "posted_at": "2026-12-26T18:15:02.613Z",
-      "excerpt": "On December 24, 2026, passengers aboard Holland America Line’s cruise ship MS Volendam spotted the U.S. Navy expeditionary sea base USS Hershel “Woody” William…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Volendam guests spot Navy ship off Cuba",
-      "rated_by": "model",
-      "brands": [
-        "hal"
-      ],
-      "ships": [
-        "Volendam"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5lswzq5yf2w",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5lswzq5yf2w",
-      "author": "@cambodiaexpats.bsky.social",
-      "posted_at": "2026-12-26T19:12:49.149Z",
-      "excerpt": "The luxury cruise ship Seabourn Encore brought 580 tourists of 30 nationalities to Sihanoukville on December 26. cambodiaexpatsonline.com/newsworthy/s...",
-      "sentiment": "neutral",
-      "sentiment_reason": "Seabourn Encore in Sihanoukville",
-      "rated_by": "model",
-      "brands": [
-        "seabourn"
-      ],
-      "ships": [
-        "Seabourn Encore"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5lvno7leun5",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5lvno7leun5",
-      "author": "@cruiseandthemepark.bsky.social",
-      "posted_at": "2026-12-26T20:01:19.873Z",
-      "excerpt": "Carnival Glory sails 3 and 4 day Bahamas cruises from Port Canaveral, through 2026 and into early 2027. Built in 2003, she carries about 2,980 guests: an easy…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Carnival Glory itinerary",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [
-        "Carnival Glory"
-      ],
-      "destinations": [
-        "Bahamas",
-        "Florida homeports"
-      ],
       "topics": [
-        "New ships & launches"
+        "Booking & customer service"
       ]
     },
     {
-      "id": "bluesky:3n5mawvz3lb2z",
+      "id": "bluesky:3n5qs5yvrjs2v",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5mawvz3lb2z",
-      "author": "@cruiseshiptracking.bsky.social",
-      "posted_at": "2026-12-26T23:23:17.226Z",
-      "excerpt": "Nieuw Statendam spotlight 🛳️ Holland America's Pinnacle Class ship: 299 m, 99,836 GT, built in 2018. Would you pick her for a winter cruise? https://www.cruise…",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n5qs5yvrjs2v",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-28T18:42:08.490Z",
+      "excerpt": "Special Offers on Disney Cruise Line Sailings as of December 28, 2026 disneycruiselineblog.com/2026/12/spec...",
       "sentiment": "neutral",
-      "sentiment_reason": "Nieuw Statendam spotlight",
-      "rated_by": "model",
-      "brands": [
-        "hal"
-      ],
-      "ships": [
-        "Nieuw Statendam"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5mbtyoypk2x",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/nukastar.bsky.social/post/3n5mbtyoypk2x",
-      "author": "@nukastar.bsky.social",
-      "posted_at": "2026-12-26T23:39:33.901Z",
-      "excerpt": "Disney cruise line sending me emails like \"you should go on another cruise\" I'd love to! Are you offering it for free",
-      "sentiment": "negative",
-      "sentiment_reason": "wishes Disney cruise were cheaper",
+      "sentiment_reason": "special offers",
       "rated_by": "model",
       "brands": [
         "disney"
@@ -3724,71 +1568,164 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n5mcsmowc22g",
+      "id": "bluesky:3n5qvdkzds22e",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/voyantra.bsky.social/post/3n5mcsmowc22g",
-      "author": "@voyantra.bsky.social",
-      "posted_at": "2026-12-26T23:56:41.505Z",
-      "excerpt": "On MSC, your cabin decides if you get the thermal spa. This one on MSC World America has 8 spots, from a snow room to a salt room. Yacht Club and Aurea guests…",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5qvdkzds22e",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-28T19:38:56.480Z",
+      "excerpt": "Carnival Ship Adjusts Route as Cruise Lines Respond to Strikes in Cuba. www.cruisehive.com/carnival-shi... #cruise #cruises #cruisenews #travelnews",
       "sentiment": "neutral",
-      "sentiment_reason": "MSC thermal spa access by cabin",
+      "sentiment_reason": "Carnival ship adjusts route",
       "rated_by": "model",
       "brands": [
-        "msc"
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qwmb5ink2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n5qwmb5ink2r",
+      "author": "@0oiiiiio0.bsky.social",
+      "posted_at": "2026-12-28T20:01:41.862Z",
+      "excerpt": "Went on a Holland America Panama Canal cruise in 99 with family. The cruise was mostly retirees and only like 50 kids / 50 teens. Mom & I mostly stayed inside…",
+      "sentiment": "neutral",
+      "sentiment_reason": "memories of HAL Panama Canal cruise",
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [
+        "Panama Canal"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r5kkq67s2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+      "author": "@wandamocats.bsky.social",
+      "posted_at": "2026-12-28T22:06:00.995Z",
+      "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
+      "sentiment": "negative",
+      "sentiment_reason": "wouldn't take a Caribbean cruise now",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r5ofazyk2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5ofazyk2e",
+      "author": "@wandamocats.bsky.social",
+      "posted_at": "2026-12-28T22:08:09.474Z",
+      "excerpt": "I thought Princess Cruises got hacked last night. But I've changed my mind. I think a couple thousand Caribbean cruise cancellations did the job.",
+      "sentiment": "negative",
+      "sentiment_reason": "thought Princess was hacked",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r5v6drvc2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+      "author": "@exeterobservatory.com",
+      "posted_at": "2026-12-28T22:11:57.101Z",
+      "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+      "sentiment": "positive",
+      "sentiment_reason": "lecturing and enjoying Queen Anne",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
       ],
       "ships": [
-        "MSC World America"
+        "Queen Anne"
       ],
       "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r6nweae22h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/glennmcm.bsky.social/post/3n5r6nweae22h",
+      "author": "@glennmcm.bsky.social",
+      "posted_at": "2026-12-28T22:25:47.592Z",
+      "excerpt": "Absolutely! Need to be on a Holland America ship where they remind you in the elevators. bsky.app/profile/slen...",
+      "sentiment": "positive",
+      "sentiment_reason": "enjoys Holland America",
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5rbyhvemc2q",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+      "author": "@fionatherescuemutt.bsky.social",
+      "posted_at": "2026-12-28T23:25:22.745Z",
+      "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+      "sentiment": "positive",
+      "sentiment_reason": "Mariner of the Seas cabin tour",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Mariner of the Seas"
+      ],
+      "destinations": [
+        "Caribbean"
+      ],
       "topics": [
         "Cabins & ship condition"
       ]
     },
     {
-      "id": "bluesky:3n5mfxonfoc2d",
+      "id": "bluesky:3n5reshnjtj2r",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5mfxonfoc2d",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-27T00:53:12.549Z",
-      "excerpt": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports. www.cruisehive.com/msc-seascape... #crusie #cruises #cruisenews #travelnews",
-      "sentiment": "negative",
-      "sentiment_reason": "high winds cancel two ports",
+      "url": "https://bsky.app/profile/boilpoints.com/post/3n5reshnjtj2r",
+      "author": "@boilpoints.com",
+      "posted_at": "2026-12-29T00:15:42.272Z",
+      "excerpt": "Rubio's on-record call for regime change in Cuba now sits alongside Trump's description of the strike as preemptive, while an attack was not imminent. Carnival…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Cuba strike politics and Carnival",
       "rated_by": "model",
       "brands": [
-        "msc"
-      ],
-      "ships": [
-        "MSC Seascape"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5mgiheeck25",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/raflw.bsky.social/post/3n5mgiheeck25",
-      "author": "@raflw.bsky.social",
-      "posted_at": "2026-12-27T01:02:35.338Z",
-      "excerpt": "The cruise ports are even closer to Havana. NCL, Carnival, Princess, and many more, could be *seriously* inconvenienced if Cuba has anything they can lob or sh…",
-      "sentiment": "negative",
-      "sentiment_reason": "worry about Cuba risk near ports",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
+        "carnival_corp"
       ],
       "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n5mojhfam22g",
+      "id": "bluesky:3n5rfcmzirc2u",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/ckat.bsky.social/post/3n5mojhfam22g",
-      "author": "@ckat.bsky.social",
-      "posted_at": "2026-12-27T03:26:18.855Z",
-      "excerpt": "My sister? Amazing! We are going on a Disney Cruise next June. Her Christmas gift to me? The 2 nights before, we are staying at the Animal Lodge.",
+      "url": "https://bsky.app/profile/aoikaji.bsky.social/post/3n5rfcmzirc2u",
+      "author": "@aoikaji.bsky.social",
+      "posted_at": "2026-12-29T00:24:44.894Z",
+      "excerpt": "want to experience disney cruise next year🚢 just knew there's star wars corner include too",
       "sentiment": "positive",
-      "sentiment_reason": "Disney cruise gift",
+      "sentiment_reason": "wants to try Disney cruise",
       "rated_by": "model",
       "brands": [
         "disney"
@@ -3798,66 +1735,70 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n5nsifk4rk27",
+      "id": "bluesky:3n5rjzc6pav22",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/getwanderlost.bsky.social/post/3n5nsifk4rk27",
-      "author": "@getwanderlost.bsky.social",
-      "posted_at": "2026-12-27T14:09:58.069Z",
-      "excerpt": "Come tour Royal Caribbean’s Jewel of the Seas with us! We’re walking through every deck of this classic Radiance-class ship; from the glass-roofed Solarium & V…",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-29T01:49:01.575Z",
+      "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+      "sentiment": "neutral",
+      "sentiment_reason": "guests informed of Cuba strike",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Celebration",
+        "Carnival Spirit"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5rlkbahwc23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/profbardlaw.bsky.social/post/3n5rlkbahwc23",
+      "author": "@profbardlaw.bsky.social",
+      "posted_at": "2026-12-29T02:16:23.427Z",
+      "excerpt": "In fact the closest I’ve ever gotten to Cuba was sailing by on a family Disney Cruise!",
       "sentiment": "positive",
-      "sentiment_reason": "Jewel of the Seas tour",
+      "sentiment_reason": "family Disney cruise memory",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sfkzgj7g2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/trade2spike.bsky.social/post/3n5sfkzgj7g2e",
+      "author": "@trade2spike.bsky.social",
+      "posted_at": "2026-12-29T10:02:05.392Z",
+      "excerpt": "🚢 Cruise stocks sink after US strikes on Havana 📉 Early Monday: Norwegian -4.5%, Royal Caribbean -4% ✈️ JetBlue -2.9% 🔗 https://www.trade2spike.com/news/cruise…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise stocks sink after Havana strikes",
       "rated_by": "model",
       "brands": [
         "rci"
       ],
-      "ships": [
-        "Jewel of the Seas"
-      ],
+      "ships": [],
       "destinations": [
         "Caribbean"
-      ],
-      "topics": [
-        "Food & dining"
-      ]
-    },
-    {
-      "id": "bluesky:3n5ntbt557e2n",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ntbt557e2n",
-      "author": "@cruiseshiptracking.bsky.social",
-      "posted_at": "2026-12-27T14:24:10.488Z",
-      "excerpt": "Port Canaveral is busy ⚓ At 8:30 AM ET we tracked 5 cruise ships in port: Disney Fantasy, MSC Seashore, Norwegian Epic, Sky Princess, Star of the Seas. Which w…",
-      "sentiment": "neutral",
-      "sentiment_reason": "busy Port Canaveral",
-      "rated_by": "model",
-      "brands": [
-        "princess",
-        "rci",
-        "ncl",
-        "msc",
-        "disney"
-      ],
-      "ships": [
-        "Sky Princess",
-        "Star of the Seas",
-        "Norwegian Epic",
-        "MSC Seashore",
-        "Disney Fantasy"
-      ],
-      "destinations": [
-        "Florida homeports"
       ],
       "topics": []
     },
     {
-      "id": "bluesky:3n5nthbrpu22j",
+      "id": "bluesky:3n5sgmx7ms22y",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/honeybadger10.bsky.social/post/3n5nthbrpu22j",
-      "author": "@honeybadger10.bsky.social",
-      "posted_at": "2026-12-27T14:27:14.311Z",
-      "excerpt": "Everything I’ve ever seen on a carnival cruise has heightened my anxiety about a cruise. lol",
-      "sentiment": "negative",
-      "sentiment_reason": "Carnival cruises raise anxiety",
+      "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5sgmx7ms22y",
+      "author": "@veronicatucker.bsky.social",
+      "posted_at": "2026-12-29T10:21:04.607Z",
+      "excerpt": "Make your New Year's resolution one you'll actually keep: take that vacation! Contact me today to start planning your next Carnival cruise and unforgettable me…",
+      "sentiment": "positive",
+      "sentiment_reason": "promoting Carnival cruise for New Year",
       "rated_by": "model",
       "brands": [
         "carnival"
@@ -3867,31 +1808,14 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n5nvuaxsik2j",
+      "id": "bluesky:3n5sjnfn7ss2w",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/keeanisa.bsky.social/post/3n5nvuaxsik2j",
-      "author": "@keeanisa.bsky.social",
-      "posted_at": "2026-12-27T15:10:17.143Z",
-      "excerpt": "I can probably only do a Disney cruise or something extra because Disney has me spoiled and it was such a good time. The only cruise I've ever been on.",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney cruise was such a good time",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5o3rpw3ha23",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/shayman.bsky.social/post/3n5o3rpw3ha23",
-      "author": "@shayman.bsky.social",
-      "posted_at": "2026-12-27T16:56:14.577Z",
-      "excerpt": "Alert: watch out for an email from Princess Cruise Line claiming a payment didn't go through. Authentic-looking scam email (we got it too) with actual info abo…",
+      "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5sjnfn7ss2w",
+      "author": "@wandamocats.bsky.social",
+      "posted_at": "2026-12-29T11:15:00.959Z",
+      "excerpt": "Let me tell you how insane it made any contact with Princess Cruises yesterday...for any cruise. We're going to Mexico. I thought they'd gotten hacked, but AI…",
       "sentiment": "negative",
-      "sentiment_reason": "warning about scam payment email",
+      "sentiment_reason": "couldn't reach Princess, suspected hack",
       "rated_by": "model",
       "brands": [
         "princess"
@@ -3901,48 +1825,68 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n5o3uhxwro2t",
+      "id": "bluesky:3n5sjylkzcc2w",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/shayman.bsky.social/post/3n5o3uhxwro2t",
-      "author": "@shayman.bsky.social",
-      "posted_at": "2026-12-27T16:57:46.613Z",
-      "excerpt": "It almost had me fooled, the email had legit personal info in it. Seems to be a widespread scam, Princess Cruises might have been hacked (who hasn't been, thes…",
-      "sentiment": "negative",
-      "sentiment_reason": "scam email with legit personal info",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5sjylkzcc2w",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-29T11:21:16.277Z",
+      "excerpt": "Port Everglades And Royal Caribbean Group Extend Partnership Through 2030 👇👇 cruise-news.net/port-everglade… Image: © 2026 Port Everglades. All Rights Reserved",
+      "sentiment": "neutral",
+      "sentiment_reason": "port agreement news",
       "rated_by": "model",
       "brands": [
-        "princess"
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean",
+        "Florida homeports"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sk3wgaqf2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5sk3wgaqf2u",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-29T11:23:06Z",
+      "excerpt": "Carnival, Norwegian Cruise Line and Booking Holdings posted losses after the U.S. strike on a Cuban military facility and naval shipyard in Havana. 🔗 Read the…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise stocks fall after strike",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
       ],
       "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n5o5i2klos2f",
+      "id": "bluesky:3n5smu54eoq2t",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/uhdvpdrdan.bsky.social/post/3n5o5i2klos2f",
-      "author": "@uhdvpdrdan.bsky.social",
-      "posted_at": "2026-12-27T17:26:37.710Z",
-      "excerpt": "A few images from our Disney Cruise. It was the perfect getaway before the semester break and holidays.",
+      "url": "https://bsky.app/profile/flingjore.com/post/3n5smu54eoq2t",
+      "author": "@flingjore.com",
+      "posted_at": "2026-12-29T12:12:27.858Z",
+      "excerpt": "U.S. stocks drop after Cuba and new China chip curbs hit tech and travel firms, with Nvidia off 1.4%, Micron down 2.8% and Norwegian Cruise Line lower by 4%. R…",
+      "sentiment": "negative",
+      "sentiment_reason": "NCLH down 4%",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5srysrmm223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5srysrmm223",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-29T13:44:33.767Z",
+      "excerpt": "Inside Royal Caribbean's crew-only Christmas celebration www.royalcaribbeanblog.com/2026/12/29/r...",
       "sentiment": "positive",
-      "sentiment_reason": "perfect Disney getaway",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5ofb6q7is2q",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/terita.bsky.social/post/3n5ofb6q7is2q",
-      "author": "@terita.bsky.social",
-      "posted_at": "2026-12-27T19:45:57.144Z",
-      "excerpt": "My family does carnival every year. I didn’t hate last year’s trip but the staff’s racism jumped out this time. I do like that you see people who look like you…",
-      "sentiment": "negative",
-      "sentiment_reason": "staff racism on Carnival trip",
+      "sentiment_reason": "crew Christmas celebration",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -3956,14 +1900,14 @@
       ]
     },
     {
-      "id": "bluesky:3n5ofeodxfk2x",
+      "id": "bluesky:3n5sv4u3q2s2p",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/kausinghavok.bsky.social/post/3n5ofeodxfk2x",
-      "author": "@kausinghavok.bsky.social",
-      "posted_at": "2026-12-27T19:47:54.180Z",
-      "excerpt": "Carnival is the Walmart of cruises... which isn't necessarily a bad thing. For instance, as far as food and fun factor- they are up there because they have som…",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5sv4u3q2s2p",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-29T14:40:30.591Z",
+      "excerpt": "Cruise Lines Respond to US Strikes in Cuba, Princess Scam Emails & Royal Caribbean Security Changes. youtu.be/qLNgwI1oZuw #cruise #cruises #cruisenews #traveln…",
       "sentiment": "neutral",
-      "sentiment_reason": "Carnival is the Walmart of cruises",
+      "sentiment_reason": "news roundup on Cuba and scams",
       "rated_by": "model",
       "brands": [
         "rci"
@@ -3975,263 +1919,20 @@
       "topics": []
     },
     {
-      "id": "bluesky:3n5ofmlzsv22x",
+      "id": "bluesky:3n5svofiz2m2a",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/kausinghavok.bsky.social/post/3n5ofmlzsv22x",
-      "author": "@kausinghavok.bsky.social",
-      "posted_at": "2026-12-27T19:52:20.189Z",
-      "excerpt": "Ohhh if you've already been on a Disney cruise then don't bother looking at Carnival. It's like flying coach when you're used to first class. Ain't no hot towe…",
-      "sentiment": "negative",
-      "sentiment_reason": "Carnival inferior to Disney",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5ogleikrk25",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5ogleikrk25",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-27T20:09:32.470Z",
-      "excerpt": "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due. www.cruisehive.com/ncl-guest-go.... #cruise ##cruisenews #travelnews",
-      "sentiment": "negative",
-      "sentiment_reason": "$2M balance glitch",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5ogmwp4wk2q",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/wotantx.bsky.social/post/3n5ogmwp4wk2q",
-      "author": "@wotantx.bsky.social",
-      "posted_at": "2026-12-27T20:10:25.111Z",
-      "excerpt": "One of the most convincing phishes I've ever seen is ongoing today, targeting customers of Princess Cruises. Parent company Carnival was attacked earlier this…",
-      "sentiment": "negative",
-      "sentiment_reason": "convincing phishing targeting Princess guests",
-      "rated_by": "model",
-      "brands": [
-        "princess"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5ordwdaf52o",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5ordwdaf52o",
-      "author": "@cruiseshiptracking.bsky.social",
-      "posted_at": "2026-12-27T23:22:13.049Z",
-      "excerpt": "Where is Adventure of the Seas? 🛳️ At 5:40 PM ET she was at sea about 33 km off PortMiami, doing 14.8 knots. Have you sailed her? https://www.cruiseshiptrackin…",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5svofiz2m2a",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-29T14:50:17Z",
+      "excerpt": "Carnival Corporation's operational profitability remains tightly bound to rising fuel expenditures and debt management, outweighing regional market dips. 🔗 Rea…",
       "sentiment": "neutral",
-      "sentiment_reason": "ship position",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [
-        "Adventure of the Seas"
-      ],
-      "destinations": [
-        "Florida homeports"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5orfbtrgc2h",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/marcusmajors.bsky.social/post/3n5orfbtrgc2h",
-      "author": "@marcusmajors.bsky.social",
-      "posted_at": "2026-12-27T23:22:59.516Z",
-      "excerpt": "A little Caribbean photo diary. 🇧🇸🌴 Spent the day at The Beach Club at Bimini, Bahamas, while sailing with Virgin Voyages. Good food, beautiful water, and isla…",
-      "sentiment": "positive",
-      "sentiment_reason": "lovely Bimini beach club day",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean",
-        "Bahamas"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5oydjqncs2t",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5oydjqncs2t",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-28T01:27:16.896Z",
-      "excerpt": "Princess Cruises Payment Emails Raise Data Breach Concerns. www.cruisehive.com/princess-cru... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "negative",
-      "sentiment_reason": "payment emails raise breach concerns",
-      "rated_by": "model",
-      "brands": [
-        "princess"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5ozc6xrrk2t",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thickhobbit.bsky.social/post/3n5ozc6xrrk2t",
-      "author": "@thickhobbit.bsky.social",
-      "posted_at": "2026-12-28T01:44:25.783Z",
-      "excerpt": "Yay! Love Virgin Voyages!",
-      "sentiment": "positive",
-      "sentiment_reason": "loves Virgin Voyages",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5pvia6iu2ft",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/stockinvestus.bsky.social/post/3n5pvia6iu2ft",
-      "author": "@stockinvestus.bsky.social",
-      "posted_at": "2026-12-28T10:08:53.148Z",
-      "excerpt": "Carnival Corporation (NYSE: CCL) raised its dividend 33%. The dated StockInvest.us page records a $30.51 close on 2026-12-24. Examine the research: StockInvest…",
-      "sentiment": "positive",
-      "sentiment_reason": "dividend raised 33%",
+      "sentiment_reason": "fuel and debt drive profitability",
       "rated_by": "model",
       "brands": [
         "carnival_corp"
       ],
       "ships": [],
       "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5q45y7gss2z",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5q45y7gss2z",
-      "author": "@queensicez.bsky.social",
-      "posted_at": "2026-12-28T12:08:25.440Z",
-      "excerpt": "Read \"Norwegian Cruise Line Guest Blames His Wife After $23,000 Rule Violation On Sailing From Miami\" on SmartNews: l.smartnews.com/p-99yT7P1u/J...",
-      "sentiment": "negative",
-      "sentiment_reason": "$23,000 rule violation",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5qcdr7wqa23",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/oliviamars0050.bsky.social/post/3n5qcdr7wqa23",
-      "author": "@oliviamars0050.bsky.social",
-      "posted_at": "2026-12-28T13:59:01.635Z",
-      "excerpt": "Cruise line stocks are rising as Royal Caribbean and Carnival report record breaking booking numbers for the upcoming season. Travel demand is at an all time h…",
-      "sentiment": "positive",
-      "sentiment_reason": "record bookings lift cruise stocks",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5qcw5bnw224",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisespotlight.bsky.social/post/3n5qcw5bnw224",
-      "author": "@cruisespotlight.bsky.social",
-      "posted_at": "2026-12-28T14:09:18.510Z",
-      "excerpt": "SCAM ALERT: Princess Cruises guests are receiving convincing phishing emails requesting payment. What's particularly concerning is that these emails contain ac…",
-      "sentiment": "negative",
-      "sentiment_reason": "phishing scam alert",
-      "rated_by": "model",
-      "brands": [
-        "princess"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Cabins & ship condition"
-      ]
-    },
-    {
-      "id": "bluesky:3n5qdkjvpdr26",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/crucero.bsky.social/post/3n5qdkjvpdr26",
-      "author": "@crucero.bsky.social",
-      "posted_at": "2026-12-28T14:20:40Z",
-      "excerpt": "Princess Cruises warnt vor betrügerischen E-Mails, die unter Verwendung echter Buchungsdaten zur Aktualisierung von Zahlungsmethoden auffordern. Betroffenen Gä…",
-      "sentiment": "negative",
-      "sentiment_reason": "phishing emails with real booking data",
-      "rated_by": "model",
-      "brands": [
-        "princess"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5qdsdatyc24",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5qdsdatyc24",
-      "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-28T14:25:04.300Z",
-      "excerpt": "A Royal Caribbean cruise ship sailed south to outrun the worst of a nor'easter www.royalcaribbeanblog.com/2026/12/28/r...",
-      "sentiment": "neutral",
-      "sentiment_reason": "ship outran nor'easter",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5qehpeick26",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseshiptracking.bsky.social/post/3n5qehpeick26",
-      "author": "@cruiseshiptracking.bsky.social",
-      "posted_at": "2026-12-28T14:37:00.953Z",
-      "excerpt": "Cozumel is busy this morning ⚓ At 8:42 AM ET we tracked 4 cruise ships in the port area: Disney Treasure, Mariner of the Seas, Norwegian Joy, Norwegian Viva. W…",
-      "sentiment": "neutral",
-      "sentiment_reason": "busy Cozumel",
-      "rated_by": "model",
-      "brands": [
-        "rci",
-        "ncl",
-        "disney"
-      ],
-      "ships": [
-        "Mariner of the Seas",
-        "Norwegian Viva",
-        "Norwegian Joy",
-        "Disney Treasure"
-      ],
-      "destinations": [
-        "Cozumel"
-      ],
       "topics": []
     }
   ]

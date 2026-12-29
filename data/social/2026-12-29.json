@@ -1,0 +1,1939 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:54:33Z",
+  "window": {
+    "since": "2026-12-28T15:00:00Z",
+    "until": "2026-12-29T15:00:00Z"
+  },
+  "config_version": 1,
+  "totals": {
+    "posts": 32,
+    "positive": 11,
+    "neutral": 10,
+    "negative": 11,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "dropped": {
+    "muted": 0,
+    "disabled_platform": 0,
+    "empty": 0,
+    "duplicate": 0
+  },
+  "rated_by": {
+    "model": 32,
+    "lexicon": 0
+  },
+  "platforms": {
+    "x": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "X"
+    },
+    "threads": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Threads"
+    },
+    "bluesky": {
+      "posts": 32,
+      "positive": 11,
+      "neutral": 10,
+      "negative": 11,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Bluesky"
+    },
+    "instagram": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Instagram"
+    },
+    "facebook": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Facebook"
+    }
+  },
+  "brands": [
+    {
+      "posts": 4,
+      "positive": 0,
+      "neutral": 3,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 0,
+          "neutral": 3,
+          "negative": 1,
+          "net_score": -25,
+          "weighted_score": -25
+        }
+      },
+      "net_score": -25,
+      "weighted_score": -25,
+      "key": "carnival_corp",
+      "name": "Carnival Corporation (corporate & stock)",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5qkroshyv2i",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/canopyatlas.bsky.social/post/3n5qkroshyv2i",
+          "author": "@canopyatlas.bsky.social",
+          "posted_at": "2026-12-28T16:29:57.770Z",
+          "excerpt": "Royal Caribbean fell 2.4% and Carnival 1.3% after the Cuba strike. Vital Knowledge's Adam Crisafulli said broader markets were taking it \"in stride,\" citing mi…",
+          "sentiment": "negative",
+          "sentiment_reason": "RCL and CCL fall after strike",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp",
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qqo5eve22w",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5qqo5eve22w",
+          "author": "@merlintrader.bsky.social",
+          "posted_at": "2026-12-28T18:15:22.563Z",
+          "excerpt": "$CCL (Carnival Corporation) — A cruise operator, with a possible 2027 catalyst map from yield comparison to capital spending. Get our free newsletter: merlintr…",
+          "sentiment": "neutral",
+          "sentiment_reason": "2027 catalyst analysis",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 3,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "princess",
+      "name": "Princess Cruises",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 2,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5r5kkq67s2e",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+          "author": "@wandamocats.bsky.social",
+          "posted_at": "2026-12-28T22:06:00.995Z",
+          "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
+          "sentiment": "negative",
+          "sentiment_reason": "wouldn't take a Caribbean cruise now",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 1,
+          "neutral": 2,
+          "negative": 0,
+          "net_score": 33,
+          "weighted_score": 33
+        }
+      },
+      "net_score": 33,
+      "weighted_score": 33,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Carnival Celebration",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5rjzc6pav22",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-29T01:49:01.575Z",
+              "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+              "sentiment": "neutral",
+              "sentiment_reason": "guests informed of Cuba strike",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Celebration",
+                "Carnival Spirit"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Carnival Spirit",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5rjzc6pav22",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+              "author": "@cruiseandthemepark.bsky.social",
+              "posted_at": "2026-12-29T01:49:01.575Z",
+              "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+              "sentiment": "neutral",
+              "sentiment_reason": "guests informed of Cuba strike",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Celebration",
+                "Carnival Spirit"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5sgmx7ms22y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5sgmx7ms22y",
+          "author": "@veronicatucker.bsky.social",
+          "posted_at": "2026-12-29T10:21:04.607Z",
+          "excerpt": "Make your New Year's resolution one you'll actually keep: take that vacation! Contact me today to start planning your next Carnival cruise and unforgettable me…",
+          "sentiment": "positive",
+          "sentiment_reason": "promoting Carnival cruise for New Year",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5rjzc6pav22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-29T01:49:01.575Z",
+          "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+          "sentiment": "neutral",
+          "sentiment_reason": "guests informed of Cuba strike",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Celebration",
+            "Carnival Spirit"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "hal",
+      "name": "Holland America Line",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Panama Canal",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5r6nweae22h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/glennmcm.bsky.social/post/3n5r6nweae22h",
+          "author": "@glennmcm.bsky.social",
+          "posted_at": "2026-12-28T22:25:47.592Z",
+          "excerpt": "Absolutely! Need to be on a Holland America ship where they remind you in the elevators. bsky.app/profile/slen...",
+          "sentiment": "positive",
+          "sentiment_reason": "enjoys Holland America",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qwmb5ink2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n5qwmb5ink2r",
+          "author": "@0oiiiiio0.bsky.social",
+          "posted_at": "2026-12-28T20:01:41.862Z",
+          "excerpt": "Went on a Holland America Panama Canal cruise in 99 with family. The cruise was mostly retirees and only like 50 kids / 50 teens. Mom & I mostly stayed inside…",
+          "sentiment": "neutral",
+          "sentiment_reason": "memories of HAL Panama Canal cruise",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [
+            "Panama Canal"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "cunard",
+      "name": "Cunard",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Queen Anne",
+          "brand": "cunard",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5r5v6drvc2d",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+              "author": "@exeterobservatory.com",
+              "posted_at": "2026-12-28T22:11:57.101Z",
+              "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+              "sentiment": "positive",
+              "sentiment_reason": "lecturing and enjoying Queen Anne",
+              "rated_by": "model",
+              "brands": [
+                "cunard"
+              ],
+              "ships": [
+                "Queen Anne"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5r5v6drvc2d",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+          "author": "@exeterobservatory.com",
+          "posted_at": "2026-12-28T22:11:57.101Z",
+          "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+          "sentiment": "positive",
+          "sentiment_reason": "lecturing and enjoying Queen Anne",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Anne"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 11,
+      "positive": 4,
+      "neutral": 2,
+      "negative": 5,
+      "platforms": {
+        "bluesky": {
+          "posts": 11,
+          "positive": 4,
+          "neutral": 2,
+          "negative": 5,
+          "net_score": -9,
+          "weighted_score": -9
+        }
+      },
+      "net_score": -9,
+      "weighted_score": -9,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Mariner of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5rbyhvemc2q",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+              "author": "@fionatherescuemutt.bsky.social",
+              "posted_at": "2026-12-28T23:25:22.745Z",
+              "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+              "sentiment": "positive",
+              "sentiment_reason": "Mariner of the Seas cabin tour",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Mariner of the Seas"
+              ],
+              "destinations": [
+                "Caribbean"
+              ],
+              "topics": [
+                "Cabins & ship condition"
+              ]
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 11,
+          "positive": 4,
+          "neutral": 2,
+          "negative": 5,
+          "net_score": -9,
+          "weighted_score": -9
+        },
+        {
+          "name": "Florida homeports",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5qi3emyvc2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/boombuststories.bsky.social/post/3n5qi3emyvc2u",
+          "author": "@boombuststories.bsky.social",
+          "posted_at": "2026-12-28T15:41:42.706Z",
+          "excerpt": "The market read so far is narrower than the headline: S&P 500 -0.5% and Nasdaq -0.6%, but cruise lines took the hit, with Royal Caribbean and Carnival down mor…",
+          "sentiment": "negative",
+          "sentiment_reason": "cruise lines take the market hit",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5rbyhvemc2q",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Mariner of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        },
+        {
+          "id": "bluesky:3n5sv4u3q2s2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5sv4u3q2s2p",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-29T14:40:30.591Z",
+          "excerpt": "Cruise Lines Respond to US Strikes in Cuba, Princess Scam Emails & Royal Caribbean Security Changes. youtu.be/qLNgwI1oZuw #cruise #cruises #cruisenews #traveln…",
+          "sentiment": "neutral",
+          "sentiment_reason": "news roundup on Cuba and scams",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 3,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 2,
+          "net_score": -67,
+          "weighted_score": -67
+        }
+      },
+      "net_score": -67,
+      "weighted_score": -67,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5sk3wgaqf2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gazewire.com/post/3n5sk3wgaqf2u",
+          "author": "@gazewire.com",
+          "posted_at": "2026-12-29T11:23:06Z",
+          "excerpt": "Carnival, Norwegian Cruise Line and Booking Holdings posted losses after the U.S. strike on a Cuban military facility and naval shipyard in Havana. 🔗 Read the…",
+          "sentiment": "negative",
+          "sentiment_reason": "cruise stocks fall after strike",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qqirh3qc23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/tat360.bsky.social/post/3n5qqirh3qc23",
+          "author": "@tat360.bsky.social",
+          "posted_at": "2026-12-28T18:12:22.286Z",
+          "excerpt": "Live: Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more www.cnbc.com/2026/12/28/s...",
+          "sentiment": "neutral",
+          "sentiment_reason": "NCLH among biggest movers",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Bahamas",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5qhwtykk224",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jillyfromthehilly.bsky.social/post/3n5qhwtykk224",
+          "author": "@jillyfromthehilly.bsky.social",
+          "posted_at": "2026-12-28T15:39:11.039Z",
+          "excerpt": "I made the mistake of taking an MSC cruise out of Miami to the Bahamas. 90% of the passengers were Cuban. Racist as all hell.",
+          "sentiment": "negative",
+          "sentiment_reason": "bad experience on MSC cruise",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [
+            "Bahamas"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qi7r6jye2n",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/touristly.bsky.social/post/3n5qi7r6jye2n",
+          "author": "@touristly.bsky.social",
+          "posted_at": "2026-12-28T15:44:10.060798+00:00",
+          "excerpt": "🛳️ MSC Cruises orders 4 new ships from Germany's Meyer Werft, each carrying up to 5,400 passengers, with the first due in 2030.",
+          "sentiment": "positive",
+          "sentiment_reason": "new ship order",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 4,
+      "positive": 3,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 3,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 75,
+          "weighted_score": 75
+        }
+      },
+      "net_score": 75,
+      "weighted_score": 75,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Magic",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5qjszkxzh2i",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5qjszkxzh2i",
+              "author": "@visiteenfamille.fr",
+              "posted_at": "2026-12-28T16:12:49.687Z",
+              "excerpt": "Marvel Days at Sea revient sur le Disney Magic début 2027 visiteenfamille.fr/19267-marvel...",
+              "sentiment": "positive",
+              "sentiment_reason": "Marvel Days at Sea returns",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Magic"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5rlkbahwc23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/profbardlaw.bsky.social/post/3n5rlkbahwc23",
+          "author": "@profbardlaw.bsky.social",
+          "posted_at": "2026-12-29T02:16:23.427Z",
+          "excerpt": "In fact the closest I’ve ever gotten to Cuba was sailing by on a family Disney Cruise!",
+          "sentiment": "positive",
+          "sentiment_reason": "family Disney cruise memory",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5qs5yvrjs2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n5qs5yvrjs2v",
+          "author": "@thedclblog.bsky.social",
+          "posted_at": "2026-12-28T18:42:08.490Z",
+          "excerpt": "Special Offers on Disney Cruise Line Sailings as of December 28, 2026 disneycruiselineblog.com/2026/12/spec...",
+          "sentiment": "neutral",
+          "sentiment_reason": "special offers",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "unattributed": {
+    "posts": 0,
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "standouts": {
+    "ships": [],
+    "destinations": [
+      {
+        "posts": 13,
+        "positive": 4,
+        "neutral": 2,
+        "negative": 7,
+        "net_score": -23,
+        "weighted_score": -23,
+        "name": "Caribbean",
+        "standout": true,
+        "samples": [
+          {
+            "id": "bluesky:3n5r5kkq67s2e",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+            "author": "@wandamocats.bsky.social",
+            "posted_at": "2026-12-28T22:06:00.995Z",
+            "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
+            "sentiment": "negative",
+            "sentiment_reason": "wouldn't take a Caribbean cruise now",
+            "rated_by": "model",
+            "brands": [
+              "princess"
+            ],
+            "ships": [],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": []
+          },
+          {
+            "id": "bluesky:3n5rbyhvemc2q",
+            "platform": "bluesky",
+            "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+            "author": "@fionatherescuemutt.bsky.social",
+            "posted_at": "2026-12-28T23:25:22.745Z",
+            "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+            "sentiment": "positive",
+            "sentiment_reason": "Mariner of the Seas cabin tour",
+            "rated_by": "model",
+            "brands": [
+              "rci"
+            ],
+            "ships": [
+              "Mariner of the Seas"
+            ],
+            "destinations": [
+              "Caribbean"
+            ],
+            "topics": [
+              "Cabins & ship condition"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ships": [
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Carnival Celebration",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5rjzc6pav22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-29T01:49:01.575Z",
+          "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+          "sentiment": "neutral",
+          "sentiment_reason": "guests informed of Cuba strike",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Celebration",
+            "Carnival Spirit"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Carnival Spirit",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5rjzc6pav22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+          "author": "@cruiseandthemepark.bsky.social",
+          "posted_at": "2026-12-29T01:49:01.575Z",
+          "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+          "sentiment": "neutral",
+          "sentiment_reason": "guests informed of Cuba strike",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Celebration",
+            "Carnival Spirit"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Magic",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5qjszkxzh2i",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5qjszkxzh2i",
+          "author": "@visiteenfamille.fr",
+          "posted_at": "2026-12-28T16:12:49.687Z",
+          "excerpt": "Marvel Days at Sea revient sur le Disney Magic début 2027 visiteenfamille.fr/19267-marvel...",
+          "sentiment": "positive",
+          "sentiment_reason": "Marvel Days at Sea returns",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Magic"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Mariner of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5rbyhvemc2q",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Mariner of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Queen Anne",
+      "brand": "cunard",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5r5v6drvc2d",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+          "author": "@exeterobservatory.com",
+          "posted_at": "2026-12-28T22:11:57.101Z",
+          "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+          "sentiment": "positive",
+          "sentiment_reason": "lecturing and enjoying Queen Anne",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [
+            "Queen Anne"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 13,
+      "positive": 4,
+      "neutral": 2,
+      "negative": 7,
+      "net_score": -23,
+      "weighted_score": -23,
+      "name": "Caribbean",
+      "standout": true,
+      "samples": [
+        {
+          "id": "bluesky:3n5r5kkq67s2e",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+          "author": "@wandamocats.bsky.social",
+          "posted_at": "2026-12-28T22:06:00.995Z",
+          "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
+          "sentiment": "negative",
+          "sentiment_reason": "wouldn't take a Caribbean cruise now",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5rbyhvemc2q",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Mariner of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "name": "Bahamas",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5qhwtykk224",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jillyfromthehilly.bsky.social/post/3n5qhwtykk224",
+          "author": "@jillyfromthehilly.bsky.social",
+          "posted_at": "2026-12-28T15:39:11.039Z",
+          "excerpt": "I made the mistake of taking an MSC cruise out of Miami to the Bahamas. 90% of the passengers were Cuban. Racist as all hell.",
+          "sentiment": "negative",
+          "sentiment_reason": "bad experience on MSC cruise",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [],
+          "destinations": [
+            "Bahamas"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Florida homeports",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5sjylkzcc2w",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5sjylkzcc2w",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2026-12-29T11:21:16.277Z",
+          "excerpt": "Port Everglades And Royal Caribbean Group Extend Partnership Through 2030 👇👇 cruise-news.net/port-everglade… Image: © 2026 Port Everglades. All Rights Reserved",
+          "sentiment": "neutral",
+          "sentiment_reason": "port agreement news",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean",
+            "Florida homeports"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Panama Canal",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5qwmb5ink2r",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n5qwmb5ink2r",
+          "author": "@0oiiiiio0.bsky.social",
+          "posted_at": "2026-12-28T20:01:41.862Z",
+          "excerpt": "Went on a Holland America Panama Canal cruise in 99 with family. The cruise was mostly retirees and only like 50 kids / 50 teens. Mom & I mostly stayed inside…",
+          "sentiment": "neutral",
+          "sentiment_reason": "memories of HAL Panama Canal cruise",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [
+            "Panama Canal"
+          ],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "label": "Booking & customer service",
+      "highlight": false,
+      "boost": 1.2,
+      "rank": 1.2,
+      "brands": [
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5qs4l436s22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/magikell.net/post/3n5qs4l436s22",
+          "author": "@magikell.net",
+          "posted_at": "2026-12-28T18:41:20.463Z",
+          "excerpt": "Does Royal Caribbean have a refund in case of war policy cause uhhhhhhhhh",
+          "sentiment": "negative",
+          "sentiment_reason": "asks about war refund policy",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Booking & customer service"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "Cabins & ship condition",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5rbyhvemc2q",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+          "author": "@fionatherescuemutt.bsky.social",
+          "posted_at": "2026-12-28T23:25:22.745Z",
+          "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+          "sentiment": "positive",
+          "sentiment_reason": "Mariner of the Seas cabin tour",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Mariner of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "Service & crew",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "rci"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5srysrmm223",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5srysrmm223",
+          "author": "@royalcaribbeanblog.bsky.social",
+          "posted_at": "2026-12-29T13:44:33.767Z",
+          "excerpt": "Inside Royal Caribbean's crew-only Christmas celebration www.royalcaribbeanblog.com/2026/12/29/r...",
+          "sentiment": "positive",
+          "sentiment_reason": "crew Christmas celebration",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": [
+            "Service & crew"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n5qhct5zkk2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5qhct5zkk2v",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-28T15:27:59.081Z",
+      "excerpt": "Royal Caribbean is making it harder for someone else to access your cruise reservation www.royalcaribbeanblog.com/2026/12/28/r...",
+      "sentiment": "positive",
+      "sentiment_reason": "harder for others to access reservations",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qhwtykk224",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jillyfromthehilly.bsky.social/post/3n5qhwtykk224",
+      "author": "@jillyfromthehilly.bsky.social",
+      "posted_at": "2026-12-28T15:39:11.039Z",
+      "excerpt": "I made the mistake of taking an MSC cruise out of Miami to the Bahamas. 90% of the passengers were Cuban. Racist as all hell.",
+      "sentiment": "negative",
+      "sentiment_reason": "bad experience on MSC cruise",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [
+        "Bahamas"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qi3emyvc2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/boombuststories.bsky.social/post/3n5qi3emyvc2u",
+      "author": "@boombuststories.bsky.social",
+      "posted_at": "2026-12-28T15:41:42.706Z",
+      "excerpt": "The market read so far is narrower than the headline: S&P 500 -0.5% and Nasdaq -0.6%, but cruise lines took the hit, with Royal Caribbean and Carnival down mor…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise lines take the market hit",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qi6bfows2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/boombuststories.bsky.social/post/3n5qi6bfows2s",
+      "author": "@boombuststories.bsky.social",
+      "posted_at": "2026-12-28T15:43:19.983Z",
+      "excerpt": "Stocks opened lower but not scared: S&P 500 -0.5% at 7,395, Nasdaq -0.6% at 25,031. Damage is sector-specific: Royal Caribbean and Carnival are down more than…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise stocks down sharply",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qi7r6jye2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/touristly.bsky.social/post/3n5qi7r6jye2n",
+      "author": "@touristly.bsky.social",
+      "posted_at": "2026-12-28T15:44:10.060798+00:00",
+      "excerpt": "🛳️ MSC Cruises orders 4 new ships from Germany's Meyer Werft, each carrying up to 5,400 passengers, with the first due in 2030.",
+      "sentiment": "positive",
+      "sentiment_reason": "new ship order",
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qjszkxzh2i",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/visiteenfamille.fr/post/3n5qjszkxzh2i",
+      "author": "@visiteenfamille.fr",
+      "posted_at": "2026-12-28T16:12:49.687Z",
+      "excerpt": "Marvel Days at Sea revient sur le Disney Magic début 2027 visiteenfamille.fr/19267-marvel...",
+      "sentiment": "positive",
+      "sentiment_reason": "Marvel Days at Sea returns",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Magic"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qkroshyv2i",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/canopyatlas.bsky.social/post/3n5qkroshyv2i",
+      "author": "@canopyatlas.bsky.social",
+      "posted_at": "2026-12-28T16:29:57.770Z",
+      "excerpt": "Royal Caribbean fell 2.4% and Carnival 1.3% after the Cuba strike. Vital Knowledge's Adam Crisafulli said broader markets were taking it \"in stride,\" citing mi…",
+      "sentiment": "negative",
+      "sentiment_reason": "RCL and CCL fall after strike",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp",
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qngezigk22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5qngezigk22",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-28T17:17:20.922Z",
+      "excerpt": "Royal Caribbean Guest Accounts Getting New Security Rules in 2027. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "stronger account security",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qqirh3qc23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/tat360.bsky.social/post/3n5qqirh3qc23",
+      "author": "@tat360.bsky.social",
+      "posted_at": "2026-12-28T18:12:22.286Z",
+      "excerpt": "Live: Stocks making the biggest moves midday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more www.cnbc.com/2026/12/28/s...",
+      "sentiment": "neutral",
+      "sentiment_reason": "NCLH among biggest movers",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qqo5eve22w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5qqo5eve22w",
+      "author": "@merlintrader.bsky.social",
+      "posted_at": "2026-12-28T18:15:22.563Z",
+      "excerpt": "$CCL (Carnival Corporation) — A cruise operator, with a possible 2027 catalyst map from yield comparison to capital spending. Get our free newsletter: merlintr…",
+      "sentiment": "neutral",
+      "sentiment_reason": "2027 catalyst analysis",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qs4l436s22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/magikell.net/post/3n5qs4l436s22",
+      "author": "@magikell.net",
+      "posted_at": "2026-12-28T18:41:20.463Z",
+      "excerpt": "Does Royal Caribbean have a refund in case of war policy cause uhhhhhhhhh",
+      "sentiment": "negative",
+      "sentiment_reason": "asks about war refund policy",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Booking & customer service"
+      ]
+    },
+    {
+      "id": "bluesky:3n5qs5yvrjs2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thedclblog.bsky.social/post/3n5qs5yvrjs2v",
+      "author": "@thedclblog.bsky.social",
+      "posted_at": "2026-12-28T18:42:08.490Z",
+      "excerpt": "Special Offers on Disney Cruise Line Sailings as of December 28, 2026 disneycruiselineblog.com/2026/12/spec...",
+      "sentiment": "neutral",
+      "sentiment_reason": "special offers",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qvdkzds22e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5qvdkzds22e",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-28T19:38:56.480Z",
+      "excerpt": "Carnival Ship Adjusts Route as Cruise Lines Respond to Strikes in Cuba. www.cruisehive.com/carnival-shi... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "Carnival ship adjusts route",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5qwmb5ink2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/0oiiiiio0.bsky.social/post/3n5qwmb5ink2r",
+      "author": "@0oiiiiio0.bsky.social",
+      "posted_at": "2026-12-28T20:01:41.862Z",
+      "excerpt": "Went on a Holland America Panama Canal cruise in 99 with family. The cruise was mostly retirees and only like 50 kids / 50 teens. Mom & I mostly stayed inside…",
+      "sentiment": "neutral",
+      "sentiment_reason": "memories of HAL Panama Canal cruise",
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [
+        "Panama Canal"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r5kkq67s2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5kkq67s2e",
+      "author": "@wandamocats.bsky.social",
+      "posted_at": "2026-12-28T22:06:00.995Z",
+      "excerpt": "You could not pay me to go on a Caribbean cruise right now. I think that's the reason for last night's hacking of Princess Cruises. Everyone wants the hell off…",
+      "sentiment": "negative",
+      "sentiment_reason": "wouldn't take a Caribbean cruise now",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r5ofazyk2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5r5ofazyk2e",
+      "author": "@wandamocats.bsky.social",
+      "posted_at": "2026-12-28T22:08:09.474Z",
+      "excerpt": "I thought Princess Cruises got hacked last night. But I've changed my mind. I think a couple thousand Caribbean cruise cancellations did the job.",
+      "sentiment": "negative",
+      "sentiment_reason": "thought Princess was hacked",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r5v6drvc2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/exeterobservatory.com/post/3n5r5v6drvc2d",
+      "author": "@exeterobservatory.com",
+      "posted_at": "2026-12-28T22:11:57.101Z",
+      "excerpt": "I'm currently on Queen Anne in the Canaries bringing the wonders of the Universe to our lovely guests. Oh, and eating lots of wonderful food! The life of a cru…",
+      "sentiment": "positive",
+      "sentiment_reason": "lecturing and enjoying Queen Anne",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [
+        "Queen Anne"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5r6nweae22h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/glennmcm.bsky.social/post/3n5r6nweae22h",
+      "author": "@glennmcm.bsky.social",
+      "posted_at": "2026-12-28T22:25:47.592Z",
+      "excerpt": "Absolutely! Need to be on a Holland America ship where they remind you in the elevators. bsky.app/profile/slen...",
+      "sentiment": "positive",
+      "sentiment_reason": "enjoys Holland America",
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5rbyhvemc2q",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/fionatherescuemutt.bsky.social/post/3n5rbyhvemc2q",
+      "author": "@fionatherescuemutt.bsky.social",
+      "posted_at": "2026-12-28T23:25:22.745Z",
+      "excerpt": "🚢 NEW VIDEO! Take a 4K tour of cabin 7626 aboard Royal Caribbean's Mariner of the Seas! Filmed during our December 2026 Caribbean cruise from New Orleans. 🎥 yo…",
+      "sentiment": "positive",
+      "sentiment_reason": "Mariner of the Seas cabin tour",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Mariner of the Seas"
+      ],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n5reshnjtj2r",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/boilpoints.com/post/3n5reshnjtj2r",
+      "author": "@boilpoints.com",
+      "posted_at": "2026-12-29T00:15:42.272Z",
+      "excerpt": "Rubio's on-record call for regime change in Cuba now sits alongside Trump's description of the strike as preemptive, while an attack was not imminent. Carnival…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Cuba strike politics and Carnival",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5rfcmzirc2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/aoikaji.bsky.social/post/3n5rfcmzirc2u",
+      "author": "@aoikaji.bsky.social",
+      "posted_at": "2026-12-29T00:24:44.894Z",
+      "excerpt": "want to experience disney cruise next year🚢 just knew there's star wars corner include too",
+      "sentiment": "positive",
+      "sentiment_reason": "wants to try Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5rjzc6pav22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5rjzc6pav22",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-29T01:49:01.575Z",
+      "excerpt": "🔴 Cruise news: after U.S. strikes on a military facility and shipyard in Havana on December 28, guests on Carnival Spirit and Carnival Celebration got announce…",
+      "sentiment": "neutral",
+      "sentiment_reason": "guests informed of Cuba strike",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Celebration",
+        "Carnival Spirit"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5rlkbahwc23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/profbardlaw.bsky.social/post/3n5rlkbahwc23",
+      "author": "@profbardlaw.bsky.social",
+      "posted_at": "2026-12-29T02:16:23.427Z",
+      "excerpt": "In fact the closest I’ve ever gotten to Cuba was sailing by on a family Disney Cruise!",
+      "sentiment": "positive",
+      "sentiment_reason": "family Disney cruise memory",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sfkzgj7g2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/trade2spike.bsky.social/post/3n5sfkzgj7g2e",
+      "author": "@trade2spike.bsky.social",
+      "posted_at": "2026-12-29T10:02:05.392Z",
+      "excerpt": "🚢 Cruise stocks sink after US strikes on Havana 📉 Early Monday: Norwegian -4.5%, Royal Caribbean -4% ✈️ JetBlue -2.9% 🔗 https://www.trade2spike.com/news/cruise…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise stocks sink after Havana strikes",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sgmx7ms22y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5sgmx7ms22y",
+      "author": "@veronicatucker.bsky.social",
+      "posted_at": "2026-12-29T10:21:04.607Z",
+      "excerpt": "Make your New Year's resolution one you'll actually keep: take that vacation! Contact me today to start planning your next Carnival cruise and unforgettable me…",
+      "sentiment": "positive",
+      "sentiment_reason": "promoting Carnival cruise for New Year",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sjnfn7ss2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/wandamocats.bsky.social/post/3n5sjnfn7ss2w",
+      "author": "@wandamocats.bsky.social",
+      "posted_at": "2026-12-29T11:15:00.959Z",
+      "excerpt": "Let me tell you how insane it made any contact with Princess Cruises yesterday...for any cruise. We're going to Mexico. I thought they'd gotten hacked, but AI…",
+      "sentiment": "negative",
+      "sentiment_reason": "couldn't reach Princess, suspected hack",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sjylkzcc2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5sjylkzcc2w",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-29T11:21:16.277Z",
+      "excerpt": "Port Everglades And Royal Caribbean Group Extend Partnership Through 2030 👇👇 cruise-news.net/port-everglade… Image: © 2026 Port Everglades. All Rights Reserved",
+      "sentiment": "neutral",
+      "sentiment_reason": "port agreement news",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean",
+        "Florida homeports"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5sk3wgaqf2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5sk3wgaqf2u",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-29T11:23:06Z",
+      "excerpt": "Carnival, Norwegian Cruise Line and Booking Holdings posted losses after the U.S. strike on a Cuban military facility and naval shipyard in Havana. 🔗 Read the…",
+      "sentiment": "negative",
+      "sentiment_reason": "cruise stocks fall after strike",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5smu54eoq2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/flingjore.com/post/3n5smu54eoq2t",
+      "author": "@flingjore.com",
+      "posted_at": "2026-12-29T12:12:27.858Z",
+      "excerpt": "U.S. stocks drop after Cuba and new China chip curbs hit tech and travel firms, with Nvidia off 1.4%, Micron down 2.8% and Norwegian Cruise Line lower by 4%. R…",
+      "sentiment": "negative",
+      "sentiment_reason": "NCLH down 4%",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5srysrmm223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5srysrmm223",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-29T13:44:33.767Z",
+      "excerpt": "Inside Royal Caribbean's crew-only Christmas celebration www.royalcaribbeanblog.com/2026/12/29/r...",
+      "sentiment": "positive",
+      "sentiment_reason": "crew Christmas celebration",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": [
+        "Service & crew"
+      ]
+    },
+    {
+      "id": "bluesky:3n5sv4u3q2s2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5sv4u3q2s2p",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-29T14:40:30.591Z",
+      "excerpt": "Cruise Lines Respond to US Strikes in Cuba, Princess Scam Emails & Royal Caribbean Security Changes. youtu.be/qLNgwI1oZuw #cruise #cruises #cruisenews #traveln…",
+      "sentiment": "neutral",
+      "sentiment_reason": "news roundup on Cuba and scams",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5svofiz2m2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5svofiz2m2a",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-29T14:50:17Z",
+      "excerpt": "Carnival Corporation's operational profitability remains tightly bound to rising fuel expenditures and debt management, outweighing regional market dips. 🔗 Rea…",
+      "sentiment": "neutral",
+      "sentiment_reason": "fuel and debt drive profitability",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    }
+  ]
+}
