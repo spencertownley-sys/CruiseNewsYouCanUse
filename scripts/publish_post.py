@@ -535,6 +535,7 @@ PAGE_TEMPLATE = """<!doctype html>
       <a href="{asset_prefix}index.html">Home</a>
       <a href="{asset_prefix}index.html#search">Search</a>
       <a href="{asset_prefix}social.html">Social Pulse</a>
+      <a href="{asset_prefix}podcast.html">Podcast</a>
       <a href="https://github.com/spencertownley-sys/CruiseNewsYouCanUse">About this brief</a>
     </nav>
   </div>
@@ -548,6 +549,16 @@ PAGE_TEMPLATE = """<!doctype html>
 </body>
 </html>
 """
+
+
+def podcast_player(date_iso, prefix=""):
+    """Audio player for the day's episode, if make_podcast.py has produced one."""
+    if not (ROOT / "podcast" / f"{date_iso}.mp3").exists():
+        return ""
+    return f"""<div class="episode-player">
+  <p class="episode-label">Listen to this brief as a 5-minute podcast &middot; <a href="{prefix}podcast.html">All episodes</a></p>
+  <audio controls preload="none" src="{prefix}podcast/{date_iso}.mp3"></audio>
+</div>"""
 
 
 def render_post_page(entry, parsed):
@@ -574,6 +585,7 @@ def render_post_page(entry, parsed):
     <h1>{escape(parsed['title'])}</h1>
     {window_html}
   </div>
+  {podcast_player(entry['date'], "../")}
   {top3_block}
   <div class="post-body">
   {parsed['body_html']}
@@ -781,6 +793,7 @@ def render_index_page(entries):
       <h1><a href="{latest['url']}">{escape(parsed['title'])}</a></h1>
       {window_html}
     </div>
+    {podcast_player(latest['date'])}
     {top3_block}
     <div class="post-body">
     {parsed['body_html']}

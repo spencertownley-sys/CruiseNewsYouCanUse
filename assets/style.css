@@ -976,3 +976,24 @@ main.home { max-width: 1160px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Daily podcast player (scripts/make_podcast.py) */
+.episode-player {
+  margin: 0 0 1.75rem;
+  padding: 0.85rem 1.1rem 0.95rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.episode-label {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.episode-player audio,
+.episode audio { width: 100%; display: block; }
+.episodes { list-style: none; padding: 0; margin: 1.5rem 0 0; }
+.episode { padding: 1rem 0 1.2rem; border-top: 1px solid var(--line); }
+.episode h2 { font-size: 1.1rem; margin: 0 0 0.2rem; }
+.episode-meta { margin: 0 0 0.6rem; font-size: 0.9rem; color: var(--ink-soft); }
+code { overflow-wrap: anywhere; }

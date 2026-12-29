@@ -86,7 +86,26 @@ daily routine skips publishing the pulse when N is below 5. Outputs are kept in
 `data/social/` (`<date>.posts.json` rated posts, `<date>.json` report, `history.json`,
 `latest.json`, which also feeds the homepage strip).
 
-## Daily podcast (manual, via NotebookLM)
+## Daily podcast (free, automatic)
+
+Each weekday run also makes a five-minute, two-host MP3 episode of the brief with free voices
+that run on the container itself: Kokoro-82M (Apache 2.0) through `kokoro-onnx`, with
+`af_heart` as Ava and `am_michael` as Mike. There is no account, key or per-use cost.
+
+1. The run writes a ~750-word script to `data/podcast/<date>.txt`, one turn per line,
+   each starting `A:` (Ava) or `B:` (Mike).
+2. `python3 scripts/make_podcast.py --date <date>` renders it to `podcast/<date>.mp3`
+   (48 kbps mono, chime at each end, loudness normalized) and rebuilds `podcast.html` and
+   the RSS feed `podcast.xml`. The first run downloads the voice model (~350 MB) to
+   `~/.cache/kokoro-onnx`; it is never committed.
+3. Re-running `publish_post.py` for the date adds a player to the post page and homepage.
+
+Listen at https://spencertownley-sys.github.io/CruiseNewsYouCanUse/podcast.html, or subscribe
+in a podcast app with https://spencertownley-sys.github.io/CruiseNewsYouCanUse/podcast.xml.
+Only the newest 60 MP3s are kept on the site; older scripts stay in `data/podcast/`.
+Setup: `pip install kokoro-onnx soundfile --break-system-packages` and `ffmpeg`.
+
+## NotebookLM Audio Overview (optional, manual)
 
 Each weekday's brief can become a 5–15 minute two-host "Audio Overview" podcast episode
 through Google's consumer NotebookLM (now called Gemini Notebook) — no extra cost beyond a

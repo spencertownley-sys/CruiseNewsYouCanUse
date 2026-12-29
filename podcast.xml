@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Cruise News You Can Use</title>
+  <link>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/</link>
+  <atom:link href="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/podcast.xml" rel="self" type="application/rss+xml"/>
+  <description>A five-minute weekday rundown of cruise industry news, made from each day's brief.</description>
+  <language>en-us</language>
+  <itunes:author>Cruise News You Can Use</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="News"/>
+  <item>
+    <title>Cruise News You Can Use — Tue Dec 29, 2026</title>
+    <description>And I&#x27;m Mike. It&#x27;s Tuesday, December twenty-ninth, and we&#x27;ve got a lot to cover. Cuba, cruise stocks, a phishing scare at Princess, and Royal Caribbean tightening up account security. Let&#x27;s start with the big one. Early Monday morning, US fighter jets struck military warehouses and a naval shipyard at the Port of Havana. The President said Cuba had been building attack drones, and that no more str</description>
+    <link>https://spencertownley-sys.github.io/CruiseNewsYouCanUse/posts/2026-12-29.html</link>
+    <guid isPermaLink="false">cnycu-2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+    <enclosure url="https://spencertownley-sys.github.io/CruiseNewsYouCanUse/podcast/2026-12-29.mp3" length="1789174" type="audio/mpeg"/>
+    <itunes:duration>4:58</itunes:duration>
+  </item>
+</channel>
+</rss>
