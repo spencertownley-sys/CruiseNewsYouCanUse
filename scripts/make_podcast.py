@@ -17,8 +17,8 @@ there is no account, key or per-use cost. The model files (~350 MB) are
 downloaded once to ~/.cache/kokoro-onnx and never committed.
 
 Needs: pip install kokoro-onnx soundfile --break-system-packages, and ffmpeg.
-Older MP3s beyond KEEP_EPISODES are deleted to keep the Pages site small;
-their scripts stay in data/podcast/.
+Every episode is kept on the site permanently (nothing is pruned), so past
+episodes stay available to review on podcast.html and in the feed.
 After this, re-run publish_post.py for the date so the post page and homepage
 pick up the player.
 """
@@ -40,7 +40,6 @@ FEED = ROOT / "podcast.xml"
 PAGE = ROOT / "podcast.html"
 SITE_URL = "https://spencertownley-sys.github.io/CruiseNewsYouCanUse/"
 SHOW = "Cruise News You Can Use"
-KEEP_EPISODES = 60
 
 CACHE = Path.home() / ".cache" / "kokoro-onnx"
 MODEL_BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
@@ -198,12 +197,6 @@ def write_page(eps):
         asset_prefix="", site_name=pp.SITE_NAME, site_tagline=pp.SITE_TAGLINE, content=content))
 
 
-def prune():
-    mp3s = sorted(EPISODES_DIR.glob("*.mp3"), reverse=True)
-    for old in mp3s[KEEP_EPISODES:]:
-        old.unlink()
-        print(f"Removed old episode {old.name}")
-
 
 def main():
     ap = argparse.ArgumentParser()
@@ -224,7 +217,6 @@ def main():
                    "-ar", "44100", "-ac", "1", "-b:a", "48k", "-id3v2_version", "3",
                    "-metadata", f"title={episode_title(d)}", "-metadata", f"artist={SHOW}", str(out))
         print(f"Wrote {out.relative_to(ROOT)} ({fmt_secs(duration(out))}, {out.stat().st_size // 1024} KB)")
-        prune()
     eps = episodes()
     write_feed(eps)
     write_page(eps)

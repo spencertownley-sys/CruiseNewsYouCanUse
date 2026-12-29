@@ -102,7 +102,9 @@ that run on the container itself: Kokoro-82M (Apache 2.0) through `kokoro-onnx`,
 
 Listen at https://spencertownley-sys.github.io/CruiseNewsYouCanUse/podcast.html, or subscribe
 in a podcast app with https://spencertownley-sys.github.io/CruiseNewsYouCanUse/podcast.xml.
-Only the newest 60 MP3s are kept on the site; older scripts stay in `data/podcast/`.
+Every episode MP3 is kept on the site permanently, along with its script in `data/podcast/`.
+The player sits at the top of each post, right under the title and before the Top 3.
+Episodes are about 1.8 MB each (roughly 450 MB a year of weekdays).
 Setup: `pip install kokoro-onnx soundfile --break-system-packages` and `ffmpeg`.
 
 ## NotebookLM Audio Overview (optional, manual)
