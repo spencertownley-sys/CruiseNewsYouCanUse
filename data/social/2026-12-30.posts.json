@@ -1,0 +1,890 @@
+{
+  "date": "2026-12-30",
+  "window": {
+    "since": "2026-12-29T15:00:00Z",
+    "until": "2026-12-30T15:00:00Z"
+  },
+  "_instructions": "Fill 'posts' with public posts published inside the window. Every post needs platform, url, author, text and a sentiment of positive / neutral / negative with a short sentiment_reason. Run the queries below (web search; Bluesky can also use `fetch`). Skip ads, job posts and giveaways. Keep the text as posted; the scorer makes the excerpts.",
+  "_queries": [
+    {
+      "platform": "x",
+      "query": "site:x.com \"Princess Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Holland America\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Seabourn\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"MSC Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Disney Cruise\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Princess Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Carnival\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Holland America\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Seabourn\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Royal Caribbean\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Celebrity Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"MSC Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Virgin Voyages\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Disney Cruise\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Princess Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Carnival\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Holland America\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Seabourn\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Royal Caribbean\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Celebrity Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"MSC Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Virgin Voyages\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Disney Cruise\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Princess Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Holland America\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Seabourn\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"MSC Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Disney Cruise\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Princess Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Holland America\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Seabourn\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"MSC Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Disney Cruise\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "all",
+      "query": "cruise norovirus"
+    },
+    {
+      "platform": "all",
+      "query": "cruise outbreak"
+    },
+    {
+      "platform": "all",
+      "query": "cruise itinerary change"
+    },
+    {
+      "platform": "all",
+      "query": "cruise missed port"
+    },
+    {
+      "platform": "all",
+      "query": "cruise man overboard"
+    },
+    {
+      "platform": "all",
+      "query": "cruise medical evacuation"
+    }
+  ],
+  "_focus_highlights": [
+    "Norovirus & illness",
+    "Itinerary changes & weather",
+    "Safety & incidents"
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n5v2piutms27",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5v2piutms27",
+      "author": "@merlintrader.bsky.social",
+      "posted_at": "2026-12-30T11:25:44.547Z",
+      "text": "$NCLH $CCL $VIK $RCL — Cruise lines: 4 new ships due in 2027. All four have floated out and are fitting out. Next: Aura maiden voyage May 21, 2027.\n\nNewsletter: merlintrader.beehiiv.com/subscribe\nNot investment advice.\n\nHubs: www.merlintrader.com/stock-hubs/",
+      "sentiment": "positive",
+      "sentiment_reason": "four new ships due in 2027",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp",
+        "rci",
+        "ncl",
+        "viking"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5tkdjg34s2j",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5tkdjg34s2j",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-29T21:00:02.855Z",
+      "text": "Royal Caribbean Beats Carnival Again for Best Cruise App. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "Royal Caribbean app wins again",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5umtg7uos2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/florallullaby.bsky.social/post/3n5umtg7uos2e",
+      "author": "@florallullaby.bsky.social",
+      "posted_at": "2026-12-30T07:17:23.597Z",
+      "text": "Still cackling over this ad we got. Me when I'm on the Carnival Cruise slide of Doom and Despair",
+      "sentiment": "neutral",
+      "sentiment_reason": "funny Carnival slide ad",
+      "engagement": {
+        "likes": 8,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5u562hqy22o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5u562hqy22o",
+      "author": "@queensicez.bsky.social",
+      "posted_at": "2026-12-30T02:37:00.505Z",
+      "text": "Read \"Carnival Cruise Line Guests Warned Of Specific Swimwear Ban As Popular Port’s Future Is At Stake\" on SmartNews: l.smartnews.com/p-9abAPIsw/4...",
+      "sentiment": "negative",
+      "sentiment_reason": "swimwear ban warning",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5t3ahru5e2g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ahru5e2g",
+      "author": "@thesilentmarkup.bsky.social",
+      "posted_at": "2026-12-29T16:29:53.985272Z",
+      "text": "Norwegian Cruise Line adds $20 per guest, per day in most cabins. For an example family of four on a seven-day cruise, that's $560 in service charges before any drinks (Norwegian FAQ).\n\nAre cruise gratuities mandatory? A thread:",
+      "sentiment": "negative",
+      "sentiment_reason": "NCL service charges add up",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5uraoxxn63v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
+      "author": "@heyday.news",
+      "posted_at": "2026-12-30T08:36:23.859038+00:00",
+      "text": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers the ship would skip a stop.\n\n#CarnivalCelebration #CelebrityBeyond",
+      "sentiment": "neutral",
+      "sentiment_reason": "ships changed course near Cuba",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "carnival",
+        "celebrity"
+      ],
+      "ships": [
+        "Carnival Celebration",
+        "Celebrity Beyond"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5t3ajw23426",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
+      "author": "@thesilentmarkup.bsky.social",
+      "posted_at": "2026-12-29T16:29:56.221099Z",
+      "text": "1/ Daily rates per guest, standard/non-suite cabins:\nCarnival: $17\nHolland America: $18\nRoyal Caribbean: $18.50\nNorwegian: $20\nVirgin Voyages: $20 prepaid or $22 onboard, per night",
+      "sentiment": "neutral",
+      "sentiment_reason": "gratuity comparison by line",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "hal",
+        "rci",
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5tbqflg4s2g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mamajones71.bsky.social/post/3n5tbqflg4s2g",
+      "author": "@mamajones71.bsky.social",
+      "posted_at": "2026-12-29T18:26:11.359Z",
+      "text": "@cunardline.bsky.social Let's get Cunard started here on Bsky! I am sailing Jan. 2nd on the QM2 - anyone else?",
+      "sentiment": "positive",
+      "sentiment_reason": "excited for QM2 sailing",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vcaziwuc25",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5vcaziwuc25",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-30T13:40:48.605Z",
+      "text": "These Royal Caribbean ships appear to be getting dry docks in 2027, but don't expect new attractions www.royalcaribbeanblog.com/2026/12/30/r...",
+      "sentiment": "neutral",
+      "sentiment_reason": "2027 drydocks without new attractions",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5uup3pcda2f",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5uup3pcda2f",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-30T09:38:06Z",
+      "text": "Delta Air Lines and Royal Caribbean Group led travel stocks in 2026 despite a sharp rise in fuel costs, supported by premium revenue streams and strong balance sheets.\n\n🔗 Read the full story on GazeWire\n\n#Economy #Finance #Stocks #GazeWire",
+      "sentiment": "positive",
+      "sentiment_reason": "RCL led travel stocks in 2026",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5t3aqgmvi2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3aqgmvi2d",
+      "author": "@thesilentmarkup.bsky.social",
+      "posted_at": "2026-12-29T16:30:03.076147Z",
+      "text": "6/ Royal Caribbean says gratuities are optional. To adjust or remove them, visit Guest Relations before the morning of disembarkation. No changes after the sailing ends.\n\nNorwegian asks you to report a service problem first.",
+      "sentiment": "neutral",
+      "sentiment_reason": "gratuities optional",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5t3ap3qpq2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ap3qpq2u",
+      "author": "@thesilentmarkup.bsky.social",
+      "posted_at": "2026-12-29T16:30:01.692990Z",
+      "text": "5/ Compare totals, not just daily rates. Illustrative example: a family of four, seven days on Royal Caribbean.\nDaily gratuities: $518\n18% on $200 of drinks: $36\n20% on a $150 spa treatment: $30\nTotal: $584\n\nVirgin Voyages adds no extra tips to drinks, dining or spas.",
+      "sentiment": "neutral",
+      "sentiment_reason": "compare total costs",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci",
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5t3amkfy72a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3amkfy72a",
+      "author": "@thesilentmarkup.bsky.social",
+      "posted_at": "2026-12-29T16:29:59.011300Z",
+      "text": "3/ Where does it go? Carnival says daily gratuities are paid in addition to crew members' guaranteed compensation.\n\nRoyal Caribbean says they're pooled and applied toward crew compensation. Norwegian says its service charge supports salaries and incentive programs.",
+      "sentiment": "neutral",
+      "sentiment_reason": "where gratuities go",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5tzcnzygw2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/clearcap.bsky.social/post/3n5tzcnzygw2a",
+      "author": "@clearcap.bsky.social",
+      "posted_at": "2026-12-30T01:28:00.212055+00:00",
+      "text": "Norwegian Cruise Line sold about $288 in tickets per berth per day last quarter. A year earlier: $319.\n\nIts stock fell this week after US strikes on Cuba.\n\nHow we counted: ticket revenue divided by berths for sale, Q3 Form 10-Q.\n\nClearCap launches Jan 4. Join the waitlist.",
+      "sentiment": "negative",
+      "sentiment_reason": "NCL ticket yield down year over year",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5tkf7ptht3s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/robinflow.io/post/3n5tkf7ptht3s",
+      "author": "@robinflow.io",
+      "posted_at": "2026-12-29T21:00:58.333Z",
+      "text": "$246K into $NCLH Mar 2027 $22 calls, swept at the ask.\n\n6 straight days of rising open interest. That's 96% of a normal day's call flow in one print. Break-even is $22.46, a 26% move higher by expiration.\n\nrobinflow.io/t/NCLH/my7qtqds",
+      "sentiment": "positive",
+      "sentiment_reason": "bullish NCLH options flow",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5te7jnobf2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5te7jnobf2v",
+      "author": "@otepotifacts.bsky.social",
+      "posted_at": "2026-12-29T19:10:25.534Z",
+      "text": "We see you in Dunedin 🚢 Norwegian Spirit\n\n📍 Arrive 30 Dec at 09:15, Beach Street, Port Otago\n👥 2,930 pax\n\nToday's full events and schedules 🔗 https://cruise-news.nz/otago/norwegian-spirit/\n\n#CruiseNews #Climate #PortOtago #Dunedin #Ōtepoti",
+      "sentiment": "neutral",
+      "sentiment_reason": "Norwegian Spirit in Dunedin",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [
+        "Norwegian Spirit"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vfmra6k22o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5vfmra6k22o",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-30T14:41:03.808Z",
+      "text": "Woman Jumps Off Cozumel Pier for Her Hat, $2 Million NCL Glitch & Best Private Island Winner. youtu.be/b-1e7yLEvZM #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "news roundup",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [
+        "Cozumel"
+      ]
+    },
+    {
+      "id": "bluesky:3n5t27wyhgk2b",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5t27wyhgk2b",
+      "author": "@veronicatucker.bsky.social",
+      "posted_at": "2026-12-29T16:11:42.989Z",
+      "text": "What's on your horizon for 2027? \nCruise Planners + NCL have announced Free Gratuities on balcony and above when you book with me by January 6. You’ll also enjoy 50% off all cruises plus free open bar, Wi-Fi, specialty dining and more. \nwww.mtatravels.com/Deals/view/m...\n#NCLCruises #CruisePlanners",
+      "sentiment": "positive",
+      "sentiment_reason": "free gratuities offer",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5ueflvsm22s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/niel-flamm.bsky.social/post/3n5ueflvsm22s",
+      "author": "@niel-flamm.bsky.social",
+      "posted_at": "2026-12-30T04:46:29.861Z",
+      "text": "NYC was trip one. In 16 days, Airica and I fly from CLT to Miami and board MSC Seaside! 🚢\n\nNassau, the private island, ship bacon, and three nights at sea. MSC Cruises, we’re ready!\n\nFollow along: nielflamm.com/blog  \n\n#MSCSeaside #MSCCruises",
+      "sentiment": "positive",
+      "sentiment_reason": "excited for MSC Seaside trip",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC Seaside"
+      ],
+      "destinations": [
+        "Bahamas"
+      ]
+    },
+    {
+      "id": "bluesky:3n5tx6xbwos2y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5tx6xbwos2y",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-30T00:50:08.272Z",
+      "text": "Virgin Voyages Is the Latest Cruise Line to Alert Guests to Scam Emails. www.cruisehive.com/virgin-voyag... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "negative",
+      "sentiment_reason": "scam email alert",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5t3arqmdm2g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3arqmdm2g",
+      "author": "@thesilentmarkup.bsky.social",
+      "posted_at": "2026-12-29T16:30:04.483773Z",
+      "text": "7/ Prepaying has a tradeoff on Virgin Voyages: $20 a night prepaid, but locked in and non-refundable. Onboard it's $22, and you can modify or remove it.\n\nExample couple, seven nights: $280 vs. $308, a $28 difference.",
+      "sentiment": "neutral",
+      "sentiment_reason": "Virgin prepaid gratuity tradeoff",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5th3nd7entt",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
+      "author": "@cruiseandthemepark.bsky.social",
+      "posted_at": "2026-12-29T20:02:00.352Z",
+      "text": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summer for 3 and 4 night Bahamas cruises.\n\nFollow us for a new ship guide every afternoon.",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney Wish class to Port Canaveral",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Wish",
+        "Disney Dream"
+      ],
+      "destinations": [
+        "Bahamas",
+        "Florida homeports"
+      ]
+    },
+    {
+      "id": "bluesky:3n5udk7w6v22q",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/notmrtibbs.com/post/3n5udk7w6v22q",
+      "author": "@notmrtibbs.com",
+      "posted_at": "2026-12-30T04:31:11.323Z",
+      "text": "Happy to announce that I have survived a week on a Disney cruise. Now just need to survive the flight to Nor Cal and the wild weather happening up there.\n\nSpecial thanks to @shutthedore.bsky.social & @tonycal.bsky.social for holding down the Tracker fort while I was hanging with Mickey & friends! 🙏",
+      "sentiment": "neutral",
+      "sentiment_reason": "survived a week on a Disney cruise",
+      "engagement": {
+        "likes": 34,
+        "reposts": 0,
+        "replies": 5
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5tznly2ic2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/poirierli.bsky.social/post/3n5tznly2ic2l",
+      "author": "@poirierli.bsky.social",
+      "posted_at": "2026-12-30T01:34:07.214Z",
+      "text": "3 years ago I was on a Disney cruise ship out of Miami that made an abrupt turn to pick up a wooden raft with 3 young men holding on for their lives.",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney ship rescued raft",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5tlpk3btc2a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mahoganione.bsky.social/post/3n5tlpk3btc2a",
+      "author": "@mahoganione.bsky.social",
+      "posted_at": "2026-12-29T21:24:39.940Z",
+      "text": "Completely random- I just returned home from a Disney Cruise and Max was there with Goofy. It made me so happy! \n\n(Sidenote: Daisy is a total diva!)",
+      "sentiment": "positive",
+      "sentiment_reason": "happy meeting characters on Disney cruise",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5tw6c2zvs23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/drsaddison.bsky.social/post/3n5tw6c2zvs23",
+      "author": "@drsaddison.bsky.social",
+      "posted_at": "2026-12-30T00:31:52.283Z",
+      "text": "Is she interested in river cruises? My mom and her brother went on a number of Viking cruises through parts of Europe and really liked them.",
+      "sentiment": "positive",
+      "sentiment_reason": "family enjoyed Viking cruises",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "viking"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5todz6x3k2g",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jendietrich45.bsky.social/post/3n5todz6x3k2g",
+      "author": "@jendietrich45.bsky.social",
+      "posted_at": "2026-12-29T22:11:54.367Z",
+      "text": "Watching Sky Princess Joins the Parade in Port Canaveral",
+      "sentiment": "positive",
+      "sentiment_reason": "Sky Princess in Port Canaveral parade",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Sky Princess"
+      ],
+      "destinations": [
+        "Florida homeports"
+      ]
+    }
+  ]
+}
