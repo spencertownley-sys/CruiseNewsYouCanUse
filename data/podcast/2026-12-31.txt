@@ -1,0 +1,24 @@
+A: Welcome to Cruise News You Can Use, the quick daily rundown of what's moving the cruise industry. I'm Ava.
+B: And I'm Mike. It's Thursday, December thirty-first, New Year's Eve. Today: a big new detail in the Princess phishing story, the first ship to drop a port because of Cuba, and more awards for Royal Caribbean.
+A: Let's start with Princess, because this one changes the picture. The tech news site BleepingComputer reports that those scam payment emails passed the standard email security checks. That includes a valid digital signature for the princesscruises dot com domain.
+B: In plain terms, the emails appear to have been sent through Princess's own authenticated email systems. They weren't just spoofed from a look-alike address.
+A: And the content was very specific. Names, booking numbers, sailing dates, cabin numbers, how many guests, and the trip price. One guest said the amount matched a booking change they'd made less than two weeks before.
+B: Princess says it's aware and investigating. It hasn't explained how the attackers got the booking data, or how they were able to send mail that passes its own checks.
+A: It's also not clear whether this is connected to the earlier twenty twenty-six data breach, which affected about six million people.
+B: One correction from us. In Monday's brief we said, based on early reports, that the emails came from a non-Princess address. The new reporting says otherwise, and we've updated that today.
+A: The practical takeaway: the sender address can't be trusted here. If you get a payment warning, don't click anything. Check your balance by going to the Princess website or app yourself, or ask your travel agent.
+B: Story two. MSC Seaside has become the first ship we know of to drop a port because of the Cuba situation.
+A: The ship was due in Falmouth, Jamaica, today, on a seven-night sailing from Miami. Instead it's spending New Year's Eve at sea, and its stop at MSC's private island, Ocean Cay, becomes an overnight.
+B: MSC told guests in a letter that it adjusted the route to maintain a greater distance from the area. Falmouth excursions booked through MSC are being refunded as onboard credit.
+A: So far the bigger US lines are saying their Caribbean sailings are running as planned, with only small course adjustments. This MSC move is worth watching as wave season starts.
+B: Story three. Royal Caribbean keeps winning the Cruise Hive Awards. Legend of the Seas took Best New Cruise Ship. That's the third straight year an Icon-class ship has won.
+A: And there's an upset in the homeport category. Tampa beat Port Canaveral for Best US Cruise Homeport, ending Port Canaveral's run that started in twenty nineteen.
+B: Quick hits. The Royal Caribbean Blog says ten Royal Caribbean ships got perfect health inspection scores this year.
+A: Norwegian Pearl marked twenty years in service, and NCL is still promoting its sixtieth anniversary cruise giveaways.
+B: Diamond Princess brought almost three thousand guests to Sihanoukville in Cambodia, more than eleven hundred of them from Australia.
+A: MSC plans nine ships in the Caribbean for twenty twenty-eight to twenty-nine. And in China, New Year's cruise bookings on the Fliggy travel platform are up more than one hundred seventy percent.
+B: Tonight, nine ships gather in Funchal, Madeira, for the traditional New Year's fireworks, along with ship gatherings in Rio and Hong Kong.
+A: On social, our Social Pulse came in at plus six from thirty-three posts. Princess dominated the conversation, and nearly all of it was about the phishing emails, so Princess scored minus seventy-three. Royal Caribbean, Norwegian and Disney were the most positive.
+B: Looking ahead, watch for any update from Princess on how those emails were sent. On January fourth, Jim Berra becomes Princess president. And early January brings the first wave-season booking reports.
+A: That's it for today and for twenty twenty-six. You'll find the full brief, with links to every source, at Cruise News You Can Use.
+B: Thanks for listening, and happy New Year. See you in twenty twenty-seven.

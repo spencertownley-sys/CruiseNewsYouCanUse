@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:54:48Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:54:24Z",
   "window": {
-    "since": "2026-12-29T15:00:00Z",
-    "until": "2026-12-30T15:00:00Z"
+    "since": "2026-12-30T15:00:00Z",
+    "until": "2026-12-31T15:00:00Z"
   },
   "config_version": 1,
   "totals": {
-    "posts": 27,
-    "positive": 12,
-    "neutral": 11,
-    "negative": 4,
-    "net_score": 30,
-    "weighted_score": 30
+    "posts": 33,
+    "positive": 15,
+    "neutral": 5,
+    "negative": 13,
+    "net_score": 6,
+    "weighted_score": 6
   },
   "dropped": {
     "muted": 0,
@@ -21,7 +21,7 @@
     "duplicate": 0
   },
   "rated_by": {
-    "model": 27,
+    "model": 33,
     "lexicon": 0
   },
   "platforms": {
@@ -44,12 +44,12 @@
       "label": "Threads"
     },
     "bluesky": {
-      "posts": 27,
-      "positive": 12,
-      "neutral": 11,
-      "negative": 4,
-      "net_score": 30,
-      "weighted_score": 30,
+      "posts": 33,
+      "positive": 15,
+      "neutral": 5,
+      "negative": 13,
+      "net_score": 6,
+      "weighted_score": 6,
       "label": "Bluesky"
     },
     "instagram": {
@@ -73,102 +73,232 @@
   },
   "brands": [
     {
-      "posts": 1,
+      "posts": 15,
       "positive": 1,
-      "neutral": 0,
-      "negative": 0,
+      "neutral": 2,
+      "negative": 12,
       "platforms": {
         "bluesky": {
-          "posts": 1,
+          "posts": 15,
           "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
+          "neutral": 2,
+          "negative": 12,
+          "net_score": -73,
+          "weighted_score": -73
         }
       },
-      "net_score": 100,
-      "weighted_score": 100,
-      "key": "carnival_corp",
-      "name": "Carnival Corporation (corporate & stock)",
-      "group": "Carnival Corporation",
-      "ships": [],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n5v2piutms27",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5v2piutms27",
-          "author": "@merlintrader.bsky.social",
-          "posted_at": "2026-12-30T11:25:44.547Z",
-          "excerpt": "$NCLH $CCL $VIK $RCL — Cruise lines: 4 new ships due in 2027. All four have floated out and are fitting out. Next: Aura maiden voyage May 21, 2027. Newsletter:…",
-          "sentiment": "positive",
-          "sentiment_reason": "four new ships due in 2027",
-          "rated_by": "model",
-          "brands": [
-            "carnival_corp",
-            "rci",
-            "ncl",
-            "viking"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "New ships & launches"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      },
-      "net_score": 100,
-      "weighted_score": 100,
+      "net_score": -73,
+      "weighted_score": -73,
       "key": "princess",
       "name": "Princess Cruises",
       "group": "Carnival Corporation",
       "ships": [
         {
           "posts": 1,
-          "positive": 1,
-          "neutral": 0,
+          "positive": 0,
+          "neutral": 1,
           "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Sky Princess",
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Diamond Princess",
           "brand": "princess",
           "standout": false,
           "samples": [
             {
-              "id": "bluesky:3n5todz6x3k2g",
+              "id": "bluesky:3n5xg4gqtie2p",
               "platform": "bluesky",
-              "url": "https://bsky.app/profile/jendietrich45.bsky.social/post/3n5todz6x3k2g",
-              "author": "@jendietrich45.bsky.social",
-              "posted_at": "2026-12-29T22:11:54.367Z",
-              "excerpt": "Watching Sky Princess Joins the Parade in Port Canaveral",
-              "sentiment": "positive",
-              "sentiment_reason": "Sky Princess in Port Canaveral parade",
+              "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5xg4gqtie2p",
+              "author": "@cambodiaexpats.bsky.social",
+              "posted_at": "2026-12-31T09:55:08.896Z",
+              "excerpt": "The cruise ship Diamond Princess brought 2,858 tourists to Sihanoukville on December 30, including 1,161 Australians. cambodiaexpatsonline.com/newsworthy/d...",
+              "sentiment": "neutral",
+              "sentiment_reason": "Diamond Princess in Sihanoukville",
               "rated_by": "model",
               "brands": [
                 "princess"
               ],
               "ships": [
-                "Sky Princess"
+                "Diamond Princess"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Royal Princess",
+          "brand": "princess",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5vumrsr752e",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5vumrsr752e",
+              "author": "@otepotifacts.bsky.social",
+              "posted_at": "2026-12-30T19:09:29.560Z",
+              "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 31 Dec at 12:15, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Royal Princess in Dunedin",
+              "rated_by": "model",
+              "brands": [
+                "princess"
+              ],
+              "ships": [
+                "Royal Princess"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:5wbxq33dmkeos",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/infosec.skyfleet.blue/post/5wbxq33dmkeos",
+          "author": "@infosec.skyfleet.blue",
+          "posted_at": "2026-12-30T17:03:12.419Z",
+          "excerpt": "Princess Cruises phishing emails use real customer booking data",
+          "sentiment": "negative",
+          "sentiment_reason": "phishing uses real data",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5wdysqkic2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/princesscruise.bsky.social/post/3n5wdysqkic2h",
+          "author": "@princesscruise.bsky.social",
+          "posted_at": "2026-12-30T23:44:40.298Z",
+          "excerpt": "How many of you have booked your next princess cruise while on board a current princess cruise? What would you say was a positive in doing this from your point…",
+          "sentiment": "positive",
+          "sentiment_reason": "booking next Princess cruise onboard",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5xg4gqtie2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5xg4gqtie2p",
+          "author": "@cambodiaexpats.bsky.social",
+          "posted_at": "2026-12-31T09:55:08.896Z",
+          "excerpt": "The cruise ship Diamond Princess brought 2,858 tourists to Sihanoukville on December 30, including 1,161 Australians. cambodiaexpatsonline.com/newsworthy/d...",
+          "sentiment": "neutral",
+          "sentiment_reason": "Diamond Princess in Sihanoukville",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [
+            "Diamond Princess"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 4,
+      "positive": 4,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 4,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Legend of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5vsvbwjyc2l",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n5vsvbwjyc2l",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-30T18:38:28.397Z",
+              "excerpt": "Legend of the Seas Gives Royal Caribbean Third Straight Best New Cruise Ship Win. www.cruisehive.com/legend-of-th... #cruise #cruises #cruisenews #travelnews #…",
+              "sentiment": "positive",
+              "sentiment_reason": "best new cruise ship award",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Legend of the Seas"
               ],
               "destinations": [
-                "Florida homeports"
+                "Caribbean"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Star of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5vvbzz2fk2s",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/bluejewfl.bsky.social/post/3n5vvbzz2fk2s",
+              "author": "@bluejewfl.bsky.social",
+              "posted_at": "2026-12-30T19:21:23.783Z",
+              "excerpt": "Royal Caribbean Star of the Seas has a resident golden retriever and now I know if I ever wanted to go on a cruise which boat I’ll be on",
+              "sentiment": "positive",
+              "sentiment_reason": "resident golden retriever",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Star of the Seas"
+              ],
+              "destinations": [
+                "Caribbean"
               ],
               "topics": []
             }
@@ -177,9 +307,9 @@
       ],
       "destinations": [
         {
-          "name": "Florida homeports",
-          "posts": 1,
-          "positive": 1,
+          "name": "Caribbean",
+          "posts": 4,
+          "positive": 4,
           "neutral": 0,
           "negative": 0,
           "net_score": 100,
@@ -188,189 +318,150 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n5todz6x3k2g",
+          "id": "bluesky:3n5vwxifzi22h",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jendietrich45.bsky.social/post/3n5todz6x3k2g",
-          "author": "@jendietrich45.bsky.social",
-          "posted_at": "2026-12-29T22:11:54.367Z",
-          "excerpt": "Watching Sky Princess Joins the Parade in Port Canaveral",
+          "url": "https://bsky.app/profile/karenho.bsky.social/post/3n5vwxifzi22h",
+          "author": "@karenho.bsky.social",
+          "posted_at": "2026-12-30T19:51:17.272Z",
+          "excerpt": "A majority of the Royal Caribbean ships have a Flowrider machine onboard, and some like the Allure have two. My family likes Royal Caribbean because there is a…",
           "sentiment": "positive",
-          "sentiment_reason": "Sky Princess in Port Canaveral parade",
+          "sentiment_reason": "family likes Royal Caribbean",
           "rated_by": "model",
           "brands": [
-            "princess"
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "celebrity",
+      "name": "Celebrity Cruises",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50,
+          "name": "Celebrity Silhouette",
+          "brand": "celebrity",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5vj5cbcis2u",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5vj5cbcis2u",
+              "author": "@jnshaumeyer.bsky.social",
+              "posted_at": "2026-12-30T15:43:59.765Z",
+              "excerpt": "Here's a 3- deck cutaway view of the atrium onboard the Celebrity Silhouette. I'm beginning to think cruise ships are designed to keep us entertained with simp…",
+              "sentiment": "positive",
+              "sentiment_reason": "atrium designed to entertain",
+              "rated_by": "model",
+              "brands": [
+                "celebrity"
+              ],
+              "ships": [
+                "Celebrity Silhouette"
+              ],
+              "destinations": [],
+              "topics": []
+            },
+            {
+              "id": "bluesky:3n5wiakkots22",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5wiakkots22",
+              "author": "@jnshaumeyer.bsky.social",
+              "posted_at": "2026-12-31T01:00:35.121Z",
+              "excerpt": "On the Celebrity Silhouette (cruise ship), one of the lounges had an odd 70s/James-Bond vibe with this little basket-weave structure, which seemed like the *pe…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Celebrity Silhouette lounge",
+              "rated_by": "model",
+              "brands": [
+                "celebrity"
+              ],
+              "ships": [
+                "Celebrity Silhouette"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5vj5cbcis2u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5vj5cbcis2u",
+          "author": "@jnshaumeyer.bsky.social",
+          "posted_at": "2026-12-30T15:43:59.765Z",
+          "excerpt": "Here's a 3- deck cutaway view of the atrium onboard the Celebrity Silhouette. I'm beginning to think cruise ships are designed to keep us entertained with simp…",
+          "sentiment": "positive",
+          "sentiment_reason": "atrium designed to entertain",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
           ],
           "ships": [
-            "Sky Princess"
+            "Celebrity Silhouette"
           ],
-          "destinations": [
-            "Florida homeports"
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5wiakkots22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5wiakkots22",
+          "author": "@jnshaumeyer.bsky.social",
+          "posted_at": "2026-12-31T01:00:35.121Z",
+          "excerpt": "On the Celebrity Silhouette (cruise ship), one of the lounges had an odd 70s/James-Bond vibe with this little basket-weave structure, which seemed like the *pe…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Celebrity Silhouette lounge",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
           ],
+          "ships": [
+            "Celebrity Silhouette"
+          ],
+          "destinations": [],
           "topics": []
         }
       ]
     },
     {
       "posts": 3,
-      "positive": 0,
-      "neutral": 2,
-      "negative": 1,
+      "positive": 3,
+      "neutral": 0,
+      "negative": 0,
       "platforms": {
         "bluesky": {
           "posts": 3,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 1,
-          "net_score": -33,
-          "weighted_score": -33
-        }
-      },
-      "net_score": -33,
-      "weighted_score": -33,
-      "key": "carnival",
-      "name": "Carnival Cruise Line",
-      "group": "Carnival Corporation",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Carnival Celebration",
-          "brand": "carnival",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5uraoxxn63v",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-              "author": "@heyday.news",
-              "posted_at": "2026-12-30T08:36:23.859038+00:00",
-              "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-              "sentiment": "neutral",
-              "sentiment_reason": "ships changed course near Cuba",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "celebrity"
-              ],
-              "ships": [
-                "Carnival Celebration",
-                "Celebrity Beyond"
-              ],
-              "destinations": [],
-              "topics": [
-                "Service & crew"
-              ]
-            }
-          ]
-        }
-      ],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n5u562hqy22o",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5u562hqy22o",
-          "author": "@queensicez.bsky.social",
-          "posted_at": "2026-12-30T02:37:00.505Z",
-          "excerpt": "Read \"Carnival Cruise Line Guests Warned Of Specific Swimwear Ban As Popular Port’s Future Is At Stake\" on SmartNews: l.smartnews.com/p-9abAPIsw/4...",
-          "sentiment": "negative",
-          "sentiment_reason": "swimwear ban warning",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5umtg7uos2e",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/florallullaby.bsky.social/post/3n5umtg7uos2e",
-          "author": "@florallullaby.bsky.social",
-          "posted_at": "2026-12-30T07:17:23.597Z",
-          "excerpt": "Still cackling over this ad we got. Me when I'm on the Carnival Cruise slide of Doom and Despair",
-          "sentiment": "neutral",
-          "sentiment_reason": "funny Carnival slide ad",
-          "rated_by": "model",
-          "brands": [
-            "carnival"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      },
-      "net_score": 0,
-      "weighted_score": 0,
-      "key": "hal",
-      "name": "Holland America Line",
-      "group": "Carnival Corporation",
-      "ships": [],
-      "destinations": [
-        {
-          "name": "Caribbean",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5t3ajw23426",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:29:56.221099Z",
-          "excerpt": "1/ Daily rates per guest, standard/non-suite cabins: Carnival: $17 Holland America: $18 Royal Caribbean: $18.50 Norwegian: $20 Virgin Voyages: $20 prepaid or $…",
-          "sentiment": "neutral",
-          "sentiment_reason": "gratuity comparison by line",
-          "rated_by": "model",
-          "brands": [
-            "hal",
-            "rci",
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 1,
-          "positive": 1,
+          "positive": 3,
           "neutral": 0,
           "negative": 0,
           "net_score": 100,
@@ -379,595 +470,13 @@
       },
       "net_score": 100,
       "weighted_score": 100,
-      "key": "cunard",
-      "name": "Cunard",
-      "group": "Carnival Corporation",
-      "ships": [],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n5tbqflg4s2g",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/mamajones71.bsky.social/post/3n5tbqflg4s2g",
-          "author": "@mamajones71.bsky.social",
-          "posted_at": "2026-12-29T18:26:11.359Z",
-          "excerpt": "@cunardline.bsky.social Let's get Cunard started here on Bsky! I am sailing Jan. 2nd on the QM2 - anyone else?",
-          "sentiment": "positive",
-          "sentiment_reason": "excited for QM2 sailing",
-          "rated_by": "model",
-          "brands": [
-            "cunard"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 8,
-      "positive": 3,
-      "neutral": 5,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 8,
-          "positive": 3,
-          "neutral": 5,
-          "negative": 0,
-          "net_score": 38,
-          "weighted_score": 38
-        }
-      },
-      "net_score": 38,
-      "weighted_score": 38,
-      "key": "rci",
-      "name": "Royal Caribbean",
-      "group": "Royal Caribbean Group",
-      "ships": [],
-      "destinations": [
-        {
-          "name": "Caribbean",
-          "posts": 7,
-          "positive": 2,
-          "neutral": 5,
-          "negative": 0,
-          "net_score": 29,
-          "weighted_score": 29
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5v2piutms27",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5v2piutms27",
-          "author": "@merlintrader.bsky.social",
-          "posted_at": "2026-12-30T11:25:44.547Z",
-          "excerpt": "$NCLH $CCL $VIK $RCL — Cruise lines: 4 new ships due in 2027. All four have floated out and are fitting out. Next: Aura maiden voyage May 21, 2027. Newsletter:…",
-          "sentiment": "positive",
-          "sentiment_reason": "four new ships due in 2027",
-          "rated_by": "model",
-          "brands": [
-            "carnival_corp",
-            "rci",
-            "ncl",
-            "viking"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "New ships & launches"
-          ]
-        },
-        {
-          "id": "bluesky:3n5t3ajw23426",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:29:56.221099Z",
-          "excerpt": "1/ Daily rates per guest, standard/non-suite cabins: Carnival: $17 Holland America: $18 Royal Caribbean: $18.50 Norwegian: $20 Virgin Voyages: $20 prepaid or $…",
-          "sentiment": "neutral",
-          "sentiment_reason": "gratuity comparison by line",
-          "rated_by": "model",
-          "brands": [
-            "hal",
-            "rci",
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      },
-      "net_score": 0,
-      "weighted_score": 0,
-      "key": "celebrity",
-      "name": "Celebrity Cruises",
-      "group": "Royal Caribbean Group",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Celebrity Beyond",
-          "brand": "celebrity",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5uraoxxn63v",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-              "author": "@heyday.news",
-              "posted_at": "2026-12-30T08:36:23.859038+00:00",
-              "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-              "sentiment": "neutral",
-              "sentiment_reason": "ships changed course near Cuba",
-              "rated_by": "model",
-              "brands": [
-                "carnival",
-                "celebrity"
-              ],
-              "ships": [
-                "Carnival Celebration",
-                "Celebrity Beyond"
-              ],
-              "destinations": [],
-              "topics": [
-                "Service & crew"
-              ]
-            }
-          ]
-        }
-      ],
-      "destinations": [],
-      "samples": [
-        {
-          "id": "bluesky:3n5uraoxxn63v",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-          "author": "@heyday.news",
-          "posted_at": "2026-12-30T08:36:23.859038+00:00",
-          "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-          "sentiment": "neutral",
-          "sentiment_reason": "ships changed course near Cuba",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "celebrity"
-          ],
-          "ships": [
-            "Carnival Celebration",
-            "Celebrity Beyond"
-          ],
-          "destinations": [],
-          "topics": [
-            "Service & crew"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 7,
-      "positive": 3,
-      "neutral": 2,
-      "negative": 2,
-      "platforms": {
-        "bluesky": {
-          "posts": 7,
-          "positive": 3,
-          "neutral": 2,
-          "negative": 2,
-          "net_score": 14,
-          "weighted_score": 14
-        }
-      },
-      "net_score": 14,
-      "weighted_score": 14,
       "key": "ncl",
       "name": "Norwegian Cruise Line",
       "group": "Norwegian Cruise Line Holdings",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0,
-          "name": "Norwegian Spirit",
-          "brand": "ncl",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5te7jnobf2v",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5te7jnobf2v",
-              "author": "@otepotifacts.bsky.social",
-              "posted_at": "2026-12-29T19:10:25.534Z",
-              "excerpt": "We see you in Dunedin 🚢 Norwegian Spirit 📍 Arrive 30 Dec at 09:15, Beach Street, Port Otago 👥 2,930 pax Today's full events and schedules 🔗 https://cruise-news…",
-              "sentiment": "neutral",
-              "sentiment_reason": "Norwegian Spirit in Dunedin",
-              "rated_by": "model",
-              "brands": [
-                "ncl"
-              ],
-              "ships": [
-                "Norwegian Spirit"
-              ],
-              "destinations": [],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Cozumel",
-          "posts": 1,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5t3ahru5e2g",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ahru5e2g",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:29:53.985272Z",
-          "excerpt": "Norwegian Cruise Line adds $20 per guest, per day in most cabins. For an example family of four on a seven-day cruise, that's $560 in service charges before an…",
-          "sentiment": "negative",
-          "sentiment_reason": "NCL service charges add up",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Pricing, fees & value"
-          ]
-        },
-        {
-          "id": "bluesky:3n5t27wyhgk2b",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5t27wyhgk2b",
-          "author": "@veronicatucker.bsky.social",
-          "posted_at": "2026-12-29T16:11:42.989Z",
-          "excerpt": "What's on your horizon for 2027? Cruise Planners + NCL have announced Free Gratuities on balcony and above when you book with me by January 6. You’ll also enjo…",
-          "sentiment": "positive",
-          "sentiment_reason": "free gratuities offer",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Pricing, fees & value",
-            "Food & dining",
-            "Cabins & ship condition"
-          ]
-        },
-        {
-          "id": "bluesky:3n5te7jnobf2v",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5te7jnobf2v",
-          "author": "@otepotifacts.bsky.social",
-          "posted_at": "2026-12-29T19:10:25.534Z",
-          "excerpt": "We see you in Dunedin 🚢 Norwegian Spirit 📍 Arrive 30 Dec at 09:15, Beach Street, Port Otago 👥 2,930 pax Today's full events and schedules 🔗 https://cruise-news…",
-          "sentiment": "neutral",
-          "sentiment_reason": "Norwegian Spirit in Dunedin",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [
-            "Norwegian Spirit"
-          ],
-          "destinations": [],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      },
-      "net_score": 100,
-      "weighted_score": 100,
-      "key": "msc",
-      "name": "MSC Cruises",
-      "group": "Other",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "MSC Seaside",
-          "brand": "msc",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5ueflvsm22s",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/niel-flamm.bsky.social/post/3n5ueflvsm22s",
-              "author": "@niel-flamm.bsky.social",
-              "posted_at": "2026-12-30T04:46:29.861Z",
-              "excerpt": "NYC was trip one. In 16 days, Airica and I fly from CLT to Miami and board MSC Seaside! 🚢 Nassau, the private island, ship bacon, and three nights at sea. MSC…",
-              "sentiment": "positive",
-              "sentiment_reason": "excited for MSC Seaside trip",
-              "rated_by": "model",
-              "brands": [
-                "msc"
-              ],
-              "ships": [
-                "MSC Seaside"
-              ],
-              "destinations": [
-                "Bahamas"
-              ],
-              "topics": []
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Bahamas",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5ueflvsm22s",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/niel-flamm.bsky.social/post/3n5ueflvsm22s",
-          "author": "@niel-flamm.bsky.social",
-          "posted_at": "2026-12-30T04:46:29.861Z",
-          "excerpt": "NYC was trip one. In 16 days, Airica and I fly from CLT to Miami and board MSC Seaside! 🚢 Nassau, the private island, ship bacon, and three nights at sea. MSC…",
-          "sentiment": "positive",
-          "sentiment_reason": "excited for MSC Seaside trip",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC Seaside"
-          ],
-          "destinations": [
-            "Bahamas"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 4,
-      "positive": 0,
-      "neutral": 3,
-      "negative": 1,
-      "platforms": {
-        "bluesky": {
-          "posts": 4,
-          "positive": 0,
-          "neutral": 3,
-          "negative": 1,
-          "net_score": -25,
-          "weighted_score": -25
-        }
-      },
-      "net_score": -25,
-      "weighted_score": -25,
-      "key": "virgin",
-      "name": "Virgin Voyages",
-      "group": "Other",
       "ships": [],
       "destinations": [
         {
-          "name": "Caribbean",
-          "posts": 2,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 0,
-          "net_score": 0,
-          "weighted_score": 0
-        }
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5tx6xbwos2y",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5tx6xbwos2y",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-30T00:50:08.272Z",
-          "excerpt": "Virgin Voyages Is the Latest Cruise Line to Alert Guests to Scam Emails. www.cruisehive.com/virgin-voyag... #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "negative",
-          "sentiment_reason": "scam email alert",
-          "rated_by": "model",
-          "brands": [
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5t3ajw23426",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:29:56.221099Z",
-          "excerpt": "1/ Daily rates per guest, standard/non-suite cabins: Carnival: $17 Holland America: $18 Royal Caribbean: $18.50 Norwegian: $20 Virgin Voyages: $20 prepaid or $…",
-          "sentiment": "neutral",
-          "sentiment_reason": "gratuity comparison by line",
-          "rated_by": "model",
-          "brands": [
-            "hal",
-            "rci",
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 4,
-      "positive": 3,
-      "neutral": 1,
-      "negative": 0,
-      "platforms": {
-        "bluesky": {
-          "posts": 4,
-          "positive": 3,
-          "neutral": 1,
-          "negative": 0,
-          "net_score": 75,
-          "weighted_score": 75
-        }
-      },
-      "net_score": 75,
-      "weighted_score": 75,
-      "key": "disney",
-      "name": "Disney Cruise Line",
-      "group": "Other",
-      "ships": [
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Disney Dream",
-          "brand": "disney",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5th3nd7entt",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
-              "author": "@cruiseandthemepark.bsky.social",
-              "posted_at": "2026-12-29T20:02:00.352Z",
-              "excerpt": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summe…",
-              "sentiment": "positive",
-              "sentiment_reason": "Disney Wish class to Port Canaveral",
-              "rated_by": "model",
-              "brands": [
-                "disney"
-              ],
-              "ships": [
-                "Disney Wish",
-                "Disney Dream"
-              ],
-              "destinations": [
-                "Bahamas",
-                "Florida homeports"
-              ],
-              "topics": [
-                "New ships & launches"
-              ]
-            }
-          ]
-        },
-        {
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100,
-          "name": "Disney Wish",
-          "brand": "disney",
-          "standout": false,
-          "samples": [
-            {
-              "id": "bluesky:3n5th3nd7entt",
-              "platform": "bluesky",
-              "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
-              "author": "@cruiseandthemepark.bsky.social",
-              "posted_at": "2026-12-29T20:02:00.352Z",
-              "excerpt": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summe…",
-              "sentiment": "positive",
-              "sentiment_reason": "Disney Wish class to Port Canaveral",
-              "rated_by": "model",
-              "brands": [
-                "disney"
-              ],
-              "ships": [
-                "Disney Wish",
-                "Disney Dream"
-              ],
-              "destinations": [
-                "Bahamas",
-                "Florida homeports"
-              ],
-              "topics": [
-                "New ships & launches"
-              ]
-            }
-          ]
-        }
-      ],
-      "destinations": [
-        {
-          "name": "Bahamas",
-          "posts": 1,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "net_score": 100,
-          "weighted_score": 100
-        },
-        {
-          "name": "Florida homeports",
+          "name": "Northern Europe",
           "posts": 1,
           "positive": 1,
           "neutral": 0,
@@ -978,34 +487,17 @@
       ],
       "samples": [
         {
-          "id": "bluesky:3n5tznly2ic2l",
+          "id": "bluesky:3n5xiswiel226",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/poirierli.bsky.social/post/3n5tznly2ic2l",
-          "author": "@poirierli.bsky.social",
-          "posted_at": "2026-12-30T01:34:07.214Z",
-          "excerpt": "3 years ago I was on a Disney cruise ship out of Miami that made an abrupt turn to pick up a wooden raft with 3 young men holding on for their lives.",
+          "url": "https://bsky.app/profile/cmrosens.com/post/3n5xiswiel226",
+          "author": "@cmrosens.com",
+          "posted_at": "2026-12-31T10:43:31.348Z",
+          "excerpt": "Himself booked us a Norwegian cruise for my birthday as a last minute thing, and sorted all the excursions and stuff. He is now on deck taking amazing photos,…",
           "sentiment": "positive",
-          "sentiment_reason": "Disney ship rescued raft",
+          "sentiment_reason": "lovely surprise Norwegian birthday cruise",
           "rated_by": "model",
           "brands": [
-            "disney"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": []
-        },
-        {
-          "id": "bluesky:3n5udk7w6v22q",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/notmrtibbs.com/post/3n5udk7w6v22q",
-          "author": "@notmrtibbs.com",
-          "posted_at": "2026-12-30T04:31:11.323Z",
-          "excerpt": "Happy to announce that I have survived a week on a Disney cruise. Now just need to survive the flight to Nor Cal and the wild weather happening up there. Speci…",
-          "sentiment": "neutral",
-          "sentiment_reason": "survived a week on a Disney cruise",
-          "rated_by": "model",
-          "brands": [
-            "disney"
+            "ncl"
           ],
           "ships": [],
           "destinations": [],
@@ -1015,13 +507,334 @@
     },
     {
       "posts": 2,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 1,
+          "net_score": -50,
+          "weighted_score": -50
+        }
+      },
+      "net_score": -50,
+      "weighted_score": -50,
+      "key": "msc",
+      "name": "MSC Cruises",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 2,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 1,
+          "net_score": -50,
+          "weighted_score": -50,
+          "name": "MSC Seaside",
+          "brand": "msc",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5w27momnc22",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n5w27momnc22",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-30T20:49:31.410Z",
+              "excerpt": "MSC Seaside Drops New Year's Eve Port Amid Cuba Tensions. www.cruisehive.com/msc-seaside-... #cruise #cruises #cruisenews #travelnews #cuba",
+              "sentiment": "negative",
+              "sentiment_reason": "MSC Seaside drops port",
+              "rated_by": "model",
+              "brands": [
+                "msc"
+              ],
+              "ships": [
+                "MSC Seaside"
+              ],
+              "destinations": [],
+              "topics": []
+            },
+            {
+              "id": "bluesky:3n5xvx7p4r22l",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/cruisehive.com/post/3n5xvx7p4r22l",
+              "author": "@cruisehive.com",
+              "posted_at": "2026-12-31T14:38:33.868Z",
+              "excerpt": "MSC Seaside Cancels New Year's Eve Port Over Cuba Tensions, Virgin Voyages Scam Warning & Best App. youtu.be/1APiJFpJ5hI #cruise #cruises #cruisenews #travelne…",
+              "sentiment": "neutral",
+              "sentiment_reason": "news roundup",
+              "rated_by": "model",
+              "brands": [
+                "msc",
+                "virgin"
+              ],
+              "ships": [
+                "MSC Seaside"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5w27momnc22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5w27momnc22",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-30T20:49:31.410Z",
+          "excerpt": "MSC Seaside Drops New Year's Eve Port Amid Cuba Tensions. www.cruisehive.com/msc-seaside-... #cruise #cruises #cruisenews #travelnews #cuba",
+          "sentiment": "negative",
+          "sentiment_reason": "MSC Seaside drops port",
+          "rated_by": "model",
+          "brands": [
+            "msc"
+          ],
+          "ships": [
+            "MSC Seaside"
+          ],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5xvx7p4r22l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5xvx7p4r22l",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-31T14:38:33.868Z",
+          "excerpt": "MSC Seaside Cancels New Year's Eve Port Over Cuba Tensions, Virgin Voyages Scam Warning & Best App. youtu.be/1APiJFpJ5hI #cruise #cruises #cruisenews #travelne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "news roundup",
+          "rated_by": "model",
+          "brands": [
+            "msc",
+            "virgin"
+          ],
+          "ships": [
+            "MSC Seaside"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 4,
       "positive": 2,
+      "neutral": 2,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 4,
+          "positive": 2,
+          "neutral": 2,
+          "negative": 0,
+          "net_score": 50,
+          "weighted_score": 50
+        }
+      },
+      "net_score": 50,
+      "weighted_score": 50,
+      "key": "virgin",
+      "name": "Virgin Voyages",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Resilient Lady",
+          "brand": "virgin",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5wnf3dlns2w",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n5wnf3dlns2w",
+              "author": "@atlantatravelassoc.bsky.social",
+              "posted_at": "2026-12-31T02:32:35.639Z",
+              "excerpt": "🚢 Pampered, spoiled and celebrating 25 years of love aboard Resilient Lady! ❤️ But Virgin Voyages had one little hiccup. 👀 Ingrid tells all on the Cruise Thera…",
+              "sentiment": "neutral",
+              "sentiment_reason": "anniversary with a hiccup",
+              "rated_by": "model",
+              "brands": [
+                "virgin"
+              ],
+              "ships": [
+                "Resilient Lady"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Valiant Lady",
+          "brand": "virgin",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5wz7p5bos2c",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/yingyingtravels.bsky.social/post/3n5wz7p5bos2c",
+              "author": "@yingyingtravels.bsky.social",
+              "posted_at": "2026-12-31T06:04:19.982Z",
+              "excerpt": "Ahoy! Today marks the one year countdown to when we board the Valiant Lady for our Virgin Voyages Double NYE sailing! Join us December 30, 2027 to January 4, 2…",
+              "sentiment": "positive",
+              "sentiment_reason": "countdown to Virgin NYE sailing",
+              "rated_by": "model",
+              "brands": [
+                "virgin"
+              ],
+              "ships": [
+                "Valiant Lady"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5wxrydud22y",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/hbjaycut.blacksky.app/post/3n5wxrydud22y",
+          "author": "@hbjaycut.blacksky.app",
+          "posted_at": "2026-12-31T05:38:46.132Z",
+          "excerpt": "Dc/Va booked. Bama if I can get my job to cover it. Contemplating one of them virgin voyages in the fall but need a lil more chingaling. Plus my usual toodle-o…",
+          "sentiment": "positive",
+          "sentiment_reason": "considering Virgin Voyages",
+          "rated_by": "model",
+          "brands": [
+            "virgin"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5xvx7p4r22l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5xvx7p4r22l",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-31T14:38:33.868Z",
+          "excerpt": "MSC Seaside Cancels New Year's Eve Port Over Cuba Tensions, Virgin Voyages Scam Warning & Best App. youtu.be/1APiJFpJ5hI #cruise #cruises #cruisenews #travelne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "news roundup",
+          "rated_by": "model",
+          "brands": [
+            "msc",
+            "virgin"
+          ],
+          "ships": [
+            "MSC Seaside"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 3,
+      "positive": 3,
       "neutral": 0,
       "negative": 0,
       "platforms": {
         "bluesky": {
+          "posts": 3,
+          "positive": 3,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
           "posts": 2,
           "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Destiny",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5xrnn32ps2w",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnn32ps2w",
+              "author": "@foxaddict94.bsky.social",
+              "posted_at": "2026-12-31T13:21:34.333Z",
+              "excerpt": "The highlight of the Disney Destiny is the Haunted Mansion themed bar. Imagine everything from the Haunted Mansion ride, condensed into a small bar of a cruise…",
+              "sentiment": "positive",
+              "sentiment_reason": "loves Destiny's Haunted Mansion bar",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Destiny"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5xrnn32ps2w",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnn32ps2w",
+          "author": "@foxaddict94.bsky.social",
+          "posted_at": "2026-12-31T13:21:34.333Z",
+          "excerpt": "The highlight of the Disney Destiny is the Haunted Mansion themed bar. Imagine everything from the Haunted Mansion ride, condensed into a small bar of a cruise…",
+          "sentiment": "positive",
+          "sentiment_reason": "loves Destiny's Haunted Mansion bar",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Destiny"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
           "neutral": 0,
           "negative": 0,
           "net_score": 100,
@@ -1037,26 +850,21 @@
       "destinations": [],
       "samples": [
         {
-          "id": "bluesky:3n5v2piutms27",
+          "id": "bluesky:3n5waek6ca223",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5v2piutms27",
-          "author": "@merlintrader.bsky.social",
-          "posted_at": "2026-12-30T11:25:44.547Z",
-          "excerpt": "$NCLH $CCL $VIK $RCL — Cruise lines: 4 new ships due in 2027. All four have floated out and are fitting out. Next: Aura maiden voyage May 21, 2027. Newsletter:…",
+          "url": "https://bsky.app/profile/sunkissedpeaks.bsky.social/post/3n5waek6ca223",
+          "author": "@sunkissedpeaks.bsky.social",
+          "posted_at": "2026-12-30T22:39:38.998Z",
+          "excerpt": "We just booked a Viking river cruise for our 40th anniversary!",
           "sentiment": "positive",
-          "sentiment_reason": "four new ships due in 2027",
+          "sentiment_reason": "booked Viking river cruise",
           "rated_by": "model",
           "brands": [
-            "carnival_corp",
-            "rci",
-            "ncl",
             "viking"
           ],
           "ships": [],
           "destinations": [],
-          "topics": [
-            "New ships & launches"
-          ]
+          "topics": []
         }
       ]
     }
@@ -1073,48 +881,27 @@
     "ships": [],
     "destinations": [
       {
-        "posts": 7,
-        "positive": 2,
-        "neutral": 5,
+        "posts": 4,
+        "positive": 4,
+        "neutral": 0,
         "negative": 0,
-        "net_score": 29,
-        "weighted_score": 29,
+        "net_score": 100,
+        "weighted_score": 100,
         "name": "Caribbean",
         "standout": true,
         "samples": [
           {
-            "id": "bluesky:3n5tkdjg34s2j",
+            "id": "bluesky:3n5vwxifzi22h",
             "platform": "bluesky",
-            "url": "https://bsky.app/profile/cruisehive.com/post/3n5tkdjg34s2j",
-            "author": "@cruisehive.com",
-            "posted_at": "2026-12-29T21:00:02.855Z",
-            "excerpt": "Royal Caribbean Beats Carnival Again for Best Cruise App. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+            "url": "https://bsky.app/profile/karenho.bsky.social/post/3n5vwxifzi22h",
+            "author": "@karenho.bsky.social",
+            "posted_at": "2026-12-30T19:51:17.272Z",
+            "excerpt": "A majority of the Royal Caribbean ships have a Flowrider machine onboard, and some like the Allure have two. My family likes Royal Caribbean because there is a…",
             "sentiment": "positive",
-            "sentiment_reason": "Royal Caribbean app wins again",
+            "sentiment_reason": "family likes Royal Caribbean",
             "rated_by": "model",
             "brands": [
               "rci"
-            ],
-            "ships": [],
-            "destinations": [
-              "Caribbean"
-            ],
-            "topics": []
-          },
-          {
-            "id": "bluesky:3n5t3ajw23426",
-            "platform": "bluesky",
-            "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
-            "author": "@thesilentmarkup.bsky.social",
-            "posted_at": "2026-12-29T16:29:56.221099Z",
-            "excerpt": "1/ Daily rates per guest, standard/non-suite cabins: Carnival: $17 Holland America: $18 Royal Caribbean: $18.50 Norwegian: $20 Virgin Voyages: $20 prepaid or $…",
-            "sentiment": "neutral",
-            "sentiment_reason": "gratuity comparison by line",
-            "rated_by": "model",
-            "brands": [
-              "hal",
-              "rci",
-              "virgin"
             ],
             "ships": [],
             "destinations": [
@@ -1128,173 +915,108 @@
   },
   "ships": [
     {
-      "posts": 1,
-      "positive": 0,
+      "posts": 2,
+      "positive": 1,
       "neutral": 1,
       "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Carnival Celebration",
-      "brand": "carnival",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5uraoxxn63v",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-          "author": "@heyday.news",
-          "posted_at": "2026-12-30T08:36:23.859038+00:00",
-          "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-          "sentiment": "neutral",
-          "sentiment_reason": "ships changed course near Cuba",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "celebrity"
-          ],
-          "ships": [
-            "Carnival Celebration",
-            "Celebrity Beyond"
-          ],
-          "destinations": [],
-          "topics": [
-            "Service & crew"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Celebrity Beyond",
+      "net_score": 50,
+      "weighted_score": 50,
+      "name": "Celebrity Silhouette",
       "brand": "celebrity",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5uraoxxn63v",
+          "id": "bluesky:3n5vj5cbcis2u",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-          "author": "@heyday.news",
-          "posted_at": "2026-12-30T08:36:23.859038+00:00",
-          "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-          "sentiment": "neutral",
-          "sentiment_reason": "ships changed course near Cuba",
+          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5vj5cbcis2u",
+          "author": "@jnshaumeyer.bsky.social",
+          "posted_at": "2026-12-30T15:43:59.765Z",
+          "excerpt": "Here's a 3- deck cutaway view of the atrium onboard the Celebrity Silhouette. I'm beginning to think cruise ships are designed to keep us entertained with simp…",
+          "sentiment": "positive",
+          "sentiment_reason": "atrium designed to entertain",
           "rated_by": "model",
           "brands": [
-            "carnival",
             "celebrity"
           ],
           "ships": [
-            "Carnival Celebration",
-            "Celebrity Beyond"
+            "Celebrity Silhouette"
           ],
           "destinations": [],
-          "topics": [
-            "Service & crew"
-          ]
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5wiakkots22",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5wiakkots22",
+          "author": "@jnshaumeyer.bsky.social",
+          "posted_at": "2026-12-31T01:00:35.121Z",
+          "excerpt": "On the Celebrity Silhouette (cruise ship), one of the lounges had an odd 70s/James-Bond vibe with this little basket-weave structure, which seemed like the *pe…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Celebrity Silhouette lounge",
+          "rated_by": "model",
+          "brands": [
+            "celebrity"
+          ],
+          "ships": [
+            "Celebrity Silhouette"
+          ],
+          "destinations": [],
+          "topics": []
         }
       ]
     },
     {
-      "posts": 1,
-      "positive": 1,
+      "posts": 2,
+      "positive": 2,
       "neutral": 0,
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Disney Dream",
+      "name": "Disney Destiny",
       "brand": "disney",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5th3nd7entt",
+          "id": "bluesky:3n5xrnn32ps2w",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-29T20:02:00.352Z",
-          "excerpt": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summe…",
+          "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnn32ps2w",
+          "author": "@foxaddict94.bsky.social",
+          "posted_at": "2026-12-31T13:21:34.333Z",
+          "excerpt": "The highlight of the Disney Destiny is the Haunted Mansion themed bar. Imagine everything from the Haunted Mansion ride, condensed into a small bar of a cruise…",
           "sentiment": "positive",
-          "sentiment_reason": "Disney Wish class to Port Canaveral",
+          "sentiment_reason": "loves Destiny's Haunted Mansion bar",
           "rated_by": "model",
           "brands": [
             "disney"
           ],
           "ships": [
-            "Disney Wish",
-            "Disney Dream"
+            "Disney Destiny"
           ],
-          "destinations": [
-            "Bahamas",
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
+          "destinations": [],
+          "topics": []
         }
       ]
     },
     {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Disney Wish",
-      "brand": "disney",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5th3nd7entt",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-29T20:02:00.352Z",
-          "excerpt": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summe…",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney Wish class to Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [
-            "Disney Wish",
-            "Disney Dream"
-          ],
-          "destinations": [
-            "Bahamas",
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
+      "posts": 2,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1,
+      "net_score": -50,
+      "weighted_score": -50,
       "name": "MSC Seaside",
       "brand": "msc",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5ueflvsm22s",
+          "id": "bluesky:3n5w27momnc22",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/niel-flamm.bsky.social/post/3n5ueflvsm22s",
-          "author": "@niel-flamm.bsky.social",
-          "posted_at": "2026-12-30T04:46:29.861Z",
-          "excerpt": "NYC was trip one. In 16 days, Airica and I fly from CLT to Miami and board MSC Seaside! 🚢 Nassau, the private island, ship bacon, and three nights at sea. MSC…",
-          "sentiment": "positive",
-          "sentiment_reason": "excited for MSC Seaside trip",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5w27momnc22",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-30T20:49:31.410Z",
+          "excerpt": "MSC Seaside Drops New Year's Eve Port Amid Cuba Tensions. www.cruisehive.com/msc-seaside-... #cruise #cruises #cruisenews #travelnews #cuba",
+          "sentiment": "negative",
+          "sentiment_reason": "MSC Seaside drops port",
           "rated_by": "model",
           "brands": [
             "msc"
@@ -1302,9 +1024,27 @@
           "ships": [
             "MSC Seaside"
           ],
-          "destinations": [
-            "Bahamas"
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5xvx7p4r22l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5xvx7p4r22l",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-31T14:38:33.868Z",
+          "excerpt": "MSC Seaside Cancels New Year's Eve Port Over Cuba Tensions, Virgin Voyages Scam Warning & Best App. youtu.be/1APiJFpJ5hI #cruise #cruises #cruisenews #travelne…",
+          "sentiment": "neutral",
+          "sentiment_reason": "news roundup",
+          "rated_by": "model",
+          "brands": [
+            "msc",
+            "virgin"
           ],
+          "ships": [
+            "MSC Seaside"
+          ],
+          "destinations": [],
           "topics": []
         }
       ]
@@ -1316,25 +1056,25 @@
       "negative": 0,
       "net_score": 0,
       "weighted_score": 0,
-      "name": "Norwegian Spirit",
-      "brand": "ncl",
+      "name": "Diamond Princess",
+      "brand": "princess",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5te7jnobf2v",
+          "id": "bluesky:3n5xg4gqtie2p",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5te7jnobf2v",
-          "author": "@otepotifacts.bsky.social",
-          "posted_at": "2026-12-29T19:10:25.534Z",
-          "excerpt": "We see you in Dunedin 🚢 Norwegian Spirit 📍 Arrive 30 Dec at 09:15, Beach Street, Port Otago 👥 2,930 pax Today's full events and schedules 🔗 https://cruise-news…",
+          "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5xg4gqtie2p",
+          "author": "@cambodiaexpats.bsky.social",
+          "posted_at": "2026-12-31T09:55:08.896Z",
+          "excerpt": "The cruise ship Diamond Princess brought 2,858 tourists to Sihanoukville on December 30, including 1,161 Australians. cambodiaexpatsonline.com/newsworthy/d...",
           "sentiment": "neutral",
-          "sentiment_reason": "Norwegian Spirit in Dunedin",
+          "sentiment_reason": "Diamond Princess in Sihanoukville",
           "rated_by": "model",
           "brands": [
-            "ncl"
+            "princess"
           ],
           "ships": [
-            "Norwegian Spirit"
+            "Diamond Princess"
           ],
           "destinations": [],
           "topics": []
@@ -1348,29 +1088,159 @@
       "negative": 0,
       "net_score": 100,
       "weighted_score": 100,
-      "name": "Sky Princess",
+      "name": "Legend of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5vsvbwjyc2l",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5vsvbwjyc2l",
+          "author": "@cruisehive.com",
+          "posted_at": "2026-12-30T18:38:28.397Z",
+          "excerpt": "Legend of the Seas Gives Royal Caribbean Third Straight Best New Cruise Ship Win. www.cruisehive.com/legend-of-th... #cruise #cruises #cruisenews #travelnews #…",
+          "sentiment": "positive",
+          "sentiment_reason": "best new cruise ship award",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Legend of the Seas"
+          ],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Resilient Lady",
+      "brand": "virgin",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5wnf3dlns2w",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n5wnf3dlns2w",
+          "author": "@atlantatravelassoc.bsky.social",
+          "posted_at": "2026-12-31T02:32:35.639Z",
+          "excerpt": "🚢 Pampered, spoiled and celebrating 25 years of love aboard Resilient Lady! ❤️ But Virgin Voyages had one little hiccup. 👀 Ingrid tells all on the Cruise Thera…",
+          "sentiment": "neutral",
+          "sentiment_reason": "anniversary with a hiccup",
+          "rated_by": "model",
+          "brands": [
+            "virgin"
+          ],
+          "ships": [
+            "Resilient Lady"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Royal Princess",
       "brand": "princess",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5todz6x3k2g",
+          "id": "bluesky:3n5vumrsr752e",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/jendietrich45.bsky.social/post/3n5todz6x3k2g",
-          "author": "@jendietrich45.bsky.social",
-          "posted_at": "2026-12-29T22:11:54.367Z",
-          "excerpt": "Watching Sky Princess Joins the Parade in Port Canaveral",
-          "sentiment": "positive",
-          "sentiment_reason": "Sky Princess in Port Canaveral parade",
+          "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5vumrsr752e",
+          "author": "@otepotifacts.bsky.social",
+          "posted_at": "2026-12-30T19:09:29.560Z",
+          "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 31 Dec at 12:15, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Royal Princess in Dunedin",
           "rated_by": "model",
           "brands": [
             "princess"
           ],
           "ships": [
-            "Sky Princess"
+            "Royal Princess"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Star of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5vvbzz2fk2s",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/bluejewfl.bsky.social/post/3n5vvbzz2fk2s",
+          "author": "@bluejewfl.bsky.social",
+          "posted_at": "2026-12-30T19:21:23.783Z",
+          "excerpt": "Royal Caribbean Star of the Seas has a resident golden retriever and now I know if I ever wanted to go on a cruise which boat I’ll be on",
+          "sentiment": "positive",
+          "sentiment_reason": "resident golden retriever",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Star of the Seas"
           ],
           "destinations": [
-            "Florida homeports"
+            "Caribbean"
           ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Valiant Lady",
+      "brand": "virgin",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5wz7p5bos2c",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/yingyingtravels.bsky.social/post/3n5wz7p5bos2c",
+          "author": "@yingyingtravels.bsky.social",
+          "posted_at": "2026-12-31T06:04:19.982Z",
+          "excerpt": "Ahoy! Today marks the one year countdown to when we board the Valiant Lady for our Virgin Voyages Double NYE sailing! Join us December 30, 2027 to January 4, 2…",
+          "sentiment": "positive",
+          "sentiment_reason": "countdown to Virgin NYE sailing",
+          "rated_by": "model",
+          "brands": [
+            "virgin"
+          ],
+          "ships": [
+            "Valiant Lady"
+          ],
+          "destinations": [],
           "topics": []
         }
       ]
@@ -1378,24 +1248,24 @@
   ],
   "destinations": [
     {
-      "posts": 7,
-      "positive": 2,
-      "neutral": 5,
+      "posts": 4,
+      "positive": 4,
+      "neutral": 0,
       "negative": 0,
-      "net_score": 29,
-      "weighted_score": 29,
+      "net_score": 100,
+      "weighted_score": 100,
       "name": "Caribbean",
       "standout": true,
       "samples": [
         {
-          "id": "bluesky:3n5tkdjg34s2j",
+          "id": "bluesky:3n5vwxifzi22h",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5tkdjg34s2j",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-29T21:00:02.855Z",
-          "excerpt": "Royal Caribbean Beats Carnival Again for Best Cruise App. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+          "url": "https://bsky.app/profile/karenho.bsky.social/post/3n5vwxifzi22h",
+          "author": "@karenho.bsky.social",
+          "posted_at": "2026-12-30T19:51:17.272Z",
+          "excerpt": "A majority of the Royal Caribbean ships have a Flowrider machine onboard, and some like the Allure have two. My family likes Royal Caribbean because there is a…",
           "sentiment": "positive",
-          "sentiment_reason": "Royal Caribbean app wins again",
+          "sentiment_reason": "family likes Royal Caribbean",
           "rated_by": "model",
           "brands": [
             "rci"
@@ -1405,126 +1275,35 @@
             "Caribbean"
           ],
           "topics": []
-        },
-        {
-          "id": "bluesky:3n5t3ajw23426",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:29:56.221099Z",
-          "excerpt": "1/ Daily rates per guest, standard/non-suite cabins: Carnival: $17 Holland America: $18 Royal Caribbean: $18.50 Norwegian: $20 Virgin Voyages: $20 prepaid or $…",
-          "sentiment": "neutral",
-          "sentiment_reason": "gratuity comparison by line",
-          "rated_by": "model",
-          "brands": [
-            "hal",
-            "rci",
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Bahamas",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5ueflvsm22s",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/niel-flamm.bsky.social/post/3n5ueflvsm22s",
-          "author": "@niel-flamm.bsky.social",
-          "posted_at": "2026-12-30T04:46:29.861Z",
-          "excerpt": "NYC was trip one. In 16 days, Airica and I fly from CLT to Miami and board MSC Seaside! 🚢 Nassau, the private island, ship bacon, and three nights at sea. MSC…",
-          "sentiment": "positive",
-          "sentiment_reason": "excited for MSC Seaside trip",
-          "rated_by": "model",
-          "brands": [
-            "msc"
-          ],
-          "ships": [
-            "MSC Seaside"
-          ],
-          "destinations": [
-            "Bahamas"
-          ],
-          "topics": []
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "name": "Florida homeports",
-      "standout": false,
-      "samples": [
-        {
-          "id": "bluesky:3n5th3nd7entt",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
-          "author": "@cruiseandthemepark.bsky.social",
-          "posted_at": "2026-12-29T20:02:00.352Z",
-          "excerpt": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summe…",
-          "sentiment": "positive",
-          "sentiment_reason": "Disney Wish class to Port Canaveral",
-          "rated_by": "model",
-          "brands": [
-            "disney"
-          ],
-          "ships": [
-            "Disney Wish",
-            "Disney Dream"
-          ],
-          "destinations": [
-            "Bahamas",
-            "Florida homeports"
-          ],
-          "topics": [
-            "New ships & launches"
-          ]
         }
       ]
     },
     {
       "posts": 1,
-      "positive": 0,
-      "neutral": 1,
+      "positive": 1,
+      "neutral": 0,
       "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "name": "Cozumel",
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Northern Europe",
       "standout": false,
       "samples": [
         {
-          "id": "bluesky:3n5vfmra6k22o",
+          "id": "bluesky:3n5w7le6zw22w",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/cruisehive.com/post/3n5vfmra6k22o",
-          "author": "@cruisehive.com",
-          "posted_at": "2026-12-30T14:41:03.808Z",
-          "excerpt": "Woman Jumps Off Cozumel Pier for Her Hat, $2 Million NCL Glitch & Best Private Island Winner. youtu.be/b-1e7yLEvZM #cruise #cruises #cruisenews #travelnews",
-          "sentiment": "neutral",
-          "sentiment_reason": "news roundup",
+          "url": "https://bsky.app/profile/gsandilands.bsky.social/post/3n5w7le6zw22w",
+          "author": "@gsandilands.bsky.social",
+          "posted_at": "2026-12-30T22:25:33.871Z",
+          "excerpt": "Brought back memories of a Norwegian cruise back in August. The silence in the fjords was amazing",
+          "sentiment": "positive",
+          "sentiment_reason": "amazing fjords cruise memories",
           "rated_by": "model",
           "brands": [
             "ncl"
           ],
           "ships": [],
           "destinations": [
-            "Cozumel"
+            "Northern Europe"
           ],
           "topics": []
         }
@@ -1533,266 +1312,36 @@
   ],
   "topics": [
     {
-      "posts": 5,
-      "positive": 1,
-      "neutral": 3,
-      "negative": 1,
-      "net_score": 0,
-      "weighted_score": 0,
-      "label": "Pricing, fees & value",
-      "highlight": false,
-      "boost": 1.2,
-      "rank": 6.0,
-      "brands": [
-        "ncl",
-        "rci",
-        "virgin"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5t3ahru5e2g",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ahru5e2g",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:29:53.985272Z",
-          "excerpt": "Norwegian Cruise Line adds $20 per guest, per day in most cabins. For an example family of four on a seven-day cruise, that's $560 in service charges before an…",
-          "sentiment": "negative",
-          "sentiment_reason": "NCL service charges add up",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Pricing, fees & value"
-          ]
-        },
-        {
-          "id": "bluesky:3n5t27wyhgk2b",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5t27wyhgk2b",
-          "author": "@veronicatucker.bsky.social",
-          "posted_at": "2026-12-29T16:11:42.989Z",
-          "excerpt": "What's on your horizon for 2027? Cruise Planners + NCL have announced Free Gratuities on balcony and above when you book with me by January 6. You’ll also enjo…",
-          "sentiment": "positive",
-          "sentiment_reason": "free gratuities offer",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Pricing, fees & value",
-            "Food & dining",
-            "Cabins & ship condition"
-          ]
-        },
-        {
-          "id": "bluesky:3n5t3aqgmvi2d",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3aqgmvi2d",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:30:03.076147Z",
-          "excerpt": "6/ Royal Caribbean says gratuities are optional. To adjust or remove them, visit Guest Relations before the morning of disembarkation. No changes after the sai…",
-          "sentiment": "neutral",
-          "sentiment_reason": "gratuities optional",
-          "rated_by": "model",
-          "brands": [
-            "rci"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": [
-            "Pricing, fees & value"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "net_score": 50,
-      "weighted_score": 50,
-      "label": "Food & dining",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 2.0,
-      "brands": [
-        "ncl",
-        "rci",
-        "virgin"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5t27wyhgk2b",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5t27wyhgk2b",
-          "author": "@veronicatucker.bsky.social",
-          "posted_at": "2026-12-29T16:11:42.989Z",
-          "excerpt": "What's on your horizon for 2027? Cruise Planners + NCL have announced Free Gratuities on balcony and above when you book with me by January 6. You’ll also enjo…",
-          "sentiment": "positive",
-          "sentiment_reason": "free gratuities offer",
-          "rated_by": "model",
-          "brands": [
-            "ncl"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "Pricing, fees & value",
-            "Food & dining",
-            "Cabins & ship condition"
-          ]
-        },
-        {
-          "id": "bluesky:3n5t3ap3qpq2u",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ap3qpq2u",
-          "author": "@thesilentmarkup.bsky.social",
-          "posted_at": "2026-12-29T16:30:01.692990Z",
-          "excerpt": "5/ Compare totals, not just daily rates. Illustrative example: a family of four, seven days on Royal Caribbean. Daily gratuities: $518 18% on $200 of drinks: $…",
-          "sentiment": "neutral",
-          "sentiment_reason": "compare total costs",
-          "rated_by": "model",
-          "brands": [
-            "rci",
-            "virgin"
-          ],
-          "ships": [],
-          "destinations": [
-            "Caribbean"
-          ],
-          "topics": [
-            "Pricing, fees & value",
-            "Food & dining"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 2,
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
-      "label": "New ships & launches",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 2.0,
-      "brands": [
-        "carnival_corp",
-        "disney",
-        "ncl",
-        "rci",
-        "viking"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5v2piutms27",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5v2piutms27",
-          "author": "@merlintrader.bsky.social",
-          "posted_at": "2026-12-30T11:25:44.547Z",
-          "excerpt": "$NCLH $CCL $VIK $RCL — Cruise lines: 4 new ships due in 2027. All four have floated out and are fitting out. Next: Aura maiden voyage May 21, 2027. Newsletter:…",
-          "sentiment": "positive",
-          "sentiment_reason": "four new ships due in 2027",
-          "rated_by": "model",
-          "brands": [
-            "carnival_corp",
-            "rci",
-            "ncl",
-            "viking"
-          ],
-          "ships": [],
-          "destinations": [],
-          "topics": [
-            "New ships & launches"
-          ]
-        }
-      ]
-    },
-    {
       "posts": 2,
       "positive": 0,
-      "neutral": 2,
-      "negative": 0,
-      "net_score": 0,
-      "weighted_score": 0,
-      "label": "Service & crew",
-      "highlight": false,
-      "boost": 1.0,
-      "rank": 2.0,
-      "brands": [
-        "carnival",
-        "celebrity",
-        "rci"
-      ],
-      "samples": [
-        {
-          "id": "bluesky:3n5uraoxxn63v",
-          "platform": "bluesky",
-          "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-          "author": "@heyday.news",
-          "posted_at": "2026-12-30T08:36:23.859038+00:00",
-          "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-          "sentiment": "neutral",
-          "sentiment_reason": "ships changed course near Cuba",
-          "rated_by": "model",
-          "brands": [
-            "carnival",
-            "celebrity"
-          ],
-          "ships": [
-            "Carnival Celebration",
-            "Celebrity Beyond"
-          ],
-          "destinations": [],
-          "topics": [
-            "Service & crew"
-          ]
-        }
-      ]
-    },
-    {
-      "posts": 1,
-      "positive": 1,
       "neutral": 0,
-      "negative": 0,
-      "net_score": 100,
-      "weighted_score": 100,
+      "negative": 2,
+      "net_score": -100,
+      "weighted_score": -100,
       "label": "Cabins & ship condition",
       "highlight": false,
       "boost": 1.0,
-      "rank": 1.0,
+      "rank": 2.0,
       "brands": [
-        "ncl"
+        "princess"
       ],
       "samples": [
         {
-          "id": "bluesky:3n5t27wyhgk2b",
+          "id": "bluesky:3n5wk34k3h223",
           "platform": "bluesky",
-          "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5t27wyhgk2b",
-          "author": "@veronicatucker.bsky.social",
-          "posted_at": "2026-12-29T16:11:42.989Z",
-          "excerpt": "What's on your horizon for 2027? Cruise Planners + NCL have announced Free Gratuities on balcony and above when you book with me by January 6. You’ll also enjo…",
-          "sentiment": "positive",
-          "sentiment_reason": "free gratuities offer",
+          "url": "https://bsky.app/profile/scyscan.com/post/3n5wk34k3h223",
+          "author": "@scyscan.com",
+          "posted_at": "2026-12-31T01:33:20.000Z",
+          "excerpt": "Princess Cruises guests are getting fake payment emails that quote their real cabin number and cruise price. The messages came from a company domain and passed…",
+          "sentiment": "negative",
+          "sentiment_reason": "fake payment emails quote real cabin and price",
           "rated_by": "model",
           "brands": [
-            "ncl"
+            "princess"
           ],
           "ships": [],
           "destinations": [],
           "topics": [
-            "Pricing, fees & value",
-            "Food & dining",
             "Cabins & ship condition"
           ]
         }
@@ -1801,395 +1350,251 @@
   ],
   "posts": [
     {
-      "id": "bluesky:3n5t27wyhgk2b",
+      "id": "bluesky:3n5vj5cbcis2u",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/veronicatucker.bsky.social/post/3n5t27wyhgk2b",
-      "author": "@veronicatucker.bsky.social",
-      "posted_at": "2026-12-29T16:11:42.989Z",
-      "excerpt": "What's on your horizon for 2027? Cruise Planners + NCL have announced Free Gratuities on balcony and above when you book with me by January 6. You’ll also enjo…",
+      "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5vj5cbcis2u",
+      "author": "@jnshaumeyer.bsky.social",
+      "posted_at": "2026-12-30T15:43:59.765Z",
+      "excerpt": "Here's a 3- deck cutaway view of the atrium onboard the Celebrity Silhouette. I'm beginning to think cruise ships are designed to keep us entertained with simp…",
       "sentiment": "positive",
-      "sentiment_reason": "free gratuities offer",
+      "sentiment_reason": "atrium designed to entertain",
       "rated_by": "model",
       "brands": [
-        "ncl"
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Silhouette"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:5wbxq33dmkeos",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/infosec.skyfleet.blue/post/5wbxq33dmkeos",
+      "author": "@infosec.skyfleet.blue",
+      "posted_at": "2026-12-30T17:03:12.419Z",
+      "excerpt": "Princess Cruises phishing emails use real customer booking data",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses real data",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vo2qo6pi2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cybernewsph.com/post/3n5vo2qo6pi2p",
+      "author": "@cybernewsph.com",
+      "posted_at": "2026-12-30T17:12:02.869483+00:00",
+      "excerpt": "“Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into…",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing campaign",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vq2fwxo22o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5vq2fwxo22o",
+      "author": "@queensicez.bsky.social",
+      "posted_at": "2026-12-30T17:47:39.153Z",
+      "excerpt": "Read \"Princess Cruises Issues Warning After Emails Threaten To Cancel Guests’ Bookings From December 29\" on SmartNews: l.smartnews.com/p-9aqFRZOE/L...",
+      "sentiment": "negative",
+      "sentiment_reason": "warning after emails threaten to cancel bookings",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vqwts3wd2x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/xcelcor.bsky.social/post/3n5vqwts3wd2x",
+      "author": "@xcelcor.bsky.social",
+      "posted_at": "2026-12-30T18:03:32.858Z",
+      "excerpt": "Got a Princess Cruises email saying your payment failed and your booking will be released? Don't click Update Payment Method. Princess says it never sends paym…",
+      "sentiment": "negative",
+      "sentiment_reason": "don't click update payment",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vsvbwjyc2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5vsvbwjyc2l",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-30T18:38:28.397Z",
+      "excerpt": "Legend of the Seas Gives Royal Caribbean Third Straight Best New Cruise Ship Win. www.cruisehive.com/legend-of-th... #cruise #cruises #cruisenews #travelnews #…",
+      "sentiment": "positive",
+      "sentiment_reason": "best new cruise ship award",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Legend of the Seas"
+      ],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vt7urqnl2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/kbytech.bsky.social/post/3n5vt7urqnl2n",
+      "author": "@kbytech.bsky.social",
+      "posted_at": "2026-12-30T18:44:20.000Z",
+      "excerpt": "A Princess Cruises email that quotes your ship, cabin and sailing date can still be fake. Princess says ignore the payment demand and check your account direct…",
+      "sentiment": "negative",
+      "sentiment_reason": "warning about fake emails",
+      "rated_by": "model",
+      "brands": [
+        "princess"
       ],
       "ships": [],
       "destinations": [],
       "topics": [
-        "Pricing, fees & value",
-        "Food & dining",
         "Cabins & ship condition"
       ]
     },
     {
-      "id": "bluesky:3n5t3ahru5e2g",
+      "id": "bluesky:3n5vumrsr752e",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ahru5e2g",
-      "author": "@thesilentmarkup.bsky.social",
-      "posted_at": "2026-12-29T16:29:53.985272Z",
-      "excerpt": "Norwegian Cruise Line adds $20 per guest, per day in most cabins. For an example family of four on a seven-day cruise, that's $560 in service charges before an…",
-      "sentiment": "negative",
-      "sentiment_reason": "NCL service charges add up",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": [
-        "Pricing, fees & value"
-      ]
-    },
-    {
-      "id": "bluesky:3n5t3ajw23426",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ajw23426",
-      "author": "@thesilentmarkup.bsky.social",
-      "posted_at": "2026-12-29T16:29:56.221099Z",
-      "excerpt": "1/ Daily rates per guest, standard/non-suite cabins: Carnival: $17 Holland America: $18 Royal Caribbean: $18.50 Norwegian: $20 Virgin Voyages: $20 prepaid or $…",
-      "sentiment": "neutral",
-      "sentiment_reason": "gratuity comparison by line",
-      "rated_by": "model",
-      "brands": [
-        "hal",
-        "rci",
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5t3amkfy72a",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3amkfy72a",
-      "author": "@thesilentmarkup.bsky.social",
-      "posted_at": "2026-12-29T16:29:59.011300Z",
-      "excerpt": "3/ Where does it go? Carnival says daily gratuities are paid in addition to crew members' guaranteed compensation. Royal Caribbean says they're pooled and appl…",
-      "sentiment": "neutral",
-      "sentiment_reason": "where gratuities go",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": [
-        "Pricing, fees & value",
-        "Service & crew"
-      ]
-    },
-    {
-      "id": "bluesky:3n5t3ap3qpq2u",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3ap3qpq2u",
-      "author": "@thesilentmarkup.bsky.social",
-      "posted_at": "2026-12-29T16:30:01.692990Z",
-      "excerpt": "5/ Compare totals, not just daily rates. Illustrative example: a family of four, seven days on Royal Caribbean. Daily gratuities: $518 18% on $200 of drinks: $…",
-      "sentiment": "neutral",
-      "sentiment_reason": "compare total costs",
-      "rated_by": "model",
-      "brands": [
-        "rci",
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": [
-        "Pricing, fees & value",
-        "Food & dining"
-      ]
-    },
-    {
-      "id": "bluesky:3n5t3aqgmvi2d",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3aqgmvi2d",
-      "author": "@thesilentmarkup.bsky.social",
-      "posted_at": "2026-12-29T16:30:03.076147Z",
-      "excerpt": "6/ Royal Caribbean says gratuities are optional. To adjust or remove them, visit Guest Relations before the morning of disembarkation. No changes after the sai…",
-      "sentiment": "neutral",
-      "sentiment_reason": "gratuities optional",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": [
-        "Pricing, fees & value"
-      ]
-    },
-    {
-      "id": "bluesky:3n5t3arqmdm2g",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/thesilentmarkup.bsky.social/post/3n5t3arqmdm2g",
-      "author": "@thesilentmarkup.bsky.social",
-      "posted_at": "2026-12-29T16:30:04.483773Z",
-      "excerpt": "7/ Prepaying has a tradeoff on Virgin Voyages: $20 a night prepaid, but locked in and non-refundable. Onboard it's $22, and you can modify or remove it. Exampl…",
-      "sentiment": "neutral",
-      "sentiment_reason": "Virgin prepaid gratuity tradeoff",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5tbqflg4s2g",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/mamajones71.bsky.social/post/3n5tbqflg4s2g",
-      "author": "@mamajones71.bsky.social",
-      "posted_at": "2026-12-29T18:26:11.359Z",
-      "excerpt": "@cunardline.bsky.social Let's get Cunard started here on Bsky! I am sailing Jan. 2nd on the QM2 - anyone else?",
-      "sentiment": "positive",
-      "sentiment_reason": "excited for QM2 sailing",
-      "rated_by": "model",
-      "brands": [
-        "cunard"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5te7jnobf2v",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5te7jnobf2v",
+      "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5vumrsr752e",
       "author": "@otepotifacts.bsky.social",
-      "posted_at": "2026-12-29T19:10:25.534Z",
-      "excerpt": "We see you in Dunedin 🚢 Norwegian Spirit 📍 Arrive 30 Dec at 09:15, Beach Street, Port Otago 👥 2,930 pax Today's full events and schedules 🔗 https://cruise-news…",
+      "posted_at": "2026-12-30T19:09:29.560Z",
+      "excerpt": "We see you in Dunedin 🚢 Royal Princess 📍 Arrive 31 Dec at 12:15, Beach Street, Port Otago 👥 4,946 pax Today's full events and schedules 🔗 https://cruise-news.n…",
       "sentiment": "neutral",
-      "sentiment_reason": "Norwegian Spirit in Dunedin",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [
-        "Norwegian Spirit"
-      ],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5th3nd7entt",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruiseandthemepark.bsky.social/post/3n5th3nd7entt",
-      "author": "@cruiseandthemepark.bsky.social",
-      "posted_at": "2026-12-29T20:02:00.352Z",
-      "excerpt": "Three Disney Wish class ships will sail from Port Canaveral starting in November 2027: Disney Wish, Treasure and Destiny. Disney Dream returns there next summe…",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney Wish class to Port Canaveral",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [
-        "Disney Wish",
-        "Disney Dream"
-      ],
-      "destinations": [
-        "Bahamas",
-        "Florida homeports"
-      ],
-      "topics": [
-        "New ships & launches"
-      ]
-    },
-    {
-      "id": "bluesky:3n5tkdjg34s2j",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5tkdjg34s2j",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-29T21:00:02.855Z",
-      "excerpt": "Royal Caribbean Beats Carnival Again for Best Cruise App. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "positive",
-      "sentiment_reason": "Royal Caribbean app wins again",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5tkf7ptht3s",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/robinflow.io/post/3n5tkf7ptht3s",
-      "author": "@robinflow.io",
-      "posted_at": "2026-12-29T21:00:58.333Z",
-      "excerpt": "$246K into $NCLH Mar 2027 $22 calls, swept at the ask. 6 straight days of rising open interest. That's 96% of a normal day's call flow in one print. Break-even…",
-      "sentiment": "positive",
-      "sentiment_reason": "bullish NCLH options flow",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5tlpk3btc2a",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/mahoganione.bsky.social/post/3n5tlpk3btc2a",
-      "author": "@mahoganione.bsky.social",
-      "posted_at": "2026-12-29T21:24:39.940Z",
-      "excerpt": "Completely random- I just returned home from a Disney Cruise and Max was there with Goofy. It made me so happy! (Sidenote: Daisy is a total diva!)",
-      "sentiment": "positive",
-      "sentiment_reason": "happy meeting characters on Disney cruise",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5todz6x3k2g",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/jendietrich45.bsky.social/post/3n5todz6x3k2g",
-      "author": "@jendietrich45.bsky.social",
-      "posted_at": "2026-12-29T22:11:54.367Z",
-      "excerpt": "Watching Sky Princess Joins the Parade in Port Canaveral",
-      "sentiment": "positive",
-      "sentiment_reason": "Sky Princess in Port Canaveral parade",
+      "sentiment_reason": "Royal Princess in Dunedin",
       "rated_by": "model",
       "brands": [
         "princess"
       ],
       "ships": [
-        "Sky Princess"
+        "Royal Princess"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vuo3uld22n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/reconbee.bsky.social/post/3n5vuo3uld22n",
+      "author": "@reconbee.bsky.social",
+      "posted_at": "2026-12-30T19:10:14.644Z",
+      "excerpt": "Princess Cruises phishing emails use real customer booking data www.reconbee.com/princess-cru... #princesscruises #phishingemail #phishing #cybersecurity #cybe…",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses real data",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vvbzz2fk2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/bluejewfl.bsky.social/post/3n5vvbzz2fk2s",
+      "author": "@bluejewfl.bsky.social",
+      "posted_at": "2026-12-30T19:21:23.783Z",
+      "excerpt": "Royal Caribbean Star of the Seas has a resident golden retriever and now I know if I ever wanted to go on a cruise which boat I’ll be on",
+      "sentiment": "positive",
+      "sentiment_reason": "resident golden retriever",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Star of the Seas"
       ],
       "destinations": [
-        "Florida homeports"
+        "Caribbean"
       ],
       "topics": []
     },
     {
-      "id": "bluesky:3n5tw6c2zvs23",
+      "id": "bluesky:3n5vwxifzi22h",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/drsaddison.bsky.social/post/3n5tw6c2zvs23",
-      "author": "@drsaddison.bsky.social",
-      "posted_at": "2026-12-30T00:31:52.283Z",
-      "excerpt": "Is she interested in river cruises? My mom and her brother went on a number of Viking cruises through parts of Europe and really liked them.",
+      "url": "https://bsky.app/profile/karenho.bsky.social/post/3n5vwxifzi22h",
+      "author": "@karenho.bsky.social",
+      "posted_at": "2026-12-30T19:51:17.272Z",
+      "excerpt": "A majority of the Royal Caribbean ships have a Flowrider machine onboard, and some like the Allure have two. My family likes Royal Caribbean because there is a…",
       "sentiment": "positive",
-      "sentiment_reason": "family enjoyed Viking cruises",
+      "sentiment_reason": "family likes Royal Caribbean",
       "rated_by": "model",
       "brands": [
-        "viking"
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5vx6ksxbr26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5vx6ksxbr26",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-30T19:55:12Z",
+      "excerpt": "🔐 Princess Cruises Customers Targeted in Phishing Scheme A targeted phishing campaign has impacted Princess Cruises customers, utilizing precise reservation de…",
+      "sentiment": "negative",
+      "sentiment_reason": "customers targeted in phishing scheme",
+      "rated_by": "model",
+      "brands": [
+        "princess"
       ],
       "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n5tx6xbwos2y",
+      "id": "bluesky:3n5vxc3ywik2s",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5tx6xbwos2y",
+      "url": "https://bsky.app/profile/phishingnews.bsky.social/post/3n5vxc3ywik2s",
+      "author": "@phishingnews.bsky.social",
+      "posted_at": "2026-12-30T19:57:13.322973+00:00",
+      "excerpt": "“Princess Cruises phishing emails use real customer booking data” — BleepingComputer #PhishingNews #Phishing #Data",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing news",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5w27momnc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5w27momnc22",
       "author": "@cruisehive.com",
-      "posted_at": "2026-12-30T00:50:08.272Z",
-      "excerpt": "Virgin Voyages Is the Latest Cruise Line to Alert Guests to Scam Emails. www.cruisehive.com/virgin-voyag... #cruise #cruises #cruisenews #travelnews",
+      "posted_at": "2026-12-30T20:49:31.410Z",
+      "excerpt": "MSC Seaside Drops New Year's Eve Port Amid Cuba Tensions. www.cruisehive.com/msc-seaside-... #cruise #cruises #cruisenews #travelnews #cuba",
       "sentiment": "negative",
-      "sentiment_reason": "scam email alert",
-      "rated_by": "model",
-      "brands": [
-        "virgin"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5tzcnzygw2a",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/clearcap.bsky.social/post/3n5tzcnzygw2a",
-      "author": "@clearcap.bsky.social",
-      "posted_at": "2026-12-30T01:28:00.212055+00:00",
-      "excerpt": "Norwegian Cruise Line sold about $288 in tickets per berth per day last quarter. A year earlier: $319. Its stock fell this week after US strikes on Cuba. How w…",
-      "sentiment": "negative",
-      "sentiment_reason": "NCL ticket yield down year over year",
-      "rated_by": "model",
-      "brands": [
-        "ncl"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5tznly2ic2l",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/poirierli.bsky.social/post/3n5tznly2ic2l",
-      "author": "@poirierli.bsky.social",
-      "posted_at": "2026-12-30T01:34:07.214Z",
-      "excerpt": "3 years ago I was on a Disney cruise ship out of Miami that made an abrupt turn to pick up a wooden raft with 3 young men holding on for their lives.",
-      "sentiment": "positive",
-      "sentiment_reason": "Disney ship rescued raft",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5u562hqy22o",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5u562hqy22o",
-      "author": "@queensicez.bsky.social",
-      "posted_at": "2026-12-30T02:37:00.505Z",
-      "excerpt": "Read \"Carnival Cruise Line Guests Warned Of Specific Swimwear Ban As Popular Port’s Future Is At Stake\" on SmartNews: l.smartnews.com/p-9abAPIsw/4...",
-      "sentiment": "negative",
-      "sentiment_reason": "swimwear ban warning",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5udk7w6v22q",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/notmrtibbs.com/post/3n5udk7w6v22q",
-      "author": "@notmrtibbs.com",
-      "posted_at": "2026-12-30T04:31:11.323Z",
-      "excerpt": "Happy to announce that I have survived a week on a Disney cruise. Now just need to survive the flight to Nor Cal and the wild weather happening up there. Speci…",
-      "sentiment": "neutral",
-      "sentiment_reason": "survived a week on a Disney cruise",
-      "rated_by": "model",
-      "brands": [
-        "disney"
-      ],
-      "ships": [],
-      "destinations": [],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5ueflvsm22s",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/niel-flamm.bsky.social/post/3n5ueflvsm22s",
-      "author": "@niel-flamm.bsky.social",
-      "posted_at": "2026-12-30T04:46:29.861Z",
-      "excerpt": "NYC was trip one. In 16 days, Airica and I fly from CLT to Miami and board MSC Seaside! 🚢 Nassau, the private island, ship bacon, and three nights at sea. MSC…",
-      "sentiment": "positive",
-      "sentiment_reason": "excited for MSC Seaside trip",
+      "sentiment_reason": "MSC Seaside drops port",
       "rated_by": "model",
       "brands": [
         "msc"
@@ -2197,128 +1602,351 @@
       "ships": [
         "MSC Seaside"
       ],
-      "destinations": [
-        "Bahamas"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5umtg7uos2e",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/florallullaby.bsky.social/post/3n5umtg7uos2e",
-      "author": "@florallullaby.bsky.social",
-      "posted_at": "2026-12-30T07:17:23.597Z",
-      "excerpt": "Still cackling over this ad we got. Me when I'm on the Carnival Cruise slide of Doom and Despair",
-      "sentiment": "neutral",
-      "sentiment_reason": "funny Carnival slide ad",
-      "rated_by": "model",
-      "brands": [
-        "carnival"
-      ],
-      "ships": [],
       "destinations": [],
       "topics": []
     },
     {
-      "id": "bluesky:3n5uraoxxn63v",
+      "id": "bluesky:3n5w5o5rbcc26",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/heyday.news/post/3n5uraoxxn63v",
-      "author": "@heyday.news",
-      "posted_at": "2026-12-30T08:36:23.859038+00:00",
-      "excerpt": "Carnival Celebration and Celebrity Beyond changed course near Cuba after the U.S. struck a naval shipyard in Havana on Dec. 28. Neither crew told passengers th…",
-      "sentiment": "neutral",
-      "sentiment_reason": "ships changed course near Cuba",
-      "rated_by": "model",
-      "brands": [
-        "carnival",
-        "celebrity"
-      ],
-      "ships": [
-        "Carnival Celebration",
-        "Celebrity Beyond"
-      ],
-      "destinations": [],
-      "topics": [
-        "Service & crew"
-      ]
-    },
-    {
-      "id": "bluesky:3n5uup3pcda2f",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/gazewire.com/post/3n5uup3pcda2f",
-      "author": "@gazewire.com",
-      "posted_at": "2026-12-30T09:38:06Z",
-      "excerpt": "Delta Air Lines and Royal Caribbean Group led travel stocks in 2026 despite a sharp rise in fuel costs, supported by premium revenue streams and strong balance…",
+      "url": "https://bsky.app/profile/hamsterkaren.bsky.social/post/3n5w5o5rbcc26",
+      "author": "@hamsterkaren.bsky.social",
+      "posted_at": "2026-12-30T21:51:20.308Z",
+      "excerpt": "I’m going on a Disney cruise on Jan 15th 😂",
       "sentiment": "positive",
-      "sentiment_reason": "RCL led travel stocks in 2026",
+      "sentiment_reason": "excited for Disney cruise",
       "rated_by": "model",
       "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
-      "topics": []
-    },
-    {
-      "id": "bluesky:3n5v2piutms27",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/merlintrader.bsky.social/post/3n5v2piutms27",
-      "author": "@merlintrader.bsky.social",
-      "posted_at": "2026-12-30T11:25:44.547Z",
-      "excerpt": "$NCLH $CCL $VIK $RCL — Cruise lines: 4 new ships due in 2027. All four have floated out and are fitting out. Next: Aura maiden voyage May 21, 2027. Newsletter:…",
-      "sentiment": "positive",
-      "sentiment_reason": "four new ships due in 2027",
-      "rated_by": "model",
-      "brands": [
-        "carnival_corp",
-        "rci",
-        "ncl",
-        "viking"
+        "disney"
       ],
       "ships": [],
       "destinations": [],
-      "topics": [
-        "New ships & launches"
-      ]
-    },
-    {
-      "id": "bluesky:3n5vcaziwuc25",
-      "platform": "bluesky",
-      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5vcaziwuc25",
-      "author": "@royalcaribbeanblog.bsky.social",
-      "posted_at": "2026-12-30T13:40:48.605Z",
-      "excerpt": "These Royal Caribbean ships appear to be getting dry docks in 2027, but don't expect new attractions www.royalcaribbeanblog.com/2026/12/30/r...",
-      "sentiment": "neutral",
-      "sentiment_reason": "2027 drydocks without new attractions",
-      "rated_by": "model",
-      "brands": [
-        "rci"
-      ],
-      "ships": [],
-      "destinations": [
-        "Caribbean"
-      ],
       "topics": []
     },
     {
-      "id": "bluesky:3n5vfmra6k22o",
+      "id": "bluesky:3n5w7le6zw22w",
       "platform": "bluesky",
-      "url": "https://bsky.app/profile/cruisehive.com/post/3n5vfmra6k22o",
-      "author": "@cruisehive.com",
-      "posted_at": "2026-12-30T14:41:03.808Z",
-      "excerpt": "Woman Jumps Off Cozumel Pier for Her Hat, $2 Million NCL Glitch & Best Private Island Winner. youtu.be/b-1e7yLEvZM #cruise #cruises #cruisenews #travelnews",
-      "sentiment": "neutral",
-      "sentiment_reason": "news roundup",
+      "url": "https://bsky.app/profile/gsandilands.bsky.social/post/3n5w7le6zw22w",
+      "author": "@gsandilands.bsky.social",
+      "posted_at": "2026-12-30T22:25:33.871Z",
+      "excerpt": "Brought back memories of a Norwegian cruise back in August. The silence in the fjords was amazing",
+      "sentiment": "positive",
+      "sentiment_reason": "amazing fjords cruise memories",
       "rated_by": "model",
       "brands": [
         "ncl"
       ],
       "ships": [],
       "destinations": [
-        "Cozumel"
+        "Northern Europe"
       ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5waek6ca223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/sunkissedpeaks.bsky.social/post/3n5waek6ca223",
+      "author": "@sunkissedpeaks.bsky.social",
+      "posted_at": "2026-12-30T22:39:38.998Z",
+      "excerpt": "We just booked a Viking river cruise for our 40th anniversary!",
+      "sentiment": "positive",
+      "sentiment_reason": "booked Viking river cruise",
+      "rated_by": "model",
+      "brands": [
+        "viking"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wdysqkic2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/princesscruise.bsky.social/post/3n5wdysqkic2h",
+      "author": "@princesscruise.bsky.social",
+      "posted_at": "2026-12-30T23:44:40.298Z",
+      "excerpt": "How many of you have booked your next princess cruise while on board a current princess cruise? What would you say was a positive in doing this from your point…",
+      "sentiment": "positive",
+      "sentiment_reason": "booking next Princess cruise onboard",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wiakkots22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5wiakkots22",
+      "author": "@jnshaumeyer.bsky.social",
+      "posted_at": "2026-12-31T01:00:35.121Z",
+      "excerpt": "On the Celebrity Silhouette (cruise ship), one of the lounges had an odd 70s/James-Bond vibe with this little basket-weave structure, which seemed like the *pe…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Celebrity Silhouette lounge",
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Silhouette"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wjouuok222",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hacker.at.thenote.app/post/3n5wjouuok222",
+      "author": "@hacker.at.thenote.app",
+      "posted_at": "2026-12-31T01:26:29.379Z",
+      "excerpt": "Princess Cruises phishing emails use real customer booking data Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reser…",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses customer booking data",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wk34k3h223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/scyscan.com/post/3n5wk34k3h223",
+      "author": "@scyscan.com",
+      "posted_at": "2026-12-31T01:33:20.000Z",
+      "excerpt": "Princess Cruises guests are getting fake payment emails that quote their real cabin number and cruise price. The messages came from a company domain and passed…",
+      "sentiment": "negative",
+      "sentiment_reason": "fake payment emails quote real cabin and price",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n5wnf3dlns2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n5wnf3dlns2w",
+      "author": "@atlantatravelassoc.bsky.social",
+      "posted_at": "2026-12-31T02:32:35.639Z",
+      "excerpt": "🚢 Pampered, spoiled and celebrating 25 years of love aboard Resilient Lady! ❤️ But Virgin Voyages had one little hiccup. 👀 Ingrid tells all on the Cruise Thera…",
+      "sentiment": "neutral",
+      "sentiment_reason": "anniversary with a hiccup",
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [
+        "Resilient Lady"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wwm3ee4j2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cybersec24.com/post/3n5wwm3ee4j2p",
+      "author": "@cybersec24.com",
+      "posted_at": "2026-12-31T05:17:33.847Z",
+      "excerpt": "Princess Cruises phishing emails are using real booking details to ask for card information. A correct reservation number doesn't prove an email is genuine. Ch…",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing with real booking details",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wxrydud22y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hbjaycut.blacksky.app/post/3n5wxrydud22y",
+      "author": "@hbjaycut.blacksky.app",
+      "posted_at": "2026-12-31T05:38:46.132Z",
+      "excerpt": "Dc/Va booked. Bama if I can get my job to cover it. Contemplating one of them virgin voyages in the fall but need a lil more chingaling. Plus my usual toodle-o…",
+      "sentiment": "positive",
+      "sentiment_reason": "considering Virgin Voyages",
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5wz7p5bos2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/yingyingtravels.bsky.social/post/3n5wz7p5bos2c",
+      "author": "@yingyingtravels.bsky.social",
+      "posted_at": "2026-12-31T06:04:19.982Z",
+      "excerpt": "Ahoy! Today marks the one year countdown to when we board the Valiant Lady for our Virgin Voyages Double NYE sailing! Join us December 30, 2027 to January 4, 2…",
+      "sentiment": "positive",
+      "sentiment_reason": "countdown to Virgin NYE sailing",
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [
+        "Valiant Lady"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xg4gqtie2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5xg4gqtie2p",
+      "author": "@cambodiaexpats.bsky.social",
+      "posted_at": "2026-12-31T09:55:08.896Z",
+      "excerpt": "The cruise ship Diamond Princess brought 2,858 tourists to Sihanoukville on December 30, including 1,161 Australians. cambodiaexpatsonline.com/newsworthy/d...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Diamond Princess in Sihanoukville",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Diamond Princess"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xiswiel226",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cmrosens.com/post/3n5xiswiel226",
+      "author": "@cmrosens.com",
+      "posted_at": "2026-12-31T10:43:31.348Z",
+      "excerpt": "Himself booked us a Norwegian cruise for my birthday as a last minute thing, and sorted all the excursions and stuff. He is now on deck taking amazing photos,…",
+      "sentiment": "positive",
+      "sentiment_reason": "lovely surprise Norwegian birthday cruise",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xmev62ss2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5xmev62ss2k",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-31T11:47:15.166Z",
+      "excerpt": "Norwegian Cruise Line Celebrates 60th Anniversary With 60 Cruise Giveaways And Exclusive Guest Experiences 👇👇 cruise-news.net/norwegian-cr... Images: © 2026 No…",
+      "sentiment": "positive",
+      "sentiment_reason": "60th anniversary giveaways",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xr2offp624",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/lrbilool.bsky.social/post/3n5xr2offp624",
+      "author": "@lrbilool.bsky.social",
+      "posted_at": "2026-12-31T13:10:59.843Z",
+      "excerpt": "🚨 Attackers Used Real Princess Cruises Booking… 📰 HackerNewer Blog · Dec 31, 21:03 #CyberSecurity #FinTech #Attackers #Used #Real #Princess #Cruises #InfoSec 📖…",
+      "sentiment": "negative",
+      "sentiment_reason": "attackers used real Princess booking data",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xrnk6mpk2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnk6mpk2w",
+      "author": "@foxaddict94.bsky.social",
+      "posted_at": "2026-12-31T13:21:34.332Z",
+      "excerpt": "Outside of the depression the year brought, had some fun times with my friends and parents through this year! Boarded the Disney Destiny to celebrate my birthd…",
+      "sentiment": "positive",
+      "sentiment_reason": "fun Disney Destiny trip",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Destiny"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xrnn32ps2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnn32ps2w",
+      "author": "@foxaddict94.bsky.social",
+      "posted_at": "2026-12-31T13:21:34.333Z",
+      "excerpt": "The highlight of the Disney Destiny is the Haunted Mansion themed bar. Imagine everything from the Haunted Mansion ride, condensed into a small bar of a cruise…",
+      "sentiment": "positive",
+      "sentiment_reason": "loves Destiny's Haunted Mansion bar",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Destiny"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xsfitrb22c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5xsfitrb22c",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-31T13:34:58.252Z",
+      "excerpt": "10 Royal Caribbean ships got perfect scores this year! www.royalcaribbeanblog.com/2026/12/31/c...",
+      "sentiment": "positive",
+      "sentiment_reason": "10 ships with perfect scores",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5xvx7p4r22l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5xvx7p4r22l",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-31T14:38:33.868Z",
+      "excerpt": "MSC Seaside Cancels New Year's Eve Port Over Cuba Tensions, Virgin Voyages Scam Warning & Best App. youtu.be/1APiJFpJ5hI #cruise #cruises #cruisenews #travelne…",
+      "sentiment": "neutral",
+      "sentiment_reason": "news roundup",
+      "rated_by": "model",
+      "brands": [
+        "msc",
+        "virgin"
+      ],
+      "ships": [
+        "MSC Seaside"
+      ],
+      "destinations": [],
       "topics": []
     }
   ]

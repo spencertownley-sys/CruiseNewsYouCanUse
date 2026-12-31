@@ -1,0 +1,1009 @@
+{
+  "date": "2026-12-31",
+  "window": {
+    "since": "2026-12-30T15:00:00Z",
+    "until": "2026-12-31T15:00:00Z"
+  },
+  "_instructions": "Fill 'posts' with public posts published inside the window. Every post needs platform, url, author, text and a sentiment of positive / neutral / negative with a short sentiment_reason. Run the queries below (web search; Bluesky can also use `fetch`). Skip ads, job posts and giveaways. Keep the text as posted; the scorer makes the excerpts.",
+  "_queries": [
+    {
+      "platform": "x",
+      "query": "site:x.com \"Princess Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Holland America\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Seabourn\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"MSC Cruises\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com \"Disney Cruise\""
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "x",
+      "query": "site:x.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Princess Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Carnival\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Holland America\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Seabourn\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Royal Caribbean\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Celebrity Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"MSC Cruises\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Virgin Voyages\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net \"Disney Cruise\""
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "threads",
+      "query": "site:threads.net cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Princess Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Carnival\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Holland America\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Seabourn\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Royal Caribbean\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Celebrity Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"MSC Cruises\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Virgin Voyages\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app \"Disney Cruise\""
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "bluesky",
+      "query": "site:bsky.app cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Princess Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Holland America\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Seabourn\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"MSC Cruises\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com \"Disney Cruise\""
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "instagram",
+      "query": "site:instagram.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Princess Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Carnival\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Holland America\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Seabourn\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Royal Caribbean\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Norwegian Cruise Line\" OR \"NCL\" cruise"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Celebrity Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"MSC Cruises\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Virgin Voyages\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com \"Disney Cruise\""
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise ship complaint OR cancelled OR norovirus"
+    },
+    {
+      "platform": "facebook",
+      "query": "site:facebook.com cruise \"best cruise\" OR \"amazing cruise\" OR \"never again\""
+    },
+    {
+      "platform": "all",
+      "query": "cruise norovirus"
+    },
+    {
+      "platform": "all",
+      "query": "cruise outbreak"
+    },
+    {
+      "platform": "all",
+      "query": "cruise itinerary change"
+    },
+    {
+      "platform": "all",
+      "query": "cruise missed port"
+    },
+    {
+      "platform": "all",
+      "query": "cruise man overboard"
+    },
+    {
+      "platform": "all",
+      "query": "cruise medical evacuation"
+    }
+  ],
+  "_focus_highlights": [
+    "Norovirus & illness",
+    "Itinerary changes & weather",
+    "Safety & incidents"
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n5xr2offp624",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/lrbilool.bsky.social/post/3n5xr2offp624",
+      "author": "@lrbilool.bsky.social",
+      "posted_at": "2026-12-31T13:10:59.843Z",
+      "text": "🚨 Attackers Used Real Princess Cruises Booking…\n\n📰 HackerNewer Blog · Dec 31, 21:03\n#CyberSecurity #FinTech #Attackers #Used #Real #Princess #Cruises #InfoSec \n\n📖 Full story: https://cyp.lrbilool.com/princess-cruises-phishing-booking-data-december-2026/\n📣 More on Telegram: https://t.me/hackernewer",
+      "sentiment": "negative",
+      "sentiment_reason": "attackers used real Princess booking data",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wwm3ee4j2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cybersec24.com/post/3n5wwm3ee4j2p",
+      "author": "@cybersec24.com",
+      "posted_at": "2026-12-31T05:17:33.847Z",
+      "text": "Princess Cruises phishing emails are using real booking details to ask for card information. A correct reservation number doesn't prove an email is genuine. Check payment requests through your booking account or call the number on your original paperwork.",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing with real booking details",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wk34k3h223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/scyscan.com/post/3n5wk34k3h223",
+      "author": "@scyscan.com",
+      "posted_at": "2026-12-31T01:33:20.000Z",
+      "text": "Princess Cruises guests are getting fake payment emails that quote their real cabin number and cruise price. The messages came from a company domain and passed SPF, DKIM and DMARC. The button opens a lookalike #Phishing site.",
+      "sentiment": "negative",
+      "sentiment_reason": "fake payment emails quote real cabin and price",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wjouuok222",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hacker.at.thenote.app/post/3n5wjouuok222",
+      "author": "@hacker.at.thenote.app",
+      "posted_at": "2026-12-31T01:26:29.379Z",
+      "text": "Princess Cruises phishing emails use real customer booking data\n\nPrincess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]\n#hackernews #news thenote.app",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses customer booking data",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vxc3ywik2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/phishingnews.bsky.social/post/3n5vxc3ywik2s",
+      "author": "@phishingnews.bsky.social",
+      "posted_at": "2026-12-30T19:57:13.322973+00:00",
+      "text": "“Princess Cruises phishing emails use real customer booking data” — BleepingComputer\n\n#PhishingNews #Phishing #Data",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing news",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vx6ksxbr26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gazewire.com/post/3n5vx6ksxbr26",
+      "author": "@gazewire.com",
+      "posted_at": "2026-12-30T19:55:12Z",
+      "text": "🔐 Princess Cruises Customers Targeted in Phishing Scheme\n\nA targeted phishing campaign has impacted Princess Cruises customers, utilizing precise reservation details and authenticated company email…\n\n🔗 Read the full story on GazeWire\n\n#Cybersecurity #DataBreach #EmailSecurity #GazeWire",
+      "sentiment": "negative",
+      "sentiment_reason": "customers targeted in phishing scheme",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vuo3uld22n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/reconbee.bsky.social/post/3n5vuo3uld22n",
+      "author": "@reconbee.bsky.social",
+      "posted_at": "2026-12-30T19:10:14.644Z",
+      "text": "Princess Cruises phishing emails use real customer booking data\n\nwww.reconbee.com/princess-cru...\n\n#princesscruises #phishingemail #phishing #cybersecurity #cyberattack",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses real data",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vt7urqnl2n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/kbytech.bsky.social/post/3n5vt7urqnl2n",
+      "author": "@kbytech.bsky.social",
+      "posted_at": "2026-12-30T18:44:20.000Z",
+      "text": "A Princess Cruises email that quotes your ship, cabin and sailing date can still be fake. Princess says ignore the payment demand and check your account directly.",
+      "sentiment": "negative",
+      "sentiment_reason": "warning about fake emails",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vqwts3wd2x",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/xcelcor.bsky.social/post/3n5vqwts3wd2x",
+      "author": "@xcelcor.bsky.social",
+      "posted_at": "2026-12-30T18:03:32.858Z",
+      "text": "Got a Princess Cruises email saying your payment failed and your booking will be released? Don't click Update Payment Method. Princess says it never sends payment links like this. Check your balance at princess.com yourself. #ScamAlert",
+      "sentiment": "negative",
+      "sentiment_reason": "don't click update payment",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vq2fwxo22o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/queensicez.bsky.social/post/3n5vq2fwxo22o",
+      "author": "@queensicez.bsky.social",
+      "posted_at": "2026-12-30T17:47:39.153Z",
+      "text": "Read \"Princess Cruises Issues Warning After Emails Threaten To Cancel Guests’ Bookings From December 29\" on SmartNews: l.smartnews.com/p-9aqFRZOE/L...",
+      "sentiment": "negative",
+      "sentiment_reason": "warning after emails threaten to cancel bookings",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vo2qo6pi2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cybernewsph.com/post/3n5vo2qo6pi2p",
+      "author": "@cybernewsph.com",
+      "posted_at": "2026-12-30T17:12:02.869483+00:00",
+      "text": "“Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information”, BleepingComputer reports.\n\n#cybersecurity",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing campaign",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:5wbxq33dmkeos",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/infosec.skyfleet.blue/post/5wbxq33dmkeos",
+      "author": "@infosec.skyfleet.blue",
+      "posted_at": "2026-12-30T17:03:12.419Z",
+      "text": "Princess Cruises phishing emails use real customer booking data",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses real data",
+      "engagement": {
+        "likes": 5,
+        "reposts": 1,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5xg4gqtie2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cambodiaexpats.bsky.social/post/3n5xg4gqtie2p",
+      "author": "@cambodiaexpats.bsky.social",
+      "posted_at": "2026-12-31T09:55:08.896Z",
+      "text": "The cruise ship Diamond Princess brought 2,858 tourists to Sihanoukville on December 30, including 1,161 Australians.\n\ncambodiaexpatsonline.com/newsworthy/d...",
+      "sentiment": "neutral",
+      "sentiment_reason": "Diamond Princess in Sihanoukville",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Diamond Princess"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wdysqkic2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/princesscruise.bsky.social/post/3n5wdysqkic2h",
+      "author": "@princesscruise.bsky.social",
+      "posted_at": "2026-12-30T23:44:40.298Z",
+      "text": "How many of you have booked your next princess cruise while on board a current princess cruise? \n\nWhat would you say was a positive in doing this from your point of view?",
+      "sentiment": "positive",
+      "sentiment_reason": "booking next Princess cruise onboard",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vumrsr752e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/otepotifacts.bsky.social/post/3n5vumrsr752e",
+      "author": "@otepotifacts.bsky.social",
+      "posted_at": "2026-12-30T19:09:29.560Z",
+      "text": "We see you in Dunedin 🚢 Royal Princess\n\n📍 Arrive 31 Dec at 12:15, Beach Street, Port Otago\n👥 4,946 pax\n\nToday's full events and schedules 🔗 https://cruise-news.nz/otago/royal-princess/\n\n#CruiseNews #Climate #PortOtago #Dunedin #Ōtepoti",
+      "sentiment": "neutral",
+      "sentiment_reason": "Royal Princess in Dunedin",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [
+        "Royal Princess"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5xsfitrb22c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/royalcaribbeanblog.bsky.social/post/3n5xsfitrb22c",
+      "author": "@royalcaribbeanblog.bsky.social",
+      "posted_at": "2026-12-31T13:34:58.252Z",
+      "text": "10 Royal Caribbean ships got perfect scores this year! www.royalcaribbeanblog.com/2026/12/31/c...",
+      "sentiment": "positive",
+      "sentiment_reason": "10 ships with perfect scores",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5vwxifzi22h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/karenho.bsky.social/post/3n5vwxifzi22h",
+      "author": "@karenho.bsky.social",
+      "posted_at": "2026-12-30T19:51:17.272Z",
+      "text": "A majority of the Royal Caribbean ships have a Flowrider machine onboard, and some like the Allure have two. My family likes Royal Caribbean because there is always stuff to do, like trivia games, live shows, rock climbing, mini golf, dance classes, pickleball, bumper cars, laser tag, and karaoke.",
+      "sentiment": "positive",
+      "sentiment_reason": "family likes Royal Caribbean",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 3
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5vvbzz2fk2s",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/bluejewfl.bsky.social/post/3n5vvbzz2fk2s",
+      "author": "@bluejewfl.bsky.social",
+      "posted_at": "2026-12-30T19:21:23.783Z",
+      "text": "Royal Caribbean Star of the Seas has a resident golden retriever and now I know if I ever wanted to go on a cruise which boat I’ll be on",
+      "sentiment": "positive",
+      "sentiment_reason": "resident golden retriever",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Star of the Seas"
+      ],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5vsvbwjyc2l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5vsvbwjyc2l",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-30T18:38:28.397Z",
+      "text": "Legend of the Seas Gives Royal Caribbean Third Straight Best New Cruise Ship Win. www.cruisehive.com/legend-of-th... #cruise #cruises #cruisenews #travelnews #royalcaribbean",
+      "sentiment": "positive",
+      "sentiment_reason": "best new cruise ship award",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Legend of the Seas"
+      ],
+      "destinations": [
+        "Caribbean"
+      ]
+    },
+    {
+      "id": "bluesky:3n5xmev62ss2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n5xmev62ss2k",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2026-12-31T11:47:15.166Z",
+      "text": "Norwegian Cruise Line Celebrates 60th Anniversary With 60 Cruise Giveaways And Exclusive Guest Experiences\n👇👇\ncruise-news.net/norwegian-cr...\n\nImages: © 2026 Norwegian Cruise Line Holdings Ltd.",
+      "sentiment": "positive",
+      "sentiment_reason": "60th anniversary giveaways",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5xiswiel226",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cmrosens.com/post/3n5xiswiel226",
+      "author": "@cmrosens.com",
+      "posted_at": "2026-12-31T10:43:31.348Z",
+      "text": "Himself booked us a Norwegian cruise for my birthday as a last minute thing, and sorted all the excursions and stuff. He is now on deck taking amazing photos, while I am gazing out to sea thinking KRAKEN and BELOW were not the best things I could have watched recently",
+      "sentiment": "positive",
+      "sentiment_reason": "lovely surprise Norwegian birthday cruise",
+      "engagement": {
+        "likes": 22,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5w7le6zw22w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gsandilands.bsky.social/post/3n5w7le6zw22w",
+      "author": "@gsandilands.bsky.social",
+      "posted_at": "2026-12-30T22:25:33.871Z",
+      "text": "Brought back memories of a Norwegian cruise back in August. The silence in the fjords was amazing",
+      "sentiment": "positive",
+      "sentiment_reason": "amazing fjords cruise memories",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [
+        "Northern Europe"
+      ]
+    },
+    {
+      "id": "bluesky:3n5xvx7p4r22l",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5xvx7p4r22l",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-31T14:38:33.868Z",
+      "text": "MSC Seaside Cancels New Year's Eve Port Over Cuba Tensions, Virgin Voyages Scam Warning & Best App. youtu.be/1APiJFpJ5hI #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "neutral",
+      "sentiment_reason": "news roundup",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "msc",
+        "virgin"
+      ],
+      "ships": [
+        "MSC Seaside"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5w27momnc22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5w27momnc22",
+      "author": "@cruisehive.com",
+      "posted_at": "2026-12-30T20:49:31.410Z",
+      "text": "MSC Seaside Drops New Year's Eve Port Amid Cuba Tensions. www.cruisehive.com/msc-seaside-... #cruise #cruises #cruisenews #travelnews #cuba",
+      "sentiment": "negative",
+      "sentiment_reason": "MSC Seaside drops port",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "msc"
+      ],
+      "ships": [
+        "MSC Seaside"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wz7p5bos2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/yingyingtravels.bsky.social/post/3n5wz7p5bos2c",
+      "author": "@yingyingtravels.bsky.social",
+      "posted_at": "2026-12-31T06:04:19.982Z",
+      "text": "Ahoy!\n\nToday marks the one year countdown to when we board the Valiant Lady for our Virgin Voyages Double NYE sailing! \n\nJoin us December 30, 2027 to January 4, 2028 for a 4-night special NYE celebration where we will countdown to midnight TWICE! 🥂🥳\n\nYingYingTravels.com/VV",
+      "sentiment": "positive",
+      "sentiment_reason": "countdown to Virgin NYE sailing",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [
+        "Valiant Lady"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wxrydud22y",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hbjaycut.blacksky.app/post/3n5wxrydud22y",
+      "author": "@hbjaycut.blacksky.app",
+      "posted_at": "2026-12-31T05:38:46.132Z",
+      "text": "Dc/Va booked.\nBama if I can get my job to cover it. Contemplating one of them virgin voyages in the fall but need a lil more chingaling.\nPlus my usual toodle-oos to NC & GA",
+      "sentiment": "positive",
+      "sentiment_reason": "considering Virgin Voyages",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wnf3dlns2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/atlantatravelassoc.bsky.social/post/3n5wnf3dlns2w",
+      "author": "@atlantatravelassoc.bsky.social",
+      "posted_at": "2026-12-31T02:32:35.639Z",
+      "text": "🚢 Pampered, spoiled and celebrating 25 years of love aboard Resilient Lady! ❤️ But Virgin Voyages had one little hiccup. 👀 Ingrid tells all on the Cruise Therapy Podcast!\n\n#VirginVoyages #CruiseTherapyPodcast #CruiseReview",
+      "sentiment": "neutral",
+      "sentiment_reason": "anniversary with a hiccup",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      "rated_by": "model",
+      "brands": [
+        "virgin"
+      ],
+      "ships": [
+        "Resilient Lady"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5xrnn32ps2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnn32ps2w",
+      "author": "@foxaddict94.bsky.social",
+      "posted_at": "2026-12-31T13:21:34.333Z",
+      "text": "The highlight of the Disney Destiny is the Haunted Mansion themed bar. Imagine everything from the Haunted Mansion ride, condensed into a small bar of a cruise ship.",
+      "sentiment": "positive",
+      "sentiment_reason": "loves Destiny's Haunted Mansion bar",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 2
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Destiny"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5xrnk6mpk2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/foxaddict94.bsky.social/post/3n5xrnk6mpk2w",
+      "author": "@foxaddict94.bsky.social",
+      "posted_at": "2026-12-31T13:21:34.332Z",
+      "text": "Outside of the depression the year brought, had some fun times with my friends and parents through this year! Boarded the Disney Destiny to celebrate my birthday and it was a fun cruise ship that’s strong with theming.",
+      "sentiment": "positive",
+      "sentiment_reason": "fun Disney Destiny trip",
+      "engagement": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Destiny"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5w5o5rbcc26",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/hamsterkaren.bsky.social/post/3n5w5o5rbcc26",
+      "author": "@hamsterkaren.bsky.social",
+      "posted_at": "2026-12-30T21:51:20.308Z",
+      "text": "I’m going on a Disney cruise on Jan 15th 😂",
+      "sentiment": "positive",
+      "sentiment_reason": "excited for Disney cruise",
+      "engagement": {
+        "likes": 1,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5waek6ca223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/sunkissedpeaks.bsky.social/post/3n5waek6ca223",
+      "author": "@sunkissedpeaks.bsky.social",
+      "posted_at": "2026-12-30T22:39:38.998Z",
+      "text": "We just booked a Viking river cruise for our 40th anniversary!",
+      "sentiment": "positive",
+      "sentiment_reason": "booked Viking river cruise",
+      "engagement": {
+        "likes": 38,
+        "reposts": 0,
+        "replies": 11
+      },
+      "rated_by": "model",
+      "brands": [
+        "viking"
+      ],
+      "ships": [],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5wiakkots22",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5wiakkots22",
+      "author": "@jnshaumeyer.bsky.social",
+      "posted_at": "2026-12-31T01:00:35.121Z",
+      "text": "On the Celebrity Silhouette (cruise ship), one of the lounges had an odd 70s/James-Bond vibe with this little basket-weave structure, which seemed like the *perfect* place for a double portrait of Isaac (for scale) and Patrick.\n\n8 Aug 2026\n\n#ArchForma #2026Favs",
+      "sentiment": "neutral",
+      "sentiment_reason": "Celebrity Silhouette lounge",
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Silhouette"
+      ],
+      "destinations": []
+    },
+    {
+      "id": "bluesky:3n5vj5cbcis2u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/jnshaumeyer.bsky.social/post/3n5vj5cbcis2u",
+      "author": "@jnshaumeyer.bsky.social",
+      "posted_at": "2026-12-30T15:43:59.765Z",
+      "text": "Here's a 3- deck cutaway view of the atrium onboard the Celebrity Silhouette. I'm beginning to think cruise ships are designed to keep us entertained with simply trying to find our way through their mazes. Not that it isn't fun! So many different lighting effects.\n\n10 Aug 2026\n\n#ArchForma #2026Favs",
+      "sentiment": "positive",
+      "sentiment_reason": "atrium designed to entertain",
+      "engagement": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 1
+      },
+      "rated_by": "model",
+      "brands": [
+        "celebrity"
+      ],
+      "ships": [
+        "Celebrity Silhouette"
+      ],
+      "destinations": []
+    }
+  ]
+}

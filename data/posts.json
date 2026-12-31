@@ -526,5 +526,13 @@
     "window": "Covering Tue Dec 29 \u2013 Wed Dec 30, 2026",
     "excerpt": "CCL Carnival and Princess both posted Cuba travel alerts. Each says its Caribbean sailings are running as planned, that it doesn't call at Cuban ports, and that it will tell guests\u2026",
     "url": "posts/2026-12-30.html"
+  },
+  {
+    "date": "2026-12-31",
+    "display_date": "Thursday, December 31, 2026",
+    "title": "Cruise brief \u2014 Thu Dec 31, 2026",
+    "window": "Covering Wed Dec 30 \u2013 Thu Dec 31, 2026",
+    "excerpt": "Princess phishing: BleepingComputer reports that the scam emails passed SPF, DKIM and DMARC checks, carrying a valid DKIM signature for princesscruises.com. That means they appear \u2026",
+    "url": "posts/2026-12-31.html"
   }
 ]
