@@ -1,0 +1,1560 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:54:37Z",
+  "window": {
+    "since": "2026-12-31T15:00:00Z",
+    "until": "2027-01-01T15:00:00Z"
+  },
+  "config_version": 1,
+  "totals": {
+    "posts": 25,
+    "positive": 13,
+    "neutral": 3,
+    "negative": 9,
+    "net_score": 16,
+    "weighted_score": 16
+  },
+  "dropped": {
+    "muted": 0,
+    "disabled_platform": 0,
+    "empty": 0,
+    "duplicate": 0
+  },
+  "rated_by": {
+    "model": 25,
+    "lexicon": 0
+  },
+  "platforms": {
+    "x": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "X"
+    },
+    "threads": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Threads"
+    },
+    "bluesky": {
+      "posts": 25,
+      "positive": 13,
+      "neutral": 3,
+      "negative": 9,
+      "net_score": 16,
+      "weighted_score": 16,
+      "label": "Bluesky"
+    },
+    "instagram": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Instagram"
+    },
+    "facebook": {
+      "posts": 0,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "label": "Facebook"
+    }
+  },
+  "brands": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "carnival_corp",
+      "name": "Carnival Corporation (corporate & stock)",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n62cveysu22a",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n62cveysu22a",
+          "author": "@cruise-news.bsky.social",
+          "posted_at": "2027-01-01T13:35:30.437Z",
+          "excerpt": "Holland America Line Brings Back Book Club For 2027 Grand Voyages 👇👇 cruise-news.net/holland-amer... © 2027 Carnival Corporation Ltd.",
+          "sentiment": "positive",
+          "sentiment_reason": "HAL book club returns",
+          "rated_by": "model",
+          "brands": [
+            "carnival_corp",
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 5,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 5,
+          "net_score": -67,
+          "weighted_score": -67
+        }
+      },
+      "net_score": -67,
+      "weighted_score": -67,
+      "key": "princess",
+      "name": "Princess Cruises",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5y4nterqc2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/mcewanmorton.bsky.social/post/3n5y4nterqc2p",
+          "author": "@mcewanmorton.bsky.social",
+          "posted_at": "2026-12-31T16:38:35.150Z",
+          "excerpt": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data | reminders to self: don’t…",
+          "sentiment": "negative",
+          "sentiment_reason": "phishing to steal card data",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5yisabvtk2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/booksrgreat.bsky.social/post/3n5yisabvtk2p",
+          "author": "@booksrgreat.bsky.social",
+          "posted_at": "2026-12-31T20:15:47.798Z",
+          "excerpt": "I like the fact that we received a discount on our future cruise. It was also nice to talk face to face to a princess cruise employee versus schedule our next…",
+          "sentiment": "positive",
+          "sentiment_reason": "liked discount and face-to-face service",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      },
+      "net_score": 0,
+      "weighted_score": 0,
+      "key": "carnival",
+      "name": "Carnival Cruise Line",
+      "group": "Carnival Corporation",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Carnival Firenze",
+          "brand": "carnival",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5ygqxhoo22c",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/dartingdragonfly.bsky.social/post/3n5ygqxhoo22c",
+              "author": "@dartingdragonfly.bsky.social",
+              "posted_at": "2026-12-31T19:39:17.520Z",
+              "excerpt": "This is why we always request Chef Edgar's table at Bonsai Teppanyaki on Carnival Firenze. He's an amazing chef and an amazing showman. #teppanyaki #eggs #awho…",
+              "sentiment": "positive",
+              "sentiment_reason": "amazing teppanyaki chef on Carnival Firenze",
+              "rated_by": "model",
+              "brands": [
+                "carnival"
+              ],
+              "ships": [
+                "Carnival Firenze"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5ylp7bkj22u",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/ricklupert.bsky.social/post/3n5ylp7bkj22u",
+          "author": "@ricklupert.bsky.social",
+          "posted_at": "2026-12-31T21:07:47.306Z",
+          "excerpt": "I’m offended, Carnival Cruise Lines.",
+          "sentiment": "negative",
+          "sentiment_reason": "offended by Carnival",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5ygqxhoo22c",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/dartingdragonfly.bsky.social/post/3n5ygqxhoo22c",
+          "author": "@dartingdragonfly.bsky.social",
+          "posted_at": "2026-12-31T19:39:17.520Z",
+          "excerpt": "This is why we always request Chef Edgar's table at Bonsai Teppanyaki on Carnival Firenze. He's an amazing chef and an amazing showman. #teppanyaki #eggs #awho…",
+          "sentiment": "positive",
+          "sentiment_reason": "amazing teppanyaki chef on Carnival Firenze",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Firenze"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "hal",
+      "name": "Holland America Line",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Panama Canal",
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5yclev2s223",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/shiphistory.bsky.social/post/3n5yclev2s223",
+          "author": "@shiphistory.bsky.social",
+          "posted_at": "2026-12-31T18:24:35.278Z",
+          "excerpt": "From our crew to yours, we wish you a Happy New Year. Here's out Executive Director Matt Schulte with his wife Ellen on board the Holland America Line's MAASDA…",
+          "sentiment": "positive",
+          "sentiment_reason": "New Year wishes aboard HAL",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [
+            "Panama Canal"
+          ],
+          "topics": [
+            "Service & crew"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "cunard",
+      "name": "Cunard",
+      "group": "Carnival Corporation",
+      "ships": [],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n62bkuybms2p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/andyalldandy.bsky.social/post/3n62bkuybms2p",
+          "author": "@andyalldandy.bsky.social",
+          "posted_at": "2027-01-01T13:11:44.359Z",
+          "excerpt": "What a fab shot! I was there in June ‘25 so it was snow free by then but still chilly. Have you any Cunard voyages booked for the year ahead? We’re off on QM2…",
+          "sentiment": "positive",
+          "sentiment_reason": "asking about Cunard voyages",
+          "rated_by": "model",
+          "brands": [
+            "cunard"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 2,
+      "neutral": 3,
+      "negative": 1,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 2,
+          "neutral": 3,
+          "negative": 1,
+          "net_score": 17,
+          "weighted_score": 17
+        }
+      },
+      "net_score": 17,
+      "weighted_score": 17,
+      "key": "rci",
+      "name": "Royal Caribbean",
+      "group": "Royal Caribbean Group",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0,
+          "name": "Legend of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5y4aqwsak2o",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5y4aqwsak2o",
+              "author": "@unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng",
+              "posted_at": "2026-12-31T16:30:02.693338Z",
+              "excerpt": "cruiseindustrynews.com: “Royal Caribbean's Legend of the Seas Makes Maiden Visit to Port Cabo Rojo” Folk tales and classics · World · 1 report Read: cruiseindu…",
+              "sentiment": "neutral",
+              "sentiment_reason": "Legend maiden visit",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Legend of the Seas"
+              ],
+              "destinations": [
+                "Caribbean",
+                "Mexican Riviera"
+              ],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Star of the Seas",
+          "brand": "rci",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5ysqtj2222o",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/marchalem1995.bsky.social/post/3n5ysqtj2222o",
+              "author": "@marchalem1995.bsky.social",
+              "posted_at": "2026-12-31T23:13:51.890Z",
+              "excerpt": "Went on a fourth cruise! Star of The Seas! The biggest flashiest ship out there! It was cool.",
+              "sentiment": "positive",
+              "sentiment_reason": "Star of the Seas was cool",
+              "rated_by": "model",
+              "brands": [
+                "rci"
+              ],
+              "ships": [
+                "Star of the Seas"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [
+        {
+          "name": "Caribbean",
+          "posts": 5,
+          "positive": 1,
+          "neutral": 3,
+          "negative": 1,
+          "net_score": 0,
+          "weighted_score": 0
+        },
+        {
+          "name": "Mexican Riviera",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "net_score": 0,
+          "weighted_score": 0
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5yvbigzpa23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5yvbigzpa23",
+          "author": "@gta-terminal.bsky.social",
+          "posted_at": "2026-12-31T23:59:04.449631Z",
+          "excerpt": "Royal Caribbean Cruises ($RCL) Stock Falls 3.2%: What the Chart Shows Royal Caribbean Cruises fell 3.2% on Thursday to close at $297.05; -4.5% over five sessio…",
+          "sentiment": "negative",
+          "sentiment_reason": "RCL stock falls 3.2%",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5ysqtj2222o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/marchalem1995.bsky.social/post/3n5ysqtj2222o",
+          "author": "@marchalem1995.bsky.social",
+          "posted_at": "2026-12-31T23:13:51.890Z",
+          "excerpt": "Went on a fourth cruise! Star of The Seas! The biggest flashiest ship out there! It was cool.",
+          "sentiment": "positive",
+          "sentiment_reason": "Star of the Seas was cool",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Star of the Seas"
+          ],
+          "destinations": [],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5yl6l7f3k2e",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/clearcap.bsky.social/post/3n5yl6l7f3k2e",
+          "author": "@clearcap.bsky.social",
+          "posted_at": "2026-12-31T20:58:29.328134+00:00",
+          "excerpt": "A 10% rise in fuel prices would cost Royal Caribbean about $15 million in a quarter. For Carnival, which burns more fuel, it's about $53 million. How we counte…",
+          "sentiment": "neutral",
+          "sentiment_reason": "fuel sensitivity comparison",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 2,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2,
+      "platforms": {
+        "bluesky": {
+          "posts": 2,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      },
+      "net_score": -100,
+      "weighted_score": -100,
+      "key": "ncl",
+      "name": "Norwegian Cruise Line",
+      "group": "Norwegian Cruise Line Holdings",
+      "ships": [],
+      "destinations": [
+        {
+          "name": "Bahamas",
+          "posts": 1,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "net_score": -100,
+          "weighted_score": -100
+        }
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5ynan2nls2j",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5ynan2nls2j",
+          "author": "@gta-terminal.bsky.social",
+          "posted_at": "2026-12-31T21:35:25.800038Z",
+          "excerpt": "S&P 500 Heatmap at the Close, Thursday Dec 31 $SPY $FCX $NCLH The S&P 500 fund fell 0.85%. 58 of 503 S&P 500 stocks rose and 443 fell. Biggest winner Freeport-…",
+          "sentiment": "negative",
+          "sentiment_reason": "NCLH among decliners",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [
+            "Bahamas"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 6,
+      "positive": 6,
+      "neutral": 0,
+      "negative": 0,
+      "platforms": {
+        "bluesky": {
+          "posts": 6,
+          "positive": 6,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100
+        }
+      },
+      "net_score": 100,
+      "weighted_score": 100,
+      "key": "disney",
+      "name": "Disney Cruise Line",
+      "group": "Other",
+      "ships": [
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Treasure",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5z73wtybc2c",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/masterplayer148fun.bsky.social/post/3n5z73wtybc2c",
+              "author": "@masterplayer148fun.bsky.social",
+              "posted_at": "2027-01-01T02:54:55.776Z",
+              "excerpt": "2026 highlights: Lots of conventions Disney treasure cruise Weird Al concert Disney on Ice Disneyland Paris and Switzerland Met TurboZha at universal. Lots of…",
+              "sentiment": "positive",
+              "sentiment_reason": "Disney Treasure cruise a 2026 highlight",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Treasure"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        },
+        {
+          "posts": 1,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "net_score": 100,
+          "weighted_score": 100,
+          "name": "Disney Wonder",
+          "brand": "disney",
+          "standout": false,
+          "samples": [
+            {
+              "id": "bluesky:3n5ygpmezi22p",
+              "platform": "bluesky",
+              "url": "https://bsky.app/profile/authormdneu.bsky.social/post/3n5ygpmezi22p",
+              "author": "@authormdneu.bsky.social",
+              "posted_at": "2026-12-31T19:38:32.340Z",
+              "excerpt": "Here are some more photos from around the Disney Wonder from our holiday cruise. ￼",
+              "sentiment": "positive",
+              "sentiment_reason": "Disney Wonder holiday cruise photos",
+              "rated_by": "model",
+              "brands": [
+                "disney"
+              ],
+              "ships": [
+                "Disney Wonder"
+              ],
+              "destinations": [],
+              "topics": []
+            }
+          ]
+        }
+      ],
+      "destinations": [],
+      "samples": [
+        {
+          "id": "bluesky:3n5yrld6xxs2m",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/measuredandslow.bsky.social/post/3n5yrld6xxs2m",
+          "author": "@measuredandslow.bsky.social",
+          "posted_at": "2026-12-31T22:52:59.651Z",
+          "excerpt": "We’re taking a second Disney cruise because my youngest child is physically disabled and has episodes where she loses control of her body and falls, and the 6…",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney accommodates disabled child",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "unattributed": {
+    "posts": 0,
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0,
+    "net_score": 0,
+    "weighted_score": 0
+  },
+  "standouts": {
+    "ships": [],
+    "destinations": []
+  },
+  "ships": [
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Carnival Firenze",
+      "brand": "carnival",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5ygqxhoo22c",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/dartingdragonfly.bsky.social/post/3n5ygqxhoo22c",
+          "author": "@dartingdragonfly.bsky.social",
+          "posted_at": "2026-12-31T19:39:17.520Z",
+          "excerpt": "This is why we always request Chef Edgar's table at Bonsai Teppanyaki on Carnival Firenze. He's an amazing chef and an amazing showman. #teppanyaki #eggs #awho…",
+          "sentiment": "positive",
+          "sentiment_reason": "amazing teppanyaki chef on Carnival Firenze",
+          "rated_by": "model",
+          "brands": [
+            "carnival"
+          ],
+          "ships": [
+            "Carnival Firenze"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Treasure",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5z73wtybc2c",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/masterplayer148fun.bsky.social/post/3n5z73wtybc2c",
+          "author": "@masterplayer148fun.bsky.social",
+          "posted_at": "2027-01-01T02:54:55.776Z",
+          "excerpt": "2026 highlights: Lots of conventions Disney treasure cruise Weird Al concert Disney on Ice Disneyland Paris and Switzerland Met TurboZha at universal. Lots of…",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney Treasure cruise a 2026 highlight",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Treasure"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Disney Wonder",
+      "brand": "disney",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5ygpmezi22p",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/authormdneu.bsky.social/post/3n5ygpmezi22p",
+          "author": "@authormdneu.bsky.social",
+          "posted_at": "2026-12-31T19:38:32.340Z",
+          "excerpt": "Here are some more photos from around the Disney Wonder from our holiday cruise. ￼",
+          "sentiment": "positive",
+          "sentiment_reason": "Disney Wonder holiday cruise photos",
+          "rated_by": "model",
+          "brands": [
+            "disney"
+          ],
+          "ships": [
+            "Disney Wonder"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Legend of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5y4aqwsak2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5y4aqwsak2o",
+          "author": "@unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng",
+          "posted_at": "2026-12-31T16:30:02.693338Z",
+          "excerpt": "cruiseindustrynews.com: “Royal Caribbean's Legend of the Seas Makes Maiden Visit to Port Cabo Rojo” Folk tales and classics · World · 1 report Read: cruiseindu…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Legend maiden visit",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Legend of the Seas"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Mexican Riviera"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Star of the Seas",
+      "brand": "rci",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5ysqtj2222o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/marchalem1995.bsky.social/post/3n5ysqtj2222o",
+          "author": "@marchalem1995.bsky.social",
+          "posted_at": "2026-12-31T23:13:51.890Z",
+          "excerpt": "Went on a fourth cruise! Star of The Seas! The biggest flashiest ship out there! It was cool.",
+          "sentiment": "positive",
+          "sentiment_reason": "Star of the Seas was cool",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Star of the Seas"
+          ],
+          "destinations": [],
+          "topics": []
+        }
+      ]
+    }
+  ],
+  "destinations": [
+    {
+      "posts": 5,
+      "positive": 1,
+      "neutral": 3,
+      "negative": 1,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Caribbean",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5yvbigzpa23",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5yvbigzpa23",
+          "author": "@gta-terminal.bsky.social",
+          "posted_at": "2026-12-31T23:59:04.449631Z",
+          "excerpt": "Royal Caribbean Cruises ($RCL) Stock Falls 3.2%: What the Chart Shows Royal Caribbean Cruises fell 3.2% on Thursday to close at $297.05; -4.5% over five sessio…",
+          "sentiment": "negative",
+          "sentiment_reason": "RCL stock falls 3.2%",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        },
+        {
+          "id": "bluesky:3n5z2lsrers2h",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/cruisehive.com/post/3n5z2lsrers2h",
+          "author": "@cruisehive.com",
+          "posted_at": "2027-01-01T01:34:19.660Z",
+          "excerpt": "Royal Caribbean 2026 Recap Shows 7.7 Million Guests and 206 Ports. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+          "sentiment": "positive",
+          "sentiment_reason": "record 2026 recap",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [],
+          "destinations": [
+            "Caribbean"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "name": "Bahamas",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5ynan2nls2j",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5ynan2nls2j",
+          "author": "@gta-terminal.bsky.social",
+          "posted_at": "2026-12-31T21:35:25.800038Z",
+          "excerpt": "S&P 500 Heatmap at the Close, Thursday Dec 31 $SPY $FCX $NCLH The S&P 500 fund fell 0.85%. 58 of 503 S&P 500 stocks rose and 443 fell. Biggest winner Freeport-…",
+          "sentiment": "negative",
+          "sentiment_reason": "NCLH among decliners",
+          "rated_by": "model",
+          "brands": [
+            "ncl"
+          ],
+          "ships": [],
+          "destinations": [
+            "Bahamas"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "net_score": 0,
+      "weighted_score": 0,
+      "name": "Mexican Riviera",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5y4aqwsak2o",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5y4aqwsak2o",
+          "author": "@unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng",
+          "posted_at": "2026-12-31T16:30:02.693338Z",
+          "excerpt": "cruiseindustrynews.com: “Royal Caribbean's Legend of the Seas Makes Maiden Visit to Port Cabo Rojo” Folk tales and classics · World · 1 report Read: cruiseindu…",
+          "sentiment": "neutral",
+          "sentiment_reason": "Legend maiden visit",
+          "rated_by": "model",
+          "brands": [
+            "rci"
+          ],
+          "ships": [
+            "Legend of the Seas"
+          ],
+          "destinations": [
+            "Caribbean",
+            "Mexican Riviera"
+          ],
+          "topics": []
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "name": "Panama Canal",
+      "standout": false,
+      "samples": [
+        {
+          "id": "bluesky:3n5yclev2s223",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/shiphistory.bsky.social/post/3n5yclev2s223",
+          "author": "@shiphistory.bsky.social",
+          "posted_at": "2026-12-31T18:24:35.278Z",
+          "excerpt": "From our crew to yours, we wish you a Happy New Year. Here's out Executive Director Matt Schulte with his wife Ellen on board the Holland America Line's MAASDA…",
+          "sentiment": "positive",
+          "sentiment_reason": "New Year wishes aboard HAL",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [
+            "Panama Canal"
+          ],
+          "topics": [
+            "Service & crew"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "posts": 1,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "net_score": -100,
+      "weighted_score": -100,
+      "label": "Cabins & ship condition",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "princess"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5y3mheh5s2v",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/electricbluesfan.bsky.social/post/3n5y3mheh5s2v",
+          "author": "@electricbluesfan.bsky.social",
+          "posted_at": "2026-12-31T16:19:55.258Z",
+          "excerpt": "5/8 Princess Cruises customers are getting payment-failure phishing emails packed with real names, booking and cabin numbers, sailing dates, and exact prices.…",
+          "sentiment": "negative",
+          "sentiment_reason": "payment-failure phishing",
+          "rated_by": "model",
+          "brands": [
+            "princess"
+          ],
+          "ships": [],
+          "destinations": [],
+          "topics": [
+            "Cabins & ship condition"
+          ]
+        }
+      ]
+    },
+    {
+      "posts": 1,
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "net_score": 100,
+      "weighted_score": 100,
+      "label": "Service & crew",
+      "highlight": false,
+      "boost": 1.0,
+      "rank": 1.0,
+      "brands": [
+        "hal"
+      ],
+      "samples": [
+        {
+          "id": "bluesky:3n5yclev2s223",
+          "platform": "bluesky",
+          "url": "https://bsky.app/profile/shiphistory.bsky.social/post/3n5yclev2s223",
+          "author": "@shiphistory.bsky.social",
+          "posted_at": "2026-12-31T18:24:35.278Z",
+          "excerpt": "From our crew to yours, we wish you a Happy New Year. Here's out Executive Director Matt Schulte with his wife Ellen on board the Holland America Line's MAASDA…",
+          "sentiment": "positive",
+          "sentiment_reason": "New Year wishes aboard HAL",
+          "rated_by": "model",
+          "brands": [
+            "hal"
+          ],
+          "ships": [],
+          "destinations": [
+            "Panama Canal"
+          ],
+          "topics": [
+            "Service & crew"
+          ]
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "bluesky:3n5y2xif73c2t",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/silverbeard2026.bsky.social/post/3n5y2xif73c2t",
+      "author": "@silverbeard2026.bsky.social",
+      "posted_at": "2026-12-31T16:08:11.690Z",
+      "excerpt": "I’ve had a most unbelievable and blessed 2026. God has blessed me and my family immensely. I retired on Oct 1, My Son got his 1st Job with Disney Cruise Lines!…",
+      "sentiment": "positive",
+      "sentiment_reason": "son's first job with Disney Cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5y3mheh5s2v",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/electricbluesfan.bsky.social/post/3n5y3mheh5s2v",
+      "author": "@electricbluesfan.bsky.social",
+      "posted_at": "2026-12-31T16:19:55.258Z",
+      "excerpt": "5/8 Princess Cruises customers are getting payment-failure phishing emails packed with real names, booking and cabin numbers, sailing dates, and exact prices.…",
+      "sentiment": "negative",
+      "sentiment_reason": "payment-failure phishing",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": [
+        "Cabins & ship condition"
+      ]
+    },
+    {
+      "id": "bluesky:3n5y44vuth32n",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5y44vuth32n",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-31T16:29:07.195863Z",
+      "excerpt": "Norwegian Cruise Line ($NCLH) Stock Falls 4.6%: What the Chart Shows Norwegian Cruise Line is down 4.6% at $17.14; -6.8% over five sessions. Source: GTA News D…",
+      "sentiment": "negative",
+      "sentiment_reason": "NCLH down 4.6%",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5y4aqwsak2o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5y4aqwsak2o",
+      "author": "@unusualsstories.users.unusuals.worldofchampionsnetwork.com.ng",
+      "posted_at": "2026-12-31T16:30:02.693338Z",
+      "excerpt": "cruiseindustrynews.com: “Royal Caribbean's Legend of the Seas Makes Maiden Visit to Port Cabo Rojo” Folk tales and classics · World · 1 report Read: cruiseindu…",
+      "sentiment": "neutral",
+      "sentiment_reason": "Legend maiden visit",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Legend of the Seas"
+      ],
+      "destinations": [
+        "Caribbean",
+        "Mexican Riviera"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5y4nterqc2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/mcewanmorton.bsky.social/post/3n5y4nterqc2p",
+      "author": "@mcewanmorton.bsky.social",
+      "posted_at": "2026-12-31T16:38:35.150Z",
+      "excerpt": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data | reminders to self: don’t…",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing to steal card data",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5y656kxy7vb",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cyberwatchdesk.com/post/3n5y656kxy7vb",
+      "author": "@cyberwatchdesk.com",
+      "posted_at": "2026-12-31T17:05:03.944393Z",
+      "excerpt": "Fraudsters targeting Princess Cruises passengers are using genuine reservation details and apparently authenticated company emails.",
+      "sentiment": "negative",
+      "sentiment_reason": "fraudsters using real reservation details",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5y7k35b7u2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/clearcap.bsky.social/post/3n5y7k35b7u2e",
+      "author": "@clearcap.bsky.social",
+      "posted_at": "2026-12-31T17:30:10.232817+00:00",
+      "excerpt": "Spending New Year's at sea? Royal Caribbean keeps 24 cents of each $1. Carnival keeps 10 cents. Carnival sells more. Royal Caribbean kept $1.5B more.",
+      "sentiment": "neutral",
+      "sentiment_reason": "margin comparison",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yc4fz5vd2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/phishingnews.bsky.social/post/3n5yc4fz5vd2d",
+      "author": "@phishingnews.bsky.social",
+      "posted_at": "2026-12-31T18:16:13.138114+00:00",
+      "excerpt": "“Princess Cruises customers targeted in sophisticated phishing campaign” — SC Media #PhishingNews #Phishing",
+      "sentiment": "negative",
+      "sentiment_reason": "sophisticated phishing campaign",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yclev2s223",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/shiphistory.bsky.social/post/3n5yclev2s223",
+      "author": "@shiphistory.bsky.social",
+      "posted_at": "2026-12-31T18:24:35.278Z",
+      "excerpt": "From our crew to yours, we wish you a Happy New Year. Here's out Executive Director Matt Schulte with his wife Ellen on board the Holland America Line's MAASDA…",
+      "sentiment": "positive",
+      "sentiment_reason": "New Year wishes aboard HAL",
+      "rated_by": "model",
+      "brands": [
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [
+        "Panama Canal"
+      ],
+      "topics": [
+        "Service & crew"
+      ]
+    },
+    {
+      "id": "bluesky:3n5ygpmezi22p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/authormdneu.bsky.social/post/3n5ygpmezi22p",
+      "author": "@authormdneu.bsky.social",
+      "posted_at": "2026-12-31T19:38:32.340Z",
+      "excerpt": "Here are some more photos from around the Disney Wonder from our holiday cruise. ￼",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney Wonder holiday cruise photos",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Wonder"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5ygqxhoo22c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/dartingdragonfly.bsky.social/post/3n5ygqxhoo22c",
+      "author": "@dartingdragonfly.bsky.social",
+      "posted_at": "2026-12-31T19:39:17.520Z",
+      "excerpt": "This is why we always request Chef Edgar's table at Bonsai Teppanyaki on Carnival Firenze. He's an amazing chef and an amazing showman. #teppanyaki #eggs #awho…",
+      "sentiment": "positive",
+      "sentiment_reason": "amazing teppanyaki chef on Carnival Firenze",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [
+        "Carnival Firenze"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yisabvtk2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/booksrgreat.bsky.social/post/3n5yisabvtk2p",
+      "author": "@booksrgreat.bsky.social",
+      "posted_at": "2026-12-31T20:15:47.798Z",
+      "excerpt": "I like the fact that we received a discount on our future cruise. It was also nice to talk face to face to a princess cruise employee versus schedule our next…",
+      "sentiment": "positive",
+      "sentiment_reason": "liked discount and face-to-face service",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yjcxtwtc2k",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/musicadamt.bsky.social/post/3n5yjcxtwtc2k",
+      "author": "@musicadamt.bsky.social",
+      "posted_at": "2026-12-31T20:25:09.382Z",
+      "excerpt": "So my mom and sister went, ran into a couple we all met on a Disney cruise 11 years ago, and that couple adopted a cat from there.",
+      "sentiment": "positive",
+      "sentiment_reason": "friends met on Disney cruise",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yl6l7f3k2e",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/clearcap.bsky.social/post/3n5yl6l7f3k2e",
+      "author": "@clearcap.bsky.social",
+      "posted_at": "2026-12-31T20:58:29.328134+00:00",
+      "excerpt": "A 10% rise in fuel prices would cost Royal Caribbean about $15 million in a quarter. For Carnival, which burns more fuel, it's about $53 million. How we counte…",
+      "sentiment": "neutral",
+      "sentiment_reason": "fuel sensitivity comparison",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5ylp7bkj22u",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/ricklupert.bsky.social/post/3n5ylp7bkj22u",
+      "author": "@ricklupert.bsky.social",
+      "posted_at": "2026-12-31T21:07:47.306Z",
+      "excerpt": "I’m offended, Carnival Cruise Lines.",
+      "sentiment": "negative",
+      "sentiment_reason": "offended by Carnival",
+      "rated_by": "model",
+      "brands": [
+        "carnival"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5ynan2nls2j",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5ynan2nls2j",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-31T21:35:25.800038Z",
+      "excerpt": "S&P 500 Heatmap at the Close, Thursday Dec 31 $SPY $FCX $NCLH The S&P 500 fund fell 0.85%. 58 of 503 S&P 500 stocks rose and 443 fell. Biggest winner Freeport-…",
+      "sentiment": "negative",
+      "sentiment_reason": "NCLH among decliners",
+      "rated_by": "model",
+      "brands": [
+        "ncl"
+      ],
+      "ships": [],
+      "destinations": [
+        "Bahamas"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yrld6xxs2m",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/measuredandslow.bsky.social/post/3n5yrld6xxs2m",
+      "author": "@measuredandslow.bsky.social",
+      "posted_at": "2026-12-31T22:52:59.651Z",
+      "excerpt": "We’re taking a second Disney cruise because my youngest child is physically disabled and has episodes where she loses control of her body and falls, and the 6…",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney accommodates disabled child",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5ysqtj2222o",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/marchalem1995.bsky.social/post/3n5ysqtj2222o",
+      "author": "@marchalem1995.bsky.social",
+      "posted_at": "2026-12-31T23:13:51.890Z",
+      "excerpt": "Went on a fourth cruise! Star of The Seas! The biggest flashiest ship out there! It was cool.",
+      "sentiment": "positive",
+      "sentiment_reason": "Star of the Seas was cool",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [
+        "Star of the Seas"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yv2hunor2w",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/phishingnews.bsky.social/post/3n5yv2hunor2w",
+      "author": "@phishingnews.bsky.social",
+      "posted_at": "2026-12-31T23:55:09.078459+00:00",
+      "excerpt": "“Princess Cruises Phishing Email Uses Real Booking Details” — Gridinsoft #PhishingNews #Phishing",
+      "sentiment": "negative",
+      "sentiment_reason": "phishing uses real booking details",
+      "rated_by": "model",
+      "brands": [
+        "princess"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5yvbigzpa23",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n5yvbigzpa23",
+      "author": "@gta-terminal.bsky.social",
+      "posted_at": "2026-12-31T23:59:04.449631Z",
+      "excerpt": "Royal Caribbean Cruises ($RCL) Stock Falls 3.2%: What the Chart Shows Royal Caribbean Cruises fell 3.2% on Thursday to close at $297.05; -4.5% over five sessio…",
+      "sentiment": "negative",
+      "sentiment_reason": "RCL stock falls 3.2%",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5z2lsrers2h",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruisehive.com/post/3n5z2lsrers2h",
+      "author": "@cruisehive.com",
+      "posted_at": "2027-01-01T01:34:19.660Z",
+      "excerpt": "Royal Caribbean 2026 Recap Shows 7.7 Million Guests and 206 Ports. www.cruisehive.com/royal-caribb... #cruise #cruises #cruisenews #travelnews",
+      "sentiment": "positive",
+      "sentiment_reason": "record 2026 recap",
+      "rated_by": "model",
+      "brands": [
+        "rci"
+      ],
+      "ships": [],
+      "destinations": [
+        "Caribbean"
+      ],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5z73wtybc2c",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/masterplayer148fun.bsky.social/post/3n5z73wtybc2c",
+      "author": "@masterplayer148fun.bsky.social",
+      "posted_at": "2027-01-01T02:54:55.776Z",
+      "excerpt": "2026 highlights: Lots of conventions Disney treasure cruise Weird Al concert Disney on Ice Disneyland Paris and Switzerland Met TurboZha at universal. Lots of…",
+      "sentiment": "positive",
+      "sentiment_reason": "Disney Treasure cruise a 2026 highlight",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [
+        "Disney Treasure"
+      ],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n5zm7tpb6k2d",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/nukastar.bsky.social/post/3n5zm7tpb6k2d",
+      "author": "@nukastar.bsky.social",
+      "posted_at": "2027-01-01T06:49:45.335Z",
+      "excerpt": "Throwback to my Disney cruise this summer where Thor was there and I stood there making this absolutely insane face at him",
+      "sentiment": "positive",
+      "sentiment_reason": "fun Disney cruise memory",
+      "rated_by": "model",
+      "brands": [
+        "disney"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n62bkuybms2p",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/andyalldandy.bsky.social/post/3n62bkuybms2p",
+      "author": "@andyalldandy.bsky.social",
+      "posted_at": "2027-01-01T13:11:44.359Z",
+      "excerpt": "What a fab shot! I was there in June ‘25 so it was snow free by then but still chilly. Have you any Cunard voyages booked for the year ahead? We’re off on QM2…",
+      "sentiment": "positive",
+      "sentiment_reason": "asking about Cunard voyages",
+      "rated_by": "model",
+      "brands": [
+        "cunard"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    },
+    {
+      "id": "bluesky:3n62cveysu22a",
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/cruise-news.bsky.social/post/3n62cveysu22a",
+      "author": "@cruise-news.bsky.social",
+      "posted_at": "2027-01-01T13:35:30.437Z",
+      "excerpt": "Holland America Line Brings Back Book Club For 2027 Grand Voyages 👇👇 cruise-news.net/holland-amer... © 2027 Carnival Corporation Ltd.",
+      "sentiment": "positive",
+      "sentiment_reason": "HAL book club returns",
+      "rated_by": "model",
+      "brands": [
+        "carnival_corp",
+        "hal"
+      ],
+      "ships": [],
+      "destinations": [],
+      "topics": []
+    }
+  ]
+}

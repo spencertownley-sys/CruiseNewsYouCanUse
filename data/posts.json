@@ -534,5 +534,13 @@
     "window": "Covering Wed Dec 30 \u2013 Thu Dec 31, 2026",
     "excerpt": "Princess phishing: BleepingComputer reports that the scam emails passed SPF, DKIM and DMARC checks, carrying a valid DKIM signature for princesscruises.com. That means they appear \u2026",
     "url": "posts/2026-12-31.html"
+  },
+  {
+    "date": "2027-01-01",
+    "display_date": "Friday, January 1, 2027",
+    "title": "Cruise brief \u2014 Fri Jan 1, 2027",
+    "window": "Covering Thu Dec 31, 2026 \u2013 Fri Jan 1, 2027",
+    "excerpt": "RCL NCLH Cruise stocks ended 2026 on a weak note. Royal Caribbean fell about 3.2% on Dec 31 to close at about $297, and Norwegian fell about 4.6% to about $17.14, down nearly 7% ov\u2026",
+    "url": "posts/2027-01-01.html"
   }
 ]
